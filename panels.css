@@ -1,0 +1,113 @@
+/* The panels behind the words, with matching buttons and gallery names. Loaded last.
+   Body classes: "deco", plus "day" for light pictures or "night" for dark ones.
+   --mist is the see-through panel colour: one per page, taken from its own background. The last number is how solid it is. */
+.deco{--rim:linear-gradient(115deg,#8f7439 0%,#c3a562 10%,#fffbee 18%,#c3a562 27%,#5f4a22 40%,#8f7439 50%,#fffbee 57%,#c3a562 66%,#8f7439 76%,#5f4a22 85%,#c3a562 93%,#8f7439 100%);--edge:#c2a66c;--frame:url(fx/frame-deco.svg);--line:url(fx/line-deco.svg);--thin:linear-gradient(90deg,#8f7439,#fffbee 9%,#c3a562 20%,#8f7439 38%,#e3cd90 52%,rgb(195 165 98/0));--c:62px;--out:-5px}
+.day{--ink:#1c2230;--quiet:#3c4454;--name:#1B2A4A;--mist:rgb(255 255 255/.76);--chip:linear-gradient(#fff,#ebeaee);--chip2:linear-gradient(#24365e,#1B2A4A)}
+.night{--ink:#fff;--quiet:#e6eef6;--name:#fff;--mist:rgb(24 48 104/.56);--chip:linear-gradient(#223b70,#13244a);--chip2:linear-gradient(#0e8496,#0B7285)}
+/* Each page's own colour */
+.bg-helen.deco{--mist:rgb(255 248 235/.77);--chip:linear-gradient(#fffaf0,#eadfc9)}
+.bg-greg.deco{--mist:rgb(255 255 255/.78)}
+.bg-ishtar.deco{--mist:rgb(12 18 78/.62);--chip:linear-gradient(#27307e,#131850)}
+.bg-dad.deco{--mist:rgb(8 42 30/.66);--chip:linear-gradient(#1d5a43,#0c3325);--chip2:linear-gradient(#2f7d5e,#17573F)}
+.bg-musick.deco{--mist:rgb(8 38 62/.66);--chip:linear-gradient(#17506a,#0b2b42)}
+.bg-zebra.deco{--mist:rgb(2 24 34/.64);--chip:linear-gradient(#0e6675,#063842)}
+.veil.deco{--mist:rgb(8 62 74/.5);--chip:linear-gradient(#0e6675,#063842)}
+.silver.deco{--rim:linear-gradient(115deg,#526074 0%,#7b899c 10%,#f8fbfd 18%,#7b899c 27%,#2f3a4b 40%,#526074 50%,#f8fbfd 57%,#7b899c 66%,#526074 76%,#2f3a4b 85%,#7b899c 93%,#526074 100%);--edge:#a9b6c5;--frame:url(fx/frame-deco-silver.svg);--line:url(fx/line-deco-silver.svg);--thin:linear-gradient(90deg,#526074,#f8fbfd 9%,#7b899c 20%,#526074 38%,#a5b2c1 52%,rgb(139 153 171/0))}
+
+.deco .top{border-bottom:0;box-shadow:none}
+.deco>footer,.deco .others{border-top:0}
+.day.deco .chrome .row{filter:drop-shadow(0 1px 1px rgb(11 25 50/.75)) drop-shadow(0 5px 6px rgb(11 25 50/.3))}
+
+/* Large panels: the outer gold line sits exactly on the edge of the page's column, under the first letter of the title */
+.deco :is(.profile>div,.books>.book,.words,.album,.videos>article,.keepsakes,.earned,.made,.intro,.status,.zj,.panel){position:relative;padding:3rem 3.2rem;border:0;border-radius:8px;color:var(--ink);background:var(--mist);box-shadow:0 0 22px 10px var(--mist)}
+.deco :is(.profile>div,.books>.book,.words,.album,.videos>article,.keepsakes,.earned,.made,.intro,.status,.zj,.panel)::after{content:"";position:absolute;inset:var(--out);pointer-events:none;border:var(--c) solid transparent;border-image:var(--frame) 216/var(--c) stretch}
+.deco :is(.profile>div,.books>.book,.words,.album,.videos>article,.keepsakes,.earned,.made,.intro,.status,.zj,.panel)>*{position:relative;z-index:1}
+.deco .books{grid-template-columns:minmax(0,1fr);gap:4rem}
+.deco .books>.book{grid-template-columns:minmax(120px,210px) 1fr;gap:2rem}
+.deco .videos{gap:4rem 3.4rem}
+.deco .words{max-width:none}.deco .words p{max-width:60rem}
+.deco .made{margin:4rem 0}
+.deco .profile h1{margin-top:1.4rem}
+/* Words inside the panels */
+.deco :is(.profile :is(.sub,.born,.note,.also a,.bands),.bt,.made>p,.big,.words,.album h3){color:var(--ink)!important}
+.deco :is(.books,.videos,.album) :is(.meta,.about,.lead){color:var(--quiet)!important}
+.deco .bt{color:var(--name)!important}
+.day.deco :is(.profile :is(.sub,.born,.note,.also a),.also,.also a,.count,.float-name,.part){text-shadow:none!important}
+.night.deco :is(.profile,.book,.videos,.made,.words,.album,.panel,.intro) :is(p,li,h2,h3){text-shadow:0 1px 3px rgb(4 10 26/.9)}
+.deco :is(blockquote,.look){border:0;background:none}
+.deco .made blockquote{padding:0 .4rem}
+.deco .ryerson blockquote,.deco.ryerson blockquote{padding:.2rem 0 .2rem 1.4rem;border-left:3px solid var(--edge);border-radius:0}
+
+/* Portraits on Family Fotos: the same soft glow as on each person's page */
+.deco .people img{border:0;box-shadow:0 0 16px 2px rgb(255 255 255/.5),0 0 40px 6px rgb(240 244 250/.28)}
+
+/* Buttons */
+.deco :is(.back,.jump:not(.zj) li a,.btn,.spin-bar button,.tell,.big-photo button,.count,.others a,.look summary,.nav a){position:relative;border:2px solid transparent!important;border-radius:999px;color:var(--ink)!important;text-shadow:none!important;box-shadow:0 6px 16px -8px rgb(10 14 26/.6);background:var(--chip) padding-box,var(--rim) border-box!important}
+.deco :is(.back,.jump:not(.zj) li a,.btn,.spin-bar button,.tell,.big-photo button,.others a,.look summary,.nav a):hover,.deco .others a[aria-current]{background:var(--chip2) padding-box,var(--rim) border-box!important;color:#fff!important}
+.deco .count{padding:.6rem 1.1rem;text-align:center}
+/* Small panels: links and lists */
+.deco :is(.tile,.tracks a:not(.btn),.song,.go a,.card){border:1px solid transparent;border-radius:14px;box-shadow:0 8px 22px -12px rgb(2 6 16/.9);background:none;position:relative;isolation:isolate}
+.deco :is(.tile,.tracks a:not(.btn),.song,.go a,.card)::after{content:"";position:absolute;inset:-1px;z-index:-1;border-radius:inherit;padding:2.4px;background:var(--rim);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+.deco :is(.tile,.tracks a:not(.btn),.song,.go a,.card){background:var(--mist)}
+.deco :is(.tile,.tracks a:not(.btn),.go a):hover{background:#0B7285}
+
+/* Headings on the page itself: a fine double gold line under them */
+.deco main>h2:not(.part):not(.tales),.deco .mine>h2,.deco.bg-zebra main>h2.part,.deco .with-logo h2{padding-bottom:.75rem;background:var(--thin) 0 100%/min(420px,80%) 3px no-repeat,var(--thin) 0 calc(100% - 6px)/min(300px,60%) 1.5px no-repeat}
+/* Gallery names and panel names: a soft glow, and a line with a sunburst */
+.deco .spin{padding-top:3.4rem}
+.deco :is(.spin h2.part,.made h2,.float-name){position:relative;isolation:isolate;width:fit-content;border:0;border-radius:0;background:none;box-shadow:none;color:var(--name)}
+.deco :is(.spin h2.part,.made h2){margin:0 auto 1.4rem;padding:.5rem 1rem 3.2rem;min-width:min(380px,96%);max-width:100%}
+.deco .made h2{padding-top:0}
+.deco :is(.spin h2.part,.made h2)::after{content:"";position:absolute;inset:auto 0 .3rem;height:38px;background:var(--line) 50% 50%/min(380px,100%) auto no-repeat}
+.deco .float-name{min-height:0;margin-top:1.2rem;padding:.7rem 1.6rem;color:var(--ink)!important}
+.deco :is(.spin h2.part,.float-name)::before{content:"";position:absolute;inset:-24px -46px;z-index:-1;background:radial-gradient(closest-side,var(--mist) 45%,transparent)}
+
+@media(max-width:900px){.deco .videos{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.deco{--c:50px;--out:-4px}
+.deco :is(.profile>div,.books>.book,.words,.album,.videos>article,.keepsakes,.earned,.made,.intro,.status,.zj,.panel){padding:2.6rem 1.5rem;box-shadow:0 0 14px 6px var(--mist)}
+.deco .books>.book{grid-template-columns:minmax(0,1fr)}}
+@media print{.deco *{background:none!important;box-shadow:none!important;color:#000!important}.deco ::after{display:none!important}}
+.day.deco>footer,.day.deco main>.wrap~p a,.day.deco .end a,.day.deco .end{color:#1c2230!important;text-shadow:0 0 6px #fff,0 0 14px #fff!important}
+.deco .panel{margin:3.6rem 0}.deco .panel .part,.deco .panel>h2:first-child{margin-top:0}
+.deco .two>.panel{margin:0}.deco .two{gap:3.6rem 2.6rem}
+
+/* Songs on Musick, each with its own buttons */
+.deco.bg-musick .songs .song{display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-content:start;padding:1.1rem 1.3rem 1.3rem;border:1px solid transparent}
+.song h3{margin:0;font:500 1.08rem/1.4 Roboto,sans-serif;letter-spacing:0;color:#fff}
+.song :is(small,.memorial,.btns){grid-column:1/-1}
+.song .memorial{margin:.1rem 0;color:#fff;font-style:italic}
+.deco.bg-musick .song .btns{align-self:end;justify-content:flex-start;margin:.7rem 0 0}
+.deco.bg-musick .song .btn{display:inline-block;height:auto;padding:.6rem 1.1rem}
+.with-logo+.songs{margin-top:2.2rem}
+
+/* Outside links already opened turn purple */
+@media screen{
+.night.deco a[href^="http"]:not(.btn,.cover,.still,.tile):visited,.night.deco :is(.tile,.tracks a):visited strong{color:#D09BFF}
+.day.deco a[href^="http"]:not(.btn,.cover,.still,.tile):visited,.day.deco .tile:visited strong{color:#6B21A8}
+}
+/* Zebra Crossings: every list and reference panel is see-through and has the Art Deco frame */
+body.bg-zebra.deco main :is(.card,.lit){--c:44px;--out:-4px;position:relative;padding:2.3rem 2.1rem 2.1rem;border:0;border-radius:8px;background:var(--mist);box-shadow:0 0 14px 5px var(--mist)}
+body.bg-zebra.deco main :is(.card,.lit)::after{content:"";position:absolute;inset:var(--out);z-index:auto;padding:0;border-radius:0;background:none;-webkit-mask:none;mask:none;pointer-events:none;border:var(--c) solid transparent;border-image:var(--frame) 216/var(--c) stretch}
+.bg-zebra.deco .cards{column-gap:2.4rem;padding-top:6px}
+.bg-zebra.deco .card{margin:0 0 2.4rem}
+.bg-zebra.deco .lit{margin:0 0 3rem}
+.bg-zebra.deco .refs li{max-width:60rem}
+body.bg-zebra.deco main :is(.card,.lit) h3{font-size:1.15rem;color:#fff}
+.bg-zebra.deco .refs li:first-child{border-top:0;padding-top:0}
+.bg-zebra.deco :is(.card,.lit,.status,.zj,.go) :is(a,p,li,h2,h3,span){text-shadow:0 1px 3px rgb(2 20 28/.95)}
+.bg-zebra.deco :is(.d,.note,.up){color:#eaf4f6}
+@media(max-width:640px){body.bg-zebra.deco main :is(.card,.lit){--c:36px;padding:2rem 1.4rem 1.8rem}}
+/* Whole boxes in the two columns, so a frame is never split between them */
+body.bg-zebra.deco .cards>.card{display:inline-block;width:100%;box-sizing:border-box;vertical-align:top}
+@media screen{.bg-zebra.night.deco a[href^="http"]:not(.btn):visited,.bg-zebra.night.deco .go a:visited strong{color:#DDB8FF}}
+
+/* The metals. Gold and silver are each one set of shades on the whole site: --rim, --edge, --thin, --frame and --line at the top.
+   A page goes by its own picture: gold where there is gold or champagne in it, "silver" on the body where there is none. */
+.deco .more.grand a{border:2px solid transparent;background:linear-gradient(#0a1a30,#0a1a30) padding-box,var(--rim) border-box}
+.deco .more.grand a:is(:hover,:focus-visible){background:linear-gradient(#0B7285,#0B7285) padding-box,var(--rim) border-box}
+.deco.blood .line{border-left-color:var(--edge)}
+/* On the light pages a thin dark edge keeps the metal's bright parts in view */
+.day.deco :is(.profile>div,.words,.made,.panel,.intro)::after,.day.deco :is(.spin h2.part,.made h2)::after{filter:drop-shadow(0 0 .7px rgb(52 44 20/.95)) drop-shadow(0 1px 1px rgb(52 44 20/.35))}
+.day.silver.deco :is(.words,.made,.panel,.intro)::after,.day.silver.deco :is(.spin h2.part,.made h2)::after{filter:drop-shadow(0 0 .7px rgb(27 42 74/.95)) drop-shadow(0 1px 1px rgb(27 42 74/.35))}
+/* The frames stand a little off the page */
+.night.deco :is(.profile>div,.books>.book,.words,.album,.videos>article,.keepsakes,.earned,.made,.intro,.status,.zj,.panel)::after,.night.deco :is(.spin h2.part,.made h2)::after,body.bg-zebra.deco main :is(.card,.lit)::after{filter:drop-shadow(0 2px 2px rgb(1 5 14/.8))}

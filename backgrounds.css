@@ -1,0 +1,93 @@
+/* Ishtar's own backgrounds, one picture per page. Loaded after the page's own stylesheet.
+   To change a page's background, replace its picture in the bg folder (keep the file name).
+   --veil darkens the picture evenly so that the words stay easy to read: raise it for a brighter picture. */
+.bg{background:none;--at:50% 50%;--veil:.4}
+.bg::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;background:linear-gradient(rgb(3 6 14/var(--veil)),rgb(3 6 14/var(--veil))),var(--pic) var(--at)/cover no-repeat}
+.bg .top{background:none}
+.bg :is(h1,.sub,main>h2,.lead){text-shadow:0 1px 2px #000,0 0 6px #000,0 0 16px #000,0 0 30px rgb(3 6 14/.9)}
+.bg .sub{color:#fff}
+.bg :is(.tile,.album,.others a){background-color:rgb(5 13 26/.88)}
+.bg>footer{color:#e3ecf4;text-shadow:0 1px 2px #000,0 0 10px #000}
+
+.bg-musick{--pic:url(bg/musick.webp);--at:62% 50%}
+.bg-musick .album{padding:1.5rem;border:1px solid rgb(125 243 255/.55);border-radius:16px}
+.bg-musick .tracks{gap:.7rem 1rem}
+.bg-musick .tracks li{border:0}
+.bg-musick .tracks a{height:100%;padding:.85rem 1.1rem;border:1px solid rgb(125 243 255/.38);border-radius:12px;background:rgb(5 13 26/.88)}
+.bg-musick .tracks a:hover,.bg-musick .tile:hover{background:#073b47}
+@media(max-width:640px){.bg-musick .album{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.bg-musick .disc{width:min(100%,260px)}.bg-musick .btns{justify-content:center}}
+
+/* Pages without a background of their own: Ishtar's teal Milky Way */
+.bg-stars{--pic:url(bg/teal-milky-way.webp);--veil:.34}
+.bg-stars :is(.book,.words,.keepsakes,.earned,.videos>*){background:rgb(5 13 26/.86);border:1px solid rgb(125 243 255/.32);border-radius:16px;padding:1.3rem}
+.bg-stars .books{gap:1.6rem}
+
+/* Family pages: panels a little more solid, so that no fabric shows through behind the words */
+.bg.fotos{--panel:9 17 34}
+.bg.fotos .made{background:rgb(var(--panel)/.9)}
+.bg.fotos .jump a,.bg.fotos .look summary{background:rgb(var(--panel)/.88)}
+.bg.fotos :is(.note,.born,.also,.float-name,.count,.tales,.part.first,.people span,main>p){text-shadow:0 1px 2px #000,0 0 6px #000,0 0 16px #000}
+.bg.fotos :is(.sub,.born,.bands,.count){color:#fff}
+.bg.fotos .also a{color:#fff}
+
+/* Portraits on the family pages: no border, only a soft white glow */
+.bg.fotos .profile>img{border:0;box-shadow:0 0 26px 4px rgb(255 255 255/.5),0 0 80px 16px rgb(240 244 250/.34)}
+.bg:is(.bg-helen,.bg-greg).fotos .profile>img{box-shadow:0 0 22px 8px rgb(255 255 255/.85),0 0 70px 26px rgb(255 255 255/.7),0 10px 60px 34px rgb(60 48 30/.16)}
+
+/* Ishtar's page: lapis lazuli, with ravens perched on the panels */
+.bg-ishtar{--pic:url(bg/ishtar-lapis.webp);--veil:.36}
+.bg-ishtar.fotos{--panel:4 12 38}
+.symbol{display:block;width:100%;height:auto;margin:1.2rem 0 2rem;border-radius:16px;border:2px solid transparent;background:var(--rim) border-box;box-shadow:0 0 0 4px rgb(4 12 38/.75),0 0 44px -4px rgb(125 243 255/.55)}
+@media(min-width:761px){.bg-ishtar .chrome .row{display:none}.bg-ishtar h1.chrome{margin:0}}
+.bg-ishtar .made{position:relative}
+.bg-ishtar .made:is(:first-of-type,.tale:nth-of-type(4n))::before{content:"";position:absolute;z-index:2;right:34px;bottom:calc(100% - 50px);width:168px;aspect-ratio:470/416;background-image:url(fx/creatures.webp);background-repeat:no-repeat;background-size:255.319% 442.308%;background-position:0.000% 59.691%;filter:drop-shadow(0 0 1px rgb(190 215 245/.75)) drop-shadow(0 0 12px rgb(150 190 240/.5));pointer-events:none}
+.bg-ishtar .made.tale:nth-of-type(4n)::before{right:auto;left:34px;transform:scaleX(-1)}
+.bg-ishtar .made:is(:first-of-type,.tale:nth-of-type(4n)){margin-top:8.6rem}
+
+/* Helen's page: Ishtar's satin and pearls. Words and buttons: panels.css */
+.bg-helen{--pic:url(bg/helen-satin-pearls.webp);--veil:0}
+
+/* Greg's page: Ishtar's white feathers and gold beads. Words and buttons: panels.css */
+.bg-greg{--beads:0px;--pic:var(--gold),url(bg/greg-feathers.webp);--veil:0}
+/* The gold beads for Greg's page (left half) and Zebra Crossings (right half) share one picture, laid exactly over the background */
+.bg:is(.bg-greg,.bg-zebra){--side:max(100vw,100lvh);--gold:url(bg/beads.webp) calc((100vw - var(--side))/2 - var(--beads)) calc((100lvh - var(--side))/2)/calc(var(--side)*2) var(--side) no-repeat}
+
+/* Dad's page: brushstroke camouflage cloth from the 1940s and 50s, in tones around his KVA green */
+.bg-dad{--pic:url(bg/clyde-camouflage.webp);--veil:.34}
+.bg-dad.fotos{--panel:7 29 20}
+
+/* Zebra Crossings: Ishtar's teal satin and gold beads */
+.bg-zebra{--beads:var(--side);--pic:url(bg/zebra-satin.webp);--veil:.1}
+.bg-zebra::before{background:var(--gold),linear-gradient(rgb(3 6 14/var(--veil)),rgb(3 6 14/var(--veil))),var(--pic) var(--at)/cover no-repeat}
+.bg-zebra .stripes{display:none}
+.bg-zebra .top{background:linear-gradient(#000 0 66%,rgb(0 0 0/.0));border-bottom:0;box-shadow:none}
+.bg-zebra :is(.status,.card,.jump,.go a){background:rgb(4 32 40/.93);border:1px solid rgb(125 200 208/.45);box-shadow:none}
+.bg-zebra .go a:hover{background:#0B5a69}
+.bg-zebra .lit{padding:1.2rem 1.4rem;border-radius:16px;background:rgb(4 32 40/.93)}
+.bg-zebra :is(.part,.photo figcaption,.up,.end,.credit){text-shadow:0 1px 2px #000,0 0 8px #000,0 0 18px #000}
+.bg-zebra :is(.d,.note,.up){color:#d7e6ea}
+@media print{.bg::before{display:none}}
+/* The Atlantis Ascension logo beside its links on Musick */
+.with-logo{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:2.4rem;align-items:center}
+.with-logo img{display:block;width:100%;height:auto;filter:brightness(1.18) drop-shadow(0 0 1px rgb(230 240 250/.8)) drop-shadow(0 0 22px rgb(3 6 14/.95))}
+@media(max-width:640px){.with-logo{grid-template-columns:1fr;gap:1.4rem}.with-logo img{max-width:320px;margin:0 auto}}
+@media(max-width:640px){.bg-stars .book{grid-template-columns:minmax(0,1fr)}.bg-stars .book>*{min-width:0;overflow-wrap:break-word}.bg-stars .book .cover{max-width:180px}}
+/* Long reading straight on the sky: a calmer, darker sky */
+.bg-stars.calm{--veil:.66}
+/* Helen: an open space under the top panel, where the string of pearls lies uncovered */
+.bg-helen{--at:50% 30%}
+.bg-helen #main{padding-top:0;margin-top:clamp(300px,33vw,460px)}
+.bg-helen #main>section{margin-bottom:9rem}
+@media(max-width:640px){.bg-helen::before{background-size:auto,auto 125vh;background-position:0 0,46% 0}.bg-helen .profile{row-gap:390px}.bg-helen #main{margin-top:5rem}}
+@media(min-width:641px) and (max-width:1000px){.bg-helen #main{margin-top:470px}}
+
+/* The colour behind each background picture while it loads, so nothing blinks */
+html:has(>.bg-stars){background:#081b26}
+html:has(>.bg-stars.calm){background:#06111b}
+html:has(>.bg-musick){background:#0c1927}
+html:has(>.bg-ishtar){background:#0f1a5e}
+html:has(>.bg-helen){background:#ab9e8d}
+html:has(>.bg-greg){background:#d8d5d4}
+html:has(>.bg-dad){background:#254134}
+html:has(>.bg-zebra){background:#074a57}
+@media print{html:has(>.bg){background:#fff}}
