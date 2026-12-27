@@ -1,0 +1,51 @@
+/* Chrome picture headings. The words stay in the h1 as real text for screen readers and search;
+   each name is its own piece of the picture, so the names stack, large, where the space is narrow.
+   --w and --h: size of the whole name; --big: its widest name; --n and --x: width and start of each name. */
+h1.chrome{container-type:inline-size;text-shadow:none;margin-top:1.6rem}
+.chrome .said{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.chrome .row{display:flex;justify-content:space-between;filter:drop-shadow(0 3px 4px rgb(0 0 0/.8))}
+.chrome .row i{display:block;aspect-ratio:var(--n)/var(--h);width:calc(var(--n)/var(--w)*100cqw);background:var(--pic) calc(var(--x)/(var(--s) - var(--n))*100%) 0/calc(var(--s)/var(--n)*100%) 100% no-repeat}
+@container(max-width:620px){.chrome .row{flex-direction:column;gap:12px}.chrome .row i{width:calc(var(--n)/var(--big)*min(100cqw,480px))}}
+.profile .born{margin:.7rem 0 0;font-size:1.2rem;line-height:1.5;color:#d5e6ee}
+@media print{.chrome .row{display:none}.chrome .said{position:static;width:auto;height:auto;clip-path:none}}
+/* The five names share one picture, heads-names-gold.webp: --s is its width */
+:is(.c-greg,.c-ishtar,.c-clyde,.c-helen,.c-les){--pic:url(fx/heads-names-gold.webp);--h:120;--s:10042}
+.c-greg{--w:2116;--big:852.1}.c-greg i:nth-child(1){--n:852.1;--x:4073.0}.c-greg i:nth-child(2){--n:456.9;--x:4971.3}.c-greg i:nth-child(3){--n:722.2;--x:5466.8}
+.c-ishtar{--w:1784;--big:688.6}.c-ishtar i:nth-child(1){--n:656.2;--x:8258.0}.c-ishtar i:nth-child(2){--n:688.6;--x:8956.1}.c-ishtar i:nth-child(3){--n:362.9;--x:9679.0}
+.c-clyde{--w:1851;--big:747.0}.c-clyde i:nth-child(1){--n:635.0;--x:0.0}.c-clyde i:nth-child(2){--n:394.0;--x:672.0}.c-clyde i:nth-child(3){--n:747.0;--x:1104.0}
+.c-helen{--w:2174;--big:807.0}.c-helen i:nth-child(1){--n:593.4;--x:1875.0}.c-helen i:nth-child(2){--n:807.0;--x:2501.4}.c-helen i:nth-child(3){--n:702.4;--x:3346.9}
+.c-les{--w:2021;--big:678.2}.c-les i:nth-child(1){--n:609.6;--x:6213.0}.c-les i:nth-child(2){--n:678.2;--x:6869.8}.c-les i:nth-child(3){--n:654.6;--x:7579.1}
+
+/* Page titles in chrome. Every title has the same letter height: change it here, in --H, for all of them.
+   On a phone it is as tall as lets the longest one (A Family of Musicians) fit.
+   --h: height of the letters in the picture; --f: height of the picture; --w: its width; --n and --x: width and start of each word. */
+.title{--H:min(50px,calc((100vw - 40px)/10.3));container-type:normal}
+.title .row,.title .row b{display:flex;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:12px calc(var(--H)*.42)}
+.title .row i{--n:var(--w);--x:0;width:calc(var(--H)*var(--n)/var(--h));height:calc(var(--H)*var(--f,var(--h))/var(--h));aspect-ratio:auto;background:var(--pic) calc(var(--H)*var(--x)/var(--h)*-1) 0/calc(var(--H)*var(--w)/var(--h)) 100% no-repeat}
+/* Seven titles share one picture, heads-pages.webp */
+:is(.t-videos,.t-musick,.t-links,.t-books,.t-about,.t-art,.t-awara){--pic:url(fx/heads-pages.webp);--w:9425;--h:161}
+.t-videos .row i{--n:2225;--x:0}.t-musick .row i{--n:1121;--x:2249}.t-links .row i{--n:1272;--x:3394}.t-books .row i{--n:933;--x:4690}.t-about .row i{--n:998;--x:5647}.t-awara .row i{--n:1026;--x:8399}
+.t-art .row{filter:drop-shadow(0 0 1px rgb(11 25 50/.9)) drop-shadow(0 4px 5px rgb(11 25 50/.55))}
+.t-art .row i:nth-child(1){--n:525;--x:6669}.t-art .row i:nth-child(2){--n:1112;--x:7243}
+.t-fotos{--pic:url(fx/head-fotos.webp);--w:1848;--h:149;--f:153}.t-fotos .row i:nth-child(1){--n:965}.t-fotos .row i:nth-child(2){--n:829;--x:1019}
+.t-veil{--pic:url(fx/head-veil.webp);--w:1905;--h:105;--f:110}.t-veil .row,.t-veil .row b{justify-content:center}.t-veil .row{padding:0 14px}
+.t-veil .row b:nth-child(1) i:nth-child(1){--n:490}.t-veil .row b:nth-child(1) i:nth-child(2){--n:640;--x:517}.t-veil .row b:nth-child(2) i:nth-child(1){--n:312;--x:1177}.t-veil .row b:nth-child(2) i:nth-child(2){--n:393;--x:1512}
+.t-ryerson{--pic:url(fx/head-ryerson.webp);--w:1972;--h:69;--f:82}.t-ryerson .row{flex-direction:column;gap:4px}.t-ryerson .row b{gap:4px calc(var(--H)*.42)}
+.t-ryerson .row b:nth-child(1) i{--n:470}.t-ryerson .row b:nth-child(2) i:nth-child(1){--n:484;--x:484}.t-ryerson .row b:nth-child(2) i:nth-child(2){--n:510;--x:992}.t-ryerson .row b:nth-child(3) i{--n:454;--x:1518}
+.t-musicians{--pic:url(fx/head-musicians.webp);--w:1938;--h:87;--f:423}.t-musicians .row{gap:0}
+.t-musicians .row i:nth-child(1){--n:1110}.t-musicians .row i:nth-child(2){--n:828;--x:1110}
+@media(max-width:1159px){.t-musicians{--pic:url(fx/head-musicians-phone.webp);--w:892;--f:620}.t-musicians .row i:nth-child(1){--n:892}.t-musicians .row i:nth-child(2){display:none}}
+.titled .sub,.title+.sub{margin-top:1rem}
+@media(max-width:1080px){.titled>div{display:contents}.titled .title{grid-column:1/-1}.titled .sub{align-self:center}}
+
+/* The five names on the family profiles: one small letter height for all of them, in --H. They wrap to a second line where the space is narrow. */
+.profile h1.chrome{margin:1.3rem 0 .9rem}
+.profile h1.chrome .row{--H:min(30px,calc(100cqw/12.3));flex-flow:row wrap;justify-content:flex-start;gap:9px calc(var(--H)*.42);filter:drop-shadow(0 1px 2px rgb(0 0 0/.75))}
+.profile h1.chrome .row i{width:calc(var(--n)/120*var(--H));height:var(--H);aspect-ratio:auto}
+.day.deco .profile h1.chrome .row{filter:contrast(1.25) drop-shadow(0 1px 1px rgb(11 25 50/.6))}
+/* Transmissions is one long word: full height wherever it fits on one line, and as tall as fits on a phone */
+.t-videos{--H:min(50px,calc((100vw - 40px)/14))}
+
+/* Gold chrome on the pages with gold frames. For silver again, take this line away. */
+:is(.c-greg,.c-helen,.c-clyde,.c-ishtar,.c-les){--pic:url(fx/heads-names-gold.webp)}
+.day.deco .profile h1:is(.c-greg,.c-helen) .row{filter:drop-shadow(0 0 .6px rgb(52 44 20/.9))}

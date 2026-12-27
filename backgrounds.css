@@ -67,10 +67,11 @@
 .bg-zebra :is(.part,.photo figcaption,.up,.end,.credit){text-shadow:0 1px 2px #000,0 0 8px #000,0 0 18px #000}
 .bg-zebra :is(.d,.note,.up){color:#d7e6ea}
 @media print{.bg::before{display:none}}
-/* The Atlantis Ascension logo beside its links on Musick */
-.with-logo{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:2.4rem;align-items:center}
-.with-logo img{display:block;width:100%;height:auto;filter:brightness(1.18) drop-shadow(0 0 1px rgb(230 240 250/.8)) drop-shadow(0 0 22px rgb(3 6 14/.95))}
-@media(max-width:640px){.with-logo{grid-template-columns:1fr;gap:1.4rem}.with-logo img{max-width:320px;margin:0 auto}}
+/* The Atlantis Ascension page (theatlantisascension.html): Ishtar's logo is the title */
+.logo-title{margin:1.2rem 0 0}
+.logo-title img{display:block;width:min(400px,78vw);height:auto;filter:brightness(1.18) drop-shadow(0 0 1px rgb(230 240 250/.8)) drop-shadow(0 0 22px rgb(3 6 14/.95))}
+.atlantis .tiles+h2{margin-top:2.8rem}
+@media(max-width:1080px){.titled .logo-title{grid-column:1/-1;justify-self:center}}
 @media(max-width:640px){.bg-stars .book{grid-template-columns:minmax(0,1fr)}.bg-stars .book>*{min-width:0;overflow-wrap:break-word}.bg-stars .book .cover{max-width:180px}}
 /* Long reading straight on the sky: a calmer, darker sky */
 .bg-stars.calm{--veil:.66}
