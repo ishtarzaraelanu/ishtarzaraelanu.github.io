@@ -179,3 +179,4 @@ html{overflow-x:clip}
 @media(min-width:1000px){.ranks{grid-template-columns:repeat(6,1fr)}}
 /* the forum a direct link points to */
 .cat:target{border-color:var(--teal2);box-shadow:0 0 18px -2px var(--teal)}
+#chat{scroll-margin-top:16px}
