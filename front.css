@@ -1,0 +1,59 @@
+/* The front page of the site (index.html) until the cockpit is ready.
+   Loaded before backgrounds.css and panels.css. The @font-face and base rules are the same as in pages.css on the full site. */
+@font-face{font-family: 'Orbitron'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/orbitron-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Orbitron'; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/orbitron-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Roboto';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/roboto-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/roboto-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Roboto';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/roboto-latin-500-normal.woff2) format('woff2')}
+:root{--teal:#14B8A6;--aqua:#7DF3FF;--deep:#0B7285;--silver:#94A3B8;--white:#F1F5F9;--navy:#1B2A4A;--soft:#d5e6ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#050b16;-webkit-text-size-adjust:100%}
+body{min-height:100vh;color:var(--white);font:400 1.0625rem/1.6 'Roboto',system-ui,sans-serif;background:linear-gradient(180deg,#050b16,#0c1629 60%,#111827);overflow-wrap:break-word}
+a{color:var(--aqua);text-decoration-color:rgba(125,243,255,.5);text-underline-offset:.2em}
+a:hover{color:#fff;text-decoration-color:currentColor}
+a:focus-visible{outline:2px solid var(--aqua);outline-offset:3px;border-radius:6px}
+img{max-width:100%}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:5;background:#111827;padding:.6rem 1rem}
+h1,h2,h3{font-family:'Orbitron',sans-serif;line-height:1.25;text-wrap:balance}
+
+:root{color-scheme:light}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}}
+.sub{margin-top:.8rem;font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--soft);max-width:38rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1rem}
+.tile{position:relative;display:block;padding:1rem 3rem 1rem 1.2rem;border:1px solid rgba(125,243,255,.6);border-radius:14px;background:rgba(11,114,133,.22);text-decoration:none;box-shadow:inset 0 0 16px rgba(20,184,166,.18)}
+.tile:hover{background:rgba(11,114,133,.5);box-shadow:0 0 24px -6px var(--aqua)}
+.tile span{display:block;color:#a7ece4;font-size:.95rem}
+.tile strong{font-weight:500;font-size:1.12rem;color:#fff}
+.tile i{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-style:normal;font-size:1.3rem;color:var(--aqua)}
+footer{padding:0 20px 2.4rem;text-align:center;color:var(--silver);font-size:.95rem}
+
+/* Title in chrome: a picture made of the site's own heading letters. The words stay in the h1 as real text. */
+.said{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.title{--H:min(58px,calc((100vw - 40px)/7));width:100%;margin:0}
+.row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px calc(var(--H)*.42);filter:drop-shadow(0 3px 4px rgb(0 0 0/.8))}
+.row i{display:block;width:calc(var(--H)*var(--n)/161);height:var(--H);background:url(fx/staytuned.webp) calc(var(--H)*var(--x)/161*-1) 0/calc(var(--H)*1655/161) 100% no-repeat}
+.row i:nth-child(1){--n:732;--x:0}.row i:nth-child(2){--n:899;--x:756}
+
+body.front{display:flex;flex-direction:column}
+.front main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.6rem;width:100%;max-width:1160px;margin:0 auto;padding:2.4rem 20px;text-align:center}
+.front main>*{max-width:100%}
+.front .sub{max-width:40rem;margin:0}
+.front .words{width:min(64rem,100%)}
+.front .words h2{margin:0 0 1.4rem;font-weight:700;font-size:clamp(1.25rem,3vw,1.7rem)}
+.front .words{container-type:inline-size}
+.front .tiles{grid-template-columns:minmax(0,1fr);max-width:34rem;margin:0 auto;text-align:left}
+@container(min-width:48rem){.front .tiles{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}.front .tile{padding-left:1.1rem;padding-right:2.6rem}}
+@container(max-width:19rem){.front .tile{padding:1rem 14px;text-align:center}.front .tile i{display:none}}
+@media(max-width:640px){body.front.deco .words{padding:2.4rem 24px}}
+
+/* The egg melts into the stars at its edges; its light glows slowly, never a flash */
+.scene{--m:radial-gradient(closest-side,#000 72%,transparent);position:relative;width:min(900px,100%,76vh);aspect-ratio:16/9;margin:-.4rem 0;-webkit-mask:var(--m);mask:var(--m)}
+.scene img{display:block;width:100%;height:100%;object-fit:cover}
+.scene::after{content:"";position:absolute;left:47.4%;top:31%;width:46%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,rgb(190 255 250/.75),rgb(45 212 205/.34) 38%,transparent);mix-blend-mode:screen;opacity:.35;animation:glow 5s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.12}to{opacity:.8}}
+@media(prefers-reduced-motion:reduce){.scene::after{animation:none}}
+@media(max-width:640px){
+  .front main>.scene{--m:linear-gradient(transparent,#000 12% 88%,transparent);width:calc(100% + 40px);max-width:none;aspect-ratio:1}
+  .scene img{object-position:46% 50%}.scene::after{left:49%;width:76%}
+}

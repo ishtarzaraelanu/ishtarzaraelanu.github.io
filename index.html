@@ -2,10 +2,37 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Opens The Mess Hall. When the cockpit is ready, its index.html replaces this file; messhall.html keeps its address. -->
-<meta http-equiv="refresh" content="0; url=messhall.html">
+<!-- The front page until the cockpit is ready. Then the cockpit's index.html replaces this file. -->
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Mess Hall | Ishtar Zarael Anu</title>
+<title>Stay Tuned | Ishtar Zarael Anu</title>
+<meta name="description" content="The website of Ishtar Zarael Anu is on its way. In the meantime, check out the Mess Hall, the Space Lounge and The Zebra Crossings Project.">
+<meta property="og:title" content="Stay Tuned | Ishtar Zarael Anu">
+<meta property="og:description" content="Something new is about to hatch. In the meantime, check out the Mess Hall, the Space Lounge and The Zebra Crossings Project.">
+<meta property="og:image" content="https://ishtarzaraelanu.github.io/cosmicegg.webp">
+<meta property="og:url" content="https://ishtarzaraelanu.github.io/">
+<link rel="preload" as="image" href="bg/teal-milky-way.webp">
+<link rel="preload" as="image" href="cosmicegg.webp">
+<link rel="stylesheet" href="front.css">
+<link rel="stylesheet" href="backgrounds.css">
+<link rel="stylesheet" href="panels.css">
 </head>
-<body><p><a href="messhall.html">The Mess Hall</a></p></body>
+<body class="deco night silver bg bg-stars front">
+<main id="main">
+  <h1 class="title"><span class="said">Stay Tuned</span><span class="row" aria-hidden="true"><i></i><i></i></span></h1>
+  <p class="sub">Something New Is About to Hatch</p>
+  <div class="scene"><img src="cosmicegg.webp" width="1920" height="1080" alt="A silver egg engraved with Art Deco lines, floating in space with small moons circling it; its shell is cracking open and teal light pours out"></div>
+  <section class="words">
+    <h2>In the Meantime, Check Out</h2>
+    <div class="tiles">
+      <a class="tile" href="messhall.html"><span>Community forums</span><strong>The Mess Hall</strong><i aria-hidden="true">&#8594;</i></a>
+      <a class="tile" href="spacelounge"><span>Live chat room</span><strong>The Space Lounge</strong><i aria-hidden="true">&#8594;</i></a>
+      <a class="tile" href="zebra.html"><span>EDS and hypermobility resources</span><strong>The Zebra Crossings Project</strong><i aria-hidden="true">&#8594;</i></a>
+    </div>
+  </section>
+</main>
+<footer>Ishtar Zarael Anu &middot; Obsidian Mirror Arts &amp; Publications</footer>
+</body>
 </html>
