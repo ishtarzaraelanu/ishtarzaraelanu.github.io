@@ -195,6 +195,8 @@
   function open(d) {
     var body = $('bigbody');
     function fill(d) {
+      /* Yes, No, Maybe and Upgrade are the whole answer: no line about the book */
+      if ($('bookline')) $('bookline').hidden = isAnswer(d.deck, d.i);
       body.textContent = '';
       var pic = el('div', 'bigpic'); pic.appendChild(picture(d));
       var t = el('div', 'bigwords');

@@ -116,6 +116,15 @@ footer{padding:1.6rem 18px 2.4rem;text-align:center;color:var(--silver)}
 .nextrow{margin-top:1rem}
 
 /* ===== the three apps ===== */
+/* the free book: a large button near the top, and a line under the cards */
+.getbook{text-align:center;margin:1.3rem auto 0}
+.getbook .btn{min-height:58px;padding:.8rem 2rem;font-size:1.25rem;text-align:center}
+.getbook p{margin:.7rem auto 0;text-wrap:balance}
+.hero .getbook{margin-bottom:1.6rem}
+@media(max-width:560px){.getbook .btn{padding:.8rem 1.1rem;font-size:1.15rem;max-width:calc(100% - 1.5rem)}}
+.bookline{text-align:center;margin:1.3rem auto .4rem}
+.bookline a{color:var(--glow)}
+.bookline[hidden]{display:none}
 .draft{display:inline-block;font-size:.88rem;color:var(--soft);border:1px dashed var(--line);border-radius:6px;padding:.1rem .6rem}
 .hero{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,5vw,60px);align-items:center;padding:.4rem 0 1.8rem}
 .hero .cv{width:100%}
