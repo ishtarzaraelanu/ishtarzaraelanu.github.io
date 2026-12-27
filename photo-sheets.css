@@ -1,0 +1,19 @@
+/* Written by add_photos.py: where each photo sits on its picture sheet */
+.ph{display:block;width:100%;aspect-ratio:var(--r);background-repeat:no-repeat}
+.k191{--r:1.50161;background-image:url(family/s32.jpg);background-size:201.1445% 382.1697%;background-position:99.9293% 94.2139%}
+.k192{--r:1.31391;background-image:url(family/s32.jpg);background-size:201.1445% 334.3985%;background-position:0.0707% 99.9599%}
+.k193{--r:0.85408;background-image:url(family/s33.jpg);background-size:193.8861% 302.1459%;background-position:0.0892% 0.0354%}
+.k194{--r:0.73319;background-image:url(family/s33.jpg);background-size:225.8537% 302.1459%;background-position:93.7209% 0.0354%}
+.k195{--r:0.68383;background-image:url(family/s33.jpg);background-size:242.1548% 302.1459%;background-position:0.0736% 50.0000%}
+.k196{--r:0.71888;background-image:url(family/s33.jpg);background-size:230.3483% 302.1459%;background-position:92.2901% 50.0000%}
+.k197{--r:0.66381;background-image:url(family/s33.jpg);background-size:249.4612% 302.1459%;background-position:0.0721% 99.9646%}
+.k198{--r:0.79041;background-image:url(family/s33.jpg);background-size:209.5023% 302.1459%;background-position:99.9174% 99.9646%}
+.k199{--r:0.49285;background-image:url(family/s34.jpg);background-size:295.0653% 302.1459%;background-position:0.0744% 0.0354%}
+.k200{--r:0.74034;background-image:url(family/s34.jpg);background-size:196.4251% 302.1459%;background-position:99.8998% 0.0354%}
+.k201{--r:0.66524;background-image:url(family/s34.jpg);background-size:218.6022% 302.1459%;background-position:0.0907% 50.0000%}
+.k202{--r:0.67525;background-image:url(family/s34.jpg);background-size:215.3602% 302.1459%;background-position:91.5519% 50.0000%}
+.k203{--r:0.70243;background-image:url(family/s34.jpg);background-size:207.0265% 302.1459%;background-position:0.0951% 99.9646%}
+.k204{--r:0.65737;background-image:url(family/s34.jpg);background-size:221.2187% 302.1459%;background-position:89.4973% 99.9646%}
+.k205{--r:0.66524;background-image:url(family/s35.jpg);background-size:252.0430% 139.9857%;background-position:0.0707% 0.1789%}
+.k206{--r:1.38279;background-image:url(family/s35.jpg);background-size:167.6681% 193.5707%;background-position:99.8943% 0.1057%}
+.k207{--r:1.50323;background-image:url(family/s35.jpg);background-size:167.6681% 210.4301%;background-position:99.8943% 99.9026%}
