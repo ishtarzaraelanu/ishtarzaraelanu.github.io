@@ -101,3 +101,15 @@ document.addEventListener('click',function(e){
   el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');
   setTimeout(function(){el.classList.remove('flash');},700);
 });
+
+/* Direct links such as messhall.html#eds: the roster, forum lights and fonts load after the page and
+   push it down, so keep the chosen forum in view for the first seconds, until the visitor moves. */
+(function(){
+  var el=location.hash.length>1&&document.getElementById(location.hash.slice(1));
+  if(!el||!window.ResizeObserver)return;
+  var watch=new ResizeObserver(function(){el.scrollIntoView({block:'center',behavior:'instant'});});
+  function stop(){watch.disconnect();}
+  ['touchstart','wheel','keydown','mousedown'].forEach(function(n){addEventListener(n,stop,{once:true,passive:true});});
+  setTimeout(stop,6000);
+  watch.observe(document.body);
+})();

@@ -177,3 +177,5 @@ html{overflow-x:clip}
 .roster tr.admiral td{background:rgba(180,76,255,.12);color:#f2e6ff}
 @media(min-width:600px){.ranks{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.ranks{grid-template-columns:repeat(6,1fr)}}
+/* the forum a direct link points to */
+.cat:target{border-color:var(--teal2);box-shadow:0 0 18px -2px var(--teal)}
