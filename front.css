@@ -43,7 +43,8 @@ body.front{display:flex;flex-direction:column}
 .front .words h2{margin:0 0 1.4rem;font-weight:700;font-size:clamp(1.25rem,3vw,1.7rem)}
 .front .words{container-type:inline-size}
 .front .tiles{grid-template-columns:minmax(0,1fr);max-width:34rem;margin:0 auto;text-align:left}
-@container(min-width:36rem){.front .tiles{grid-template-columns:repeat(2,minmax(0,1fr));max-width:48rem}}
+@container(min-width:36rem){.front .tiles{display:flex;flex-wrap:wrap;justify-content:center;max-width:48rem}.front .tile{flex:0 0 calc((100% - 1rem)/2)}}
+@container(min-width:48rem){.front .tiles{max-width:none}.front .tile{flex-basis:calc((100% - 2rem)/3);padding-left:1.1rem;padding-right:2.6rem}}
 @container(max-width:19rem){.front .tile{padding:1rem 14px;text-align:center}.front .tile i{display:none}}
 @media(max-width:640px){body.front.deco .words{padding:2.4rem 24px}}
 
