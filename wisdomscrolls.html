@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wisdom Scrolls Oracle | Ishtar Zarael Anu</title>
+<meta name="description" content="The Wisdom Scrolls Oracle by Ishtar Zarael Anu, a free card app. Draw one scroll or more to ponder.">
+<link rel="stylesheet" href="cards.css">
+<link rel="manifest" href="wisdom-scrolls.webmanifest">
+<link rel="apple-touch-icon" href="cards/icon-scrolls.png">
+<link rel="icon" type="image/png" href="cards/icon-scrolls.png">
+<meta name="apple-mobile-web-app-title" content="Wisdom Scrolls">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#060508">
+</head>
+<body class="scrolls">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="wrap"><nav class="nav" aria-label="Site"><a href="fromacrosstheveil.html">&#8592; From Across the Veil</a><!-- Until the cockpit is live, this link opens the Mess Hall. Then change it back to: href="index.html", Cockpit. --><a href="messhall.html">Mess Hall</a></nav></header>
+<main class="wrap" id="main" data-deck="scrolls">
+<div class="hero">
+<div class="cover"><span class="cv c1" role="img" aria-label="Cover of The Wisdom Scrolls Oracle"></span></div>
+<div class="words">
+<div class="title"><h1>The Wisdom Scrolls Oracle</h1><p class="sub">The Lost Cosmic Tree Divination System, Volume 2</p></div>
+<div class="opts">
+<div role="group" aria-labelledby="l1"><p class="ask" id="l1">Choose a Spread</p><div class="chips" id="spreads"></div></div>
+<div class="checks"><label><input type="checkbox" id="reversals" checked>Reversed cards</label></div>
+<button type="button" id="go">Open the scrolls</button>
+<noscript>This app needs JavaScript turned on.</noscript>
+</div></div></div>
+<div id="table" hidden>
+<div class="bar"><span id="hint" role="status"></span><button type="button" class="chip" id="all">Turn them all</button></div>
+<div id="spread" class="spread"></div>
+<div id="entries"></div>
+</div>
+<section class="lookup"><h2>Read a Scroll</h2><p class="ask">Choose any scroll by name.</p><div class="chips" id="look"></div></section>
+<section class="deep"><h2>Go Deeper</h2><p>The Scrolls also add extra advice or thoughts to a reading. Suggested: Tarot first. Each deck opens its own app.</p><div class="chips nextrow"><a class="btn" href="crystaltarot.html">The Crystal Tarot of Atlantis</a><a class="btn" href="mirrorofemotion.html">The Mirror of Emotion Oracle</a></div></section>
+<section class="deep buy"><h2>Buy the Printed Deck</h2><p>The Wisdom Scrolls Oracle is available as a printed deck from MakePlayingCards.</p><div class="chips nextrow"><a class="btn" href="https://www.makeplayingcards.com/sell/ascension-forge" target="_blank" rel="noopener">Buy the Printed Deck</a></div></section>
+</main>
+<footer>&#169; Ishtar Zarael Anu</footer>
+<dialog id="big" aria-labelledby="bigname"><div class="closebar"><button type="button" class="chip" id="close">Close</button></div><div id="bigbody"></div></dialog>
+<script src="cards-data.js" defer></script>
+<script src="cards.js" defer></script>
+</body>
+</html>

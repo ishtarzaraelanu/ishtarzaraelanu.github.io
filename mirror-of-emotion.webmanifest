@@ -1,0 +1,17 @@
+{
+ "id": "mirrorofemotion.html",
+ "name": "The Mirror of Emotion Oracle",
+ "short_name": "Mirror of Emotion",
+ "start_url": "mirrorofemotion.html",
+ "scope": "mirrorofemotion.html",
+ "display": "standalone",
+ "background_color": "#03141d",
+ "theme_color": "#03141d",
+ "icons": [
+  {
+   "src": "cards/icon-mirror.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

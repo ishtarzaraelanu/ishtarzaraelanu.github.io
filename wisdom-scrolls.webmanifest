@@ -1,0 +1,17 @@
+{
+ "id": "wisdomscrolls.html",
+ "name": "The Wisdom Scrolls Oracle",
+ "short_name": "Wisdom Scrolls",
+ "start_url": "wisdomscrolls.html",
+ "scope": "wisdomscrolls.html",
+ "display": "standalone",
+ "background_color": "#08070b",
+ "theme_color": "#08070b",
+ "icons": [
+  {
+   "src": "cards/icon-scrolls.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

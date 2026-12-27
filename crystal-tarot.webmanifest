@@ -1,0 +1,17 @@
+{
+ "id": "crystaltarot.html",
+ "name": "The Crystal Tarot of Atlantis",
+ "short_name": "Crystal Tarot",
+ "start_url": "crystaltarot.html",
+ "scope": "crystaltarot.html",
+ "display": "standalone",
+ "background_color": "#04141f",
+ "theme_color": "#04141f",
+ "icons": [
+  {
+   "src": "cards/icon-tarot.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
