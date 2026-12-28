@@ -35,7 +35,7 @@
     return (h ? h + ':' + (m < 10 ? '0' : '') : '') + m + ':' + (x < 10 ? '0' : '') + x;
   }
   function show() {
-    var s = songs[here], on = loaded === here && !audio.paused;
+    var s = songs[here], on = loaded === here && !audio.paused && !audio.error;
     title.textContent = s.name; bank.textContent = s.bank;
     deck.classList.toggle('on', on); shimmer.classList.toggle('on', on);
     orb.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + s.name);
