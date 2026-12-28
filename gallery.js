@@ -70,6 +70,19 @@
     });
     menu.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); } });
   });
+
+  /* Portals: the link buttons send up silver stars, then open as usual */
+  document.querySelectorAll('.uranus .tile').forEach(function (link) {
+    var going = 0, ready = false;
+    link.addEventListener('click', function (e) {
+      if (ready || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || calm.matches || !link.animate) return;
+      e.preventDefault();
+      var r = link.getBoundingClientRect(), byKey = !e.detail;
+      sparkle(byKey ? r.left + r.width / 2 : e.clientX, byKey ? r.top + r.height / 2 : e.clientY, 70);
+      clearTimeout(going);
+      going = setTimeout(function () { ready = true; link.click(); ready = false; }, WAIT);
+    });
+  });
 })();
 /* Art Gallery: light slides across the silver frame of a touched picture, then the picture opens.
    Evolutions: touching any stage opens the piece and melts it from its first version into its last. The pictures themselves are never changed:
