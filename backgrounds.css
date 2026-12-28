@@ -92,3 +92,14 @@ html:has(>.bg-greg){background:#d8d5d4}
 html:has(>.bg-dad){background:#254134}
 html:has(>.bg-zebra){background:#074a57}
 @media print{html:has(>.bg){background:#fff}}
+
+/* While a song plays, soft light moves over the peacock feathers (musick.js adds the layer). It only brightens what is already bright, so the dark stays dark */
+.shimmer{position:fixed;inset:0;height:100lvh;z-index:-1;overflow:hidden;pointer-events:none;mix-blend-mode:color-dodge;opacity:0;transition:opacity 2.4s}
+.shimmer.on{opacity:1}
+.shimmer i{position:absolute;inset:-60% -80%;animation:shimmer 17s ease-in-out infinite alternate;animation-play-state:paused}
+.shimmer.on i{animation-play-state:running}
+.shimmer i:first-child{background:repeating-linear-gradient(118deg,rgb(0 0 0/0) 0 190px,rgb(70 214 205/.42) 290px,rgb(170 235 240/.5) 330px,rgb(94 48 235/.4) 400px,rgb(0 0 0/0) 520px 640px)}
+.shimmer i:last-child{animation-duration:11s;animation-name:shimmer2;background:repeating-linear-gradient(68deg,rgb(0 0 0/0) 0 260px,rgb(20 184 166/.3) 360px,rgb(150 120 255/.34) 420px,rgb(0 0 0/0) 530px 830px)}
+@keyframes shimmer{from{transform:translate3d(-14%,-4%,0)}to{transform:translate3d(16%,5%,0)}}
+@keyframes shimmer2{from{transform:translate3d(15%,3%,0)}to{transform:translate3d(-13%,-3%,0)}}
+@media(prefers-reduced-motion:reduce),print{.shimmer{display:none}}

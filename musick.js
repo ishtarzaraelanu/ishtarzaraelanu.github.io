@@ -11,6 +11,11 @@
   var $ = function (c) { return box.querySelector(c); };
   var deck = $('.deck'), orb = $('.orb'), prev = $('.prev'), next = $('.next'), seek = $('.seek'),
     title = $('.now-title'), bank = $('.now-bank'), at = $('.at'), left = $('.of'), note = $('.deck-note');
+  /* The feathers behind the page shimmer while a song plays (backgrounds.css) */
+  var shimmer = document.createElement('div');
+  shimmer.className = 'shimmer'; shimmer.setAttribute('aria-hidden', 'true');
+  shimmer.appendChild(document.createElement('i')); shimmer.appendChild(document.createElement('i'));
+  document.body.insertBefore(shimmer, document.body.firstChild);
   var audio = new Audio(), here = 0, loaded = -1, dragging = false;
   audio.preload = 'none';
 
@@ -32,7 +37,7 @@
   function show() {
     var s = songs[here], on = loaded === here && !audio.paused;
     title.textContent = s.name; bank.textContent = s.bank;
-    deck.classList.toggle('on', on);
+    deck.classList.toggle('on', on); shimmer.classList.toggle('on', on);
     orb.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + s.name);
     songs.forEach(function (o, i) {
       var me = i === here && loaded === i;
