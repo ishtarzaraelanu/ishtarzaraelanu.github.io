@@ -220,3 +220,15 @@ html:has(>.tarot){background:#04141f}
 /* No white flash between pages: the page itself is dark from its first moment (color-scheme in the HTML; buttons and players keep their usual look), and pages fade into each other. */
 :root{color-scheme:light}
 @media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}}
+
+/* Fairy dust from a turning card: silver, or gold for the Wisdom Scrolls */
+.dust{--m1:#c3ceda;--m2:#6f7f95;--m3:#e4ebf2;--m4:#a8b6c6;--edge:#3d4c64;--halo:rgb(203 217 230/.9);position:fixed;inset:0;z-index:60;overflow:hidden;pointer-events:none}
+.scrolls .dust{--m1:#ecd58a;--m2:#a8832a;--m3:#fff3cf;--m4:#D4AF37;--edge:#4a3a12;--halo:rgb(212 175 55/.9)}
+.dust i{position:absolute;opacity:0;filter:drop-shadow(0 0 1px var(--edge)) drop-shadow(0 0 3px var(--halo))}
+.dust i::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#fff 0 16%,var(--m1) 34%,var(--m2) 100%);clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%)}
+.dust .d1::before{background:radial-gradient(circle,#fff 0 30%,var(--m3) 60%,var(--m4) 100%)}
+.dust .d2::before{inset:28%;border-radius:50%;clip-path:none;background:radial-gradient(circle at 35% 30%,#fff 0 22%,var(--m1) 50%,var(--m2) 100%)}
+/* Silver sparkles are all stars, bright at the heart, with a dark rim so they show on the pale Tarot cards */
+:is(.tarot,.mirror) .dust{--m1:#fff;--m2:#b9cbdc;--m3:#fff;--m4:#d3e2ee;--edge:#1b2a4a;--halo:rgb(226 240 250/.95)}
+:is(.tarot,.mirror) .dust i::before{inset:-14%}
+:is(.tarot,.mirror) .dust .d2::before{inset:4%;border-radius:0;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);background:radial-gradient(circle,#fff 0 30%,var(--m3) 60%,var(--m4) 100%)}

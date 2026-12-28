@@ -125,6 +125,7 @@
     }
     name();
     b.addEventListener('click', function () { if (d.up) { open(d); } else { turn(d); } });
+    d.button = b;
     d.show = function () { d.up = true; b.classList.add('up'); name(); };
     return b;
   }
@@ -155,7 +156,35 @@
     $('all').hidden = left < 2;
     $('go').textContent = 'Shuffle and draw again';
   }
-  function turn(d) { d.show(); entries(); status(); keep(); }
+  function turn(d) { d.show(); dust([d]); entries(); status(); keep(); }
+
+  /* Fairy dust: sparkles in the deck's own metal float up from a card as it turns (colours in cards.css).
+     Turning a whole spread shares the sparkles out, so it stays light. None with Reduce Motion on. */
+  function between(a, b) { return a + Math.random() * (b - a); }
+  function dust(turned) {
+    if (!turned.length || !document.body.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var box = el('div', 'dust'), each = turned.length === 1 ? 26 : Math.max(7, Math.round(56 / turned.length)), left = 0;
+    box.setAttribute('aria-hidden', 'true');
+    turned.forEach(function (d) {
+      var r = d.button.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      for (var n = 0; n < each; n++) {
+        var s = el('i', 'd' + (n % 3)), size = between(7, turned.length === 1 ? 20 : 15), side = n % 4;
+        var drift = between(-30, 30), rise = between(50, 150), spin = between(-120, 120);
+        s.style.width = s.style.height = size + 'px';
+        s.style.left = (side === 0 ? r.left : side === 1 ? r.right : between(r.left, r.right)) + between(-6, 6) + 'px';
+        s.style.top = (side < 2 ? between(r.top, r.bottom) : side === 2 ? r.top : between(r.top, r.bottom)) + 'px';
+        box.appendChild(s); left++;
+        s.animate([
+          { transform: 'translate(-50%,-50%) scale(0)', opacity: 0 },
+          { transform: 'translate(calc(-50% + ' + drift * .3 + 'px),calc(-50% - ' + rise * .25 + 'px)) scale(1) rotate(' + spin * .3 + 'deg)', opacity: 1, offset: .22 },
+          { transform: 'translate(calc(-50% + ' + drift * .8 + 'px),calc(-50% - ' + rise * .65 + 'px)) scale(.6) rotate(' + spin * .7 + 'deg)', opacity: .95, offset: .6 },
+          { transform: 'translate(calc(-50% + ' + drift + 'px),calc(-50% - ' + rise + 'px)) scale(0) rotate(' + spin + 'deg)', opacity: 0 }
+        ], { duration: between(900, 1600), delay: between(120, 420), easing: 'ease-out', fill: 'both' }).onfinish = function () { if (!--left) box.remove(); };
+      }
+    });
+    if (left) document.body.appendChild(box);
+  }
 
   /* The reading stays on the table when someone opens another app and comes back. */
   function keep() {
@@ -236,7 +265,8 @@
   if ($('extras')) $('extras').addEventListener('change', function () { state.extras = this.checked; });
   $('go').addEventListener('click', deal);
   $('all').addEventListener('click', function () {
-    state.drawn.forEach(function (d) { if (!d.up) d.show(); }); entries(); status(); keep();
+    var down = state.drawn.filter(function (d) { return !d.up; });
+    down.forEach(function (d) { d.show(); }); dust(down); entries(); status(); keep();
   });
 
   /* ---------- look up any card of this deck ---------- */
