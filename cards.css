@@ -232,3 +232,13 @@ html:has(>.tarot){background:#04141f}
 :is(.tarot,.mirror) .dust{--m1:#fff;--m2:#b9cbdc;--m3:#fff;--m4:#d3e2ee;--edge:#1b2a4a;--halo:rgb(226 240 250/.95)}
 :is(.tarot,.mirror) .dust i::before{inset:-14%}
 :is(.tarot,.mirror) .dust .d2::before{inset:4%;border-radius:0;clip-path:polygon(50% 0,58% 42%,100% 50%,58% 58%,50% 100%,42% 58%,0 50%,42% 42%);background:radial-gradient(circle,#fff 0 30%,var(--m3) 60%,var(--m4) 100%)}
+
+/* Buttons: a polished metal rim on every one, silver or gold to suit the page (the same shades as --rim in panels.css) */
+.tarot,.mirror,.veil{--rim-b:linear-gradient(115deg,#526074 0%,#7b899c 10%,#f8fbfd 18%,#7b899c 27%,#2f3a4b 40%,#526074 50%,#f8fbfd 57%,#7b899c 66%,#526074 76%,#2f3a4b 85%,#7b899c 93%,#526074 100%);--fill:linear-gradient(#0d4354,#062733);--fill2:linear-gradient(#0f8ea4,#0a6274);--deep:#020d16;--on1:linear-gradient(#fff,#cfdae5);--shine:rgb(125 243 255/.5)}
+.mirror{--fill:linear-gradient(#0a3440,#041a24)}
+.scrolls{--rim-b:var(--gold);--fill:linear-gradient(#1b1626,#0a080e);--fill2:linear-gradient(#6d2bf2,#4f13c5);--deep:#000;--on1:linear-gradient(#fffdf4,#ecdfbe);--shine:rgb(94 23 235/.85)}
+:is(.tarot,.mirror,.scrolls) :is(.nav a,.chip,.btn,#go,select){border:3px solid transparent;background:var(--fill) padding-box,var(--rim-b) border-box;box-shadow:0 0 0 1px var(--deep),inset 0 0 0 1px var(--deep),inset 0 2px 1px rgb(255 255 255/.22),0 7px 16px -7px #000}
+:is(.tarot,.mirror,.scrolls) :is(.btn,#go){background:var(--fill2) padding-box,var(--rim-b) border-box;box-shadow:0 0 0 1px var(--deep),inset 0 0 0 1px var(--deep),inset 0 2px 1px rgb(255 255 255/.3),0 0 22px -4px var(--shine),0 7px 16px -7px #000}
+:is(.tarot,.mirror,.scrolls) .chip:is([aria-pressed=true],#go){color:#0c1c2b;background:var(--on1) padding-box,var(--rim-b) border-box;text-shadow:none}
+body.veil.deco.silver :is(.btn,.nav a){border-width:3px!important;box-shadow:0 0 0 1px var(--deep),inset 0 0 0 1px var(--deep),inset 0 2px 1px rgb(255 255 255/.28),0 0 22px -6px var(--shine),0 7px 16px -7px #000}
+@media(hover:hover){:is(.tarot,.mirror,.scrolls) :is(.nav a,.chip:not([aria-pressed=true]),.btn,#go):hover{filter:brightness(1.18)}}
