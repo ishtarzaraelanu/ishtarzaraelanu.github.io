@@ -1,31 +1,3 @@
-/* Art Gallery: "Digital Transmutation" at the top plays silently by itself (the film has no sound), with no title or button.
-   Tapping the film pauses it and tapping again plays it. For visitors with Reduce Motion on, it stays on a still picture until they tap it. */
-(function () {
-  'use strict';
-  var film = document.querySelector('.film video');
-  if (!film) return;
-  var still = matchMedia('(prefers-reduced-motion: reduce)').matches, wanted = !still, STILL_AT = 10;
-
-  function play() { var p = film.play(); if (p) p.catch(function () {}); }
-  function toggle() { wanted = film.paused; if (wanted) play(); else film.pause(); }
-
-  film.removeAttribute('controls');
-  film.muted = true;
-  film.tabIndex = 0;
-  film.addEventListener('click', toggle);
-  film.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); } });
-
-  if (still) {
-    film.preload = 'auto';
-    if (film.readyState > 0) film.currentTime = STILL_AT;
-    else film.addEventListener('loadedmetadata', function () { film.currentTime = STILL_AT; }, { once: true });
-  }
-  /* It rests while it is off the screen */
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (e) {
-    if (!e[e.length - 1].isIntersecting) film.pause(); else if (wanted) play();
-  }).observe(film);
-  else if (wanted) play();
-})();
 /* Page menus, on every page that has one: touching an option sends up silver sparkles, then the menu closes and the visitor goes there.
    With Reduce Motion on there are no sparkles and no wait. */
 (function () {
