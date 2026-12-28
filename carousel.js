@@ -386,9 +386,15 @@ document.querySelectorAll('.tracks audio').forEach((a) => {
     li.prepend(key);
     return { li, key, name: li.querySelector('h4').textContent, time: li.querySelector('time').textContent, src: li.dataset.song };
   });
+  /* The feathers behind the page shimmer while a song plays (backgrounds.css) */
+  const shimmer = document.createElement('div');
+  shimmer.className = 'shimmer'; shimmer.setAttribute('aria-hidden', 'true');
+  shimmer.append(document.createElement('i'), document.createElement('i'));
+  if (document.body.matches('.bg-musick')) document.body.prepend(shimmer);
   const clock = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
   const show = () => {
     const on = !audio.paused;
+    shimmer.classList.toggle('on', on && !audio.error);
     $('.now').textContent = songs[here].name;
     deck.classList.toggle('on', on);
     big.setAttribute('aria-label', (on ? 'Pause ' : 'Play ') + songs[here].name);
