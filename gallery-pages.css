@@ -400,3 +400,12 @@ figcaption a{display:inline!important;color:#0a5f70}
 /* An evolution melting from its first version into its last */
 .melt{position:relative;display:block;flex:none;cursor:pointer}.view .pic[hidden]{display:none}
 @media(prefers-reduced-motion:reduce){.gleam{display:none}}
+
+/* Pan and Daemonia, on a sheet of their own that is only fetched once a cover is tapped */
+.s5{background-image:url(art-5.webp)}
+.i95{--r:.7146;aspect-ratio:686/960;background-size:193.2945% 100%;background-position:0 0}
+.i96{--r:.6667;aspect-ratio:640/960;background-size:207.1875% 100%;background-position:100% 0}
+.pic>b{display:none}
+.pic.veiled{display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:.6rem;cursor:pointer;background:radial-gradient(circle at 50% 40%,#28456b,#14233f 62%,#0c1629)}
+.view .pic.veiled{position:relative;z-index:2}
+.pic.veiled>b{display:block;font-weight:500;font-size:1.12rem;line-height:1.5;text-align:center;color:#f1f5f9;text-shadow:0 1px 3px #050b18}

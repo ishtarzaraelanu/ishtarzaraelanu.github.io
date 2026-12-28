@@ -242,3 +242,23 @@
     return { prepare: prepare, play: play };
   })();
 })();
+/* Art Gallery: a picture with artistic nudity waits behind a cover. The first tap uncovers it, here and in the large view, and the next one opens it as usual */
+(function () {
+  'use strict';
+  if (!document.querySelector('.veiled')) return;
+  function uncover(e) {
+    var t = e.target.closest ? e.target.closest('figure>a,.veiled') : null, pic = t && (t.matches('.veiled') ? t : t.querySelector('.veiled'));
+    if (!pic) return;
+    if (e.type === 'keydown' && (t !== pic || (e.key !== 'Enter' && e.key !== ' '))) return;
+    e.preventDefault(); e.stopPropagation();
+    var id = /\bi\d+\b/.exec(pic.className)[0];
+    document.querySelectorAll('.veiled.' + id).forEach(function (p) {
+      var a = p.closest('figure>a');
+      p.classList.remove('veiled');
+      if (a) a.setAttribute('aria-label', a.parentNode.querySelector('strong').textContent + ': see it larger');
+      else { p.setAttribute('role', 'img'); p.removeAttribute('tabindex'); p.setAttribute('aria-label', p.dataset.name); }
+    });
+  }
+  document.addEventListener('click', uncover, true);
+  document.addEventListener('keydown', uncover, true);
+})();
