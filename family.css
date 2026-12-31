@@ -346,3 +346,8 @@ button.big:focus-visible,.tap:focus-visible,.slide:focus-visible,.turn button:fo
 .people .soon{color:#fff;text-align:center}.people .soon em{font-family:inherit;font-size:.9rem}
 .soon em{display:block;margin-top:.4rem;font-style:italic;font-weight:400;font-size:1rem}.legacy .door p.soon{font-style:italic}
 @media(max-width:760px){.kin div.soon{grid-template-columns:minmax(0,1fr);gap:1.1rem;text-align:center}}
+
+/* Grandma Pearl at 18 and Grandpa Ted’s artwork */
+.g1{--r:0.67000;background-image:url(family/s46.webp);background-size:355.3387% 100%;background-position:0.0000% 0}
+.g2{--r:0.80000;background-image:url(family/s46.webp);background-size:297.5962% 100%;background-position:43.0657% 0}
+.g3{--r:0.88923;background-image:url(family/s46.webp);background-size:267.7336% 100%;background-position:100.0000% 0}
