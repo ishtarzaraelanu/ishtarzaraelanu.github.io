@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ishtarzaraelanu.github.io/sitemap.xml
