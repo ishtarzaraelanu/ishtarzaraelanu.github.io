@@ -351,3 +351,5 @@ button.big:focus-visible,.tap:focus-visible,.slide:focus-visible,.turn button:fo
 .g1{--r:0.67000;background-image:url(family/s46.webp);background-size:355.3387% 100%;background-position:0.0000% 0}
 .g2{--r:0.80000;background-image:url(family/s46.webp);background-size:297.5962% 100%;background-position:43.0657% 0}
 .g3{--r:0.88923;background-image:url(family/s46.webp);background-size:267.7336% 100%;background-position:100.0000% 0}
+.notes{display:grid;grid-template-columns:1fr 270px;gap:2.4rem;align-items:start}.notes figure{margin:0}.notes figcaption{margin-top:.6rem;font-size:.95rem}
+@media(max-width:760px){.notes{grid-template-columns:1fr;gap:1.6rem}.notes figure{max-width:300px}}
