@@ -444,3 +444,139 @@ document.querySelectorAll('.tracks audio').forEach((a) => {
   audio.preload = 'metadata'; audio.src = songs[0].src;
   deck.hidden = false; show(); meter();
 })();
+
+// Three quiet effects. Visitors with Reduce Motion on see none of them; the pictures themselves are never changed.
+(function () {
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const layer = (name) => {
+    const c = document.createElement('canvas');
+    c.className = name; c.setAttribute('aria-hidden', 'true');
+    return c;
+  };
+
+  // Les: touch the white dragon and its green eyes glow for a moment. The light is made from the green of the eyes.
+  const dragon = document.querySelector('.dragon'), face = dragon && dragon.querySelector('img');
+  if (face && !still.matches) {
+    const X = 480, Y = 250, W = 360, H = 180;          // the part of the picture that holds both eyes
+    const glow = layer(''), touch = document.createElement('button');
+    touch.type = 'button'; touch.setAttribute('aria-label', 'Make the dragon’s eyes glow');
+    let ready = false, timer = 0;
+    const light = () => {
+      if (still.matches) return;
+      if (!ready) {
+        if (!face.naturalWidth) return;
+        glow.width = W; glow.height = H;
+        const g = glow.getContext('2d');
+        g.drawImage(face, X, Y, W, H, 0, 0, W, H);
+        const px = g.getImageData(0, 0, W, H), d = px.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const green = d[i + 1] - Math.max(d[i], d[i + 2]), much = Math.min(1, Math.max(0, (green - 22) / 60));
+          d[i] = 90 + d[i + 1] * .5; d[i + 1] = 255; d[i + 2] = 110 + d[i + 1] * .1; d[i + 3] = 235 * much;
+        }
+        g.putImageData(px, 0, 0); ready = true;
+      }
+      dragon.classList.add('lit');
+      clearTimeout(timer); timer = setTimeout(() => dragon.classList.remove('lit'), 2200);
+    };
+    touch.addEventListener('click', light);
+    touch.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') light(); });
+    dragon.append(glow, touch);
+    // by themselves: soon after he comes into view, then every few seconds while he stays there
+    let again = 0;
+    const byItself = () => { if (!document.hidden) light(); again = setTimeout(byItself, 6500); };
+    new IntersectionObserver((e) => {
+      clearTimeout(again);
+      if (e[e.length - 1].isIntersecting) again = setTimeout(byItself, 700);
+    }, { threshold: .45 }).observe(dragon);
+  }
+
+  // Greg: now and then one white feather drifts down the page.
+  if (document.body.classList.contains('bg-greg') && !still.matches) {
+    const f = layer('drift'), W = 150, H = 400;
+    f.width = W; f.height = H;
+    const g = f.getContext('2d');
+    let seed = 7;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    const shaft = (t) => [75 + 26 * Math.sin(t * 2.5 - .4) - 8, 12 + t * 376];     // 0 is the tip, 1 the end of the quill
+    g.lineCap = 'round';
+    for (let k = 0; k < 1500; k++) {                   // the vane: fine barbs, sweeping up towards the tip
+      const t = .02 + .7 * rnd(), side = k % 2 ? 1 : -1, [x, y] = shaft(t);
+      const wide = (side > 0 ? 40 : 30) * Math.pow(Math.sin(Math.PI * Math.min(1, t * .95 + .06)), .55) * (.93 + .07 * rnd());
+      const shade = 232 + 23 * rnd() - (side > 0 ? 0 : 8);
+      g.strokeStyle = 'rgba(' + shade + ',' + shade + ',' + (shade + 2) + ',.6)'; g.lineWidth = 1 + rnd();
+      g.beginPath(); g.moveTo(x, y);
+      g.quadraticCurveTo(x + side * wide * .6, y - 8, x + side * wide, y - 26 - 8 * rnd()); g.stroke();
+    }
+    for (let k = 0; k < 420; k++) {                    // the down near the quill: loose and curling
+      const t = .66 + .2 * rnd(), side = k % 2 ? 1 : -1, [x, y] = shaft(t), long = (16 + 34 * rnd()) * (1.25 - (t - .66) * 3);
+      g.strokeStyle = 'rgba(250,249,250,' + (.25 + .35 * rnd()) + ')'; g.lineWidth = .8;
+      g.beginPath(); g.moveTo(x, y);
+      g.bezierCurveTo(x + side * long * .5, y - 6, x + side * long, y + 14 * rnd(), x + side * long * (.8 + .4 * rnd()), y + 10 - 34 * rnd()); g.stroke();
+    }
+    g.strokeStyle = '#d9d2c6'; g.lineWidth = 2.4;
+    g.beginPath(); for (let t = .04; t <= 1; t += .02) { const p = shaft(t); g.lineTo(p[0], p[1]); } g.stroke();
+    g.strokeStyle = '#fffdf8'; g.lineWidth = 1; g.stroke();
+    const fall = () => {
+      if (still.matches) return;
+      if (document.hidden) { setTimeout(fall, 8000); return; }
+      const wide = innerWidth, high = innerHeight, last = 15000 + 3000 * Math.random(), turn = Math.random() < .5 ? 1 : -1;
+      const sway = Math.min(90, wide * .16), x0 = sway + Math.random() * (wide - 2 * sway - 58);
+      let from = 0;
+      document.body.append(f);
+      const step = (now) => {
+        from = from || now;
+        const p = (now - from) / last, a = p * Math.PI * 6.4;
+        if (p >= 1 || still.matches) { f.remove(); if (!still.matches) setTimeout(fall, 22000 + 16000 * Math.random()); return; }
+        const x = x0 + turn * sway * Math.sin(a), y = -190 + (high + 220) * p - 16 * Math.cos(a * 2);
+        f.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) rotate(' + (turn * (38 * Math.cos(a) + 18)).toFixed(2) + 'deg) scaleX(' + (.82 + .18 * Math.cos(a * .7)).toFixed(3) + ')';
+        requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    setTimeout(fall, 4000);
+  }
+
+  // Helen: a slow light passes along the string of pearls in the background picture.
+  if (document.body.classList.contains('bg-helen') && !still.matches) {
+    // where each pearl lies in the picture, and its size, as parts of the picture's width
+    const pearls = [[5, 385, 45], [35, 455, 55], [75, 523, 56], [131, 580, 56], [210, 635, 56], [320, 661, 56], [427, 686, 57], [532, 672, 54],
+      [635, 650, 54], [724, 592, 58], [801, 507, 59], [894, 420, 59], [977, 383, 57]].map((p) => p.map((v) => v / 1040));
+    const c = layer('pearl-light'), g = c.getContext('2d'), LAST = 5200, REST = 6500;
+    document.body.append(c);
+    const lay = () => {                                // the same place and size as the background in backgrounds.css
+      const w = document.documentElement.clientWidth, h = parseFloat(getComputedStyle(document.body, '::before').height) || innerHeight;
+      const small = matchMedia('(max-width:640px)').matches, side = small ? 1.25 * h : Math.max(w, h), dpr = Math.min(2, devicePixelRatio || 1);
+      if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) {
+        c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); c.style.width = w + 'px'; c.style.height = h + 'px';
+      }
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+      return [(w - side) * (small ? .46 : .5), small ? 0 : (h - side) * .3, side];
+    };
+    const pass = () => {
+      if (still.matches) return;
+      if (document.hidden) { setTimeout(pass, 4000); return; }
+      let from = 0;
+      const step = (now) => {
+        from = from || now;
+        const p = (now - from) / LAST, [left, top, side] = lay();
+        if (p >= 1 || still.matches) { if (!still.matches) setTimeout(pass, REST); return; }
+        const at = -2 + p * (pearls.length + 3);
+        pearls.forEach(([px, py, pr], i) => {
+          const s = Math.exp(-Math.pow((i - at) / 1.15, 2));
+          if (s < .02) return;
+          const x = left + px * side, y = top + py * side, r = pr * side, hx = x - r * .08, hy = y - r * .22;
+          g.save(); g.beginPath(); g.arc(x, y, r * .97, 0, 7); g.clip();
+          const m = g.createRadialGradient(hx, hy, 0, hx, hy, r * 1.15);
+          m.addColorStop(0, 'rgba(255,255,255,' + s + ')'); m.addColorStop(.16, 'rgba(255,255,255,' + .8 * s + ')'); m.addColorStop(.42, 'rgba(255,246,240,' + .3 * s + ')'); m.addColorStop(1, 'rgba(255,236,240,0)');
+          g.fillStyle = m; g.fillRect(x - r, y - r, 2 * r, 2 * r); g.restore();
+          const b = g.createRadialGradient(hx, hy, 0, hx, hy, r * 1.7);
+          b.addColorStop(0, 'rgba(255,255,255,' + .3 * s + ')'); b.addColorStop(1, 'rgba(255,255,255,0)');
+          g.fillStyle = b; g.fillRect(x - 2 * r, y - 2 * r, 4 * r, 4 * r);
+        });
+        requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    setTimeout(pass, 1800);
+  }
+})();

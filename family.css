@@ -226,14 +226,27 @@ blockquote.short footer{font-size:.95rem}
 .beast.lion{aspect-ratio:330/603;background-size:363.636% 305.141%;background-position:100.000% 0.000%}
 .beast.owl{aspect-ratio:330/490;background-size:363.636% 375.510%;background-position:100.000% 45.333%}
 .relief .own{text-align:center;margin-inline:auto}
-/* Les: the web's lower edge sits behind the first box, and the dragon comes out from under it */
+/* Les: the web hangs over the right edge of About Les, with the words beside it; the dragon comes out from under it */
+.top.mid{text-align:center}.top.mid .backs{justify-content:center}.made.story>p.mid{text-align:center}
 .fx-les .top::after{content:none!important}.fx-les .top{padding-bottom:20px!important}
-.beast.web{width:min(80%,400px);margin:.5rem auto -14px;filter:drop-shadow(0 10px 14px rgb(0 0 0/.55))}
+.deco .made>.beast.web{float:right;position:relative;z-index:2;width:min(46%,380px);margin:-5.5rem -4.2rem .4rem 1.6rem;filter:drop-shadow(0 10px 14px rgb(0 0 0/.55))}
+.deco .made:has(>.beast.web)::before{content:none}.deco .made:has(>.beast.web)>p{max-width:none}
+@media(max-width:700px){.deco .made>.beast.web{width:48%;margin:-1rem -2.4rem .2rem .7rem}}
 .fx-les .made{position:relative}
-.deco .beast.web+.made{margin-top:0}
 .deco .made:has(+.dragon){margin-bottom:0;z-index:1}
-.dragon{display:block;width:min(100%,860px);height:auto;margin:-6px auto 1.4rem;filter:drop-shadow(0 0 1.5px rgb(215 228 250/.8)) drop-shadow(0 0 26px rgb(150 185 245/.6));pointer-events:none}
+.dragon{position:relative;width:min(100%,860px);margin:-6px auto .4rem}
 .deco .dragon+.made{margin-top:0}
+/* the dragon keeps its own dark background, which fades into the page at the sides and the foot */
+.dragon img{display:block;width:100%;height:auto;-webkit-mask:linear-gradient(90deg,#0000,#000 16% 84%,#0000),linear-gradient(#000 74%,#0000 99%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#0000,#000 16% 84%,#0000),linear-gradient(#000 74%,#0000 99%);mask-composite:intersect}
+/* his eyes glow by themselves every few seconds while he is in view, or at a touch (carousel.js); the light lies over the picture, which stays as it is */
+.dragon canvas{position:absolute;left:36.923%;top:33.647%;width:27.692%;height:24.226%;opacity:0;pointer-events:none;filter:drop-shadow(0 0 3px #7dffa0) drop-shadow(0 0 12px #1fff5a) drop-shadow(0 0 30px rgb(20 255 90/.8));transition:opacity 1.3s ease-in}
+.dragon.lit canvas{opacity:1;transition:opacity .35s ease-out}
+.dragon button{position:absolute;inset:0 8% 6%;border:0;border-radius:40px;padding:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.dragon button:focus-visible{outline:3px solid #e3cd90;outline-offset:-6px}
+/* Greg's white feather and the light along Helen's pearls (carousel.js) */
+.drift{position:fixed;left:0;top:0;z-index:5;width:58px;height:auto;pointer-events:none;filter:drop-shadow(0 5px 6px rgb(52 44 36/.45)) drop-shadow(0 0 1px rgb(70 62 54/.6));will-change:transform}
+.pearl-light{position:fixed;left:0;top:0;z-index:-1;pointer-events:none}
+@media print{.drift,.pearl-light,.dragon canvas{display:none}}
 /* The Burney Relief, between Ishtar's lion and owl */
 .court{display:flex;align-items:flex-end;justify-content:center;gap:clamp(.8rem,3vw,2rem);max-width:46rem;margin:1.4rem auto 1.6rem}
 .court a{flex:0 1 330px}.court img{display:block;width:100%;height:auto;border-radius:12px;border:3px solid transparent;background:var(--rim) border-box;box-sizing:border-box}
@@ -270,14 +283,14 @@ blockquote.short footer{font-size:.95rem}
 .made .sessions .who{margin:.3rem 0 1rem;color:var(--t);font-weight:700}
 .made .sessions .poor{margin-top:1rem;padding-left:1rem;border-left:3px solid var(--g);color:#e6deff}
 .console{--done:0%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.2rem 2rem;align-items:center;margin:1.8rem 0 1.2rem;padding:clamp(1.1rem,3vw,1.9rem);border-radius:20px;border:1px solid rgb(176 150 255/.7);background:radial-gradient(90% 130% at 12% 40%,rgb(94 48 235/.55),transparent 62%),linear-gradient(180deg,#160a42,#070318);box-shadow:inset 0 0 34px rgb(94 48 235/.5),0 0 24px -6px var(--g)}
-.big,.tap{position:relative;flex:none;padding:0;border:0;border-radius:50%;cursor:pointer;color:#fff}
-.big{width:8.6rem;height:8.6rem;background:radial-gradient(circle,#0d0530 66%,transparent 66.5%),conic-gradient(var(--t) var(--done),rgb(176 150 255/.25) 0);box-shadow:0 0 32px 0 var(--p)}
+button.big,.tap{position:relative;flex:none;padding:0;border:0;border-radius:50%;cursor:pointer;color:#fff}
+button.big{width:8.6rem;height:8.6rem;background:radial-gradient(circle,#0d0530 66%,transparent 66.5%),conic-gradient(var(--t) var(--done),rgb(176 150 255/.25) 0);box-shadow:0 0 32px 0 var(--p)}
 .tap{width:52px;height:52px;border:1px solid var(--t);background:radial-gradient(circle at 50% 35%,#7a50ff,#3a18b0 70%);box-shadow:0 0 14px -2px var(--g)}
-.big::before{content:"";position:absolute;inset:20%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#a98dff,#5E30EB 58%,#31149a);box-shadow:0 0 26px 2px rgb(143 107 255/.7)}
-.big:hover,.tap:hover{filter:brightness(1.18)}
-.big::after,.tap::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border-style:solid;border-color:transparent transparent transparent #fff;translate:-36% -50%}
-.big::after{border-width:1.15rem 0 1.15rem 1.85rem}.tap::after{border-width:9px 0 9px 15px}
-.on>.big::after{width:.65rem;height:2rem;border:solid #fff;border-width:0 .5rem;translate:-50% -50%;box-sizing:content-box}
+button.big::before{content:"";position:absolute;inset:20%;border-radius:50%;background:radial-gradient(circle at 50% 35%,#a98dff,#5E30EB 58%,#31149a);box-shadow:0 0 26px 2px rgb(143 107 255/.7)}
+button.big:hover,.tap:hover{filter:brightness(1.18)}
+button.big::after,.tap::after{content:"";position:absolute;left:50%;top:50%;width:0;height:0;border-style:solid;border-color:transparent transparent transparent #fff;translate:-36% -50%}
+button.big::after{border-width:1.15rem 0 1.15rem 1.85rem}.tap::after{border-width:9px 0 9px 15px}
+.on>button.big::after{width:.65rem;height:2rem;border:solid #fff;border-width:0 .5rem;translate:-50% -50%;box-sizing:content-box}
 .on>.tap::after{width:5px;height:18px;border:solid #fff;border-width:0 5px;translate:-50% -50%;box-sizing:content-box}
 .made .sessions .now{margin-bottom:.8rem;font:700 clamp(1.2rem,3vw,1.7rem)/1.3 Orbitron,sans-serif;color:#f1ecff;text-shadow:0 0 14px var(--g);overflow-wrap:anywhere}
 .beat{display:flex;align-items:flex-end;gap:5px;height:2.4rem;margin-bottom:.5rem;overflow:hidden}
@@ -302,8 +315,8 @@ blockquote.short footer{font-size:.95rem}
 .made .sessions .songs p{font-size:1rem;line-height:1.45;color:#ddd3ff}
 .songs time{color:var(--t);font-variant-numeric:tabular-nums}
 .made .sessions .line{margin-top:1.4rem;color:#e6deff}
-.big:focus-visible,.tap:focus-visible,.slide:focus-visible,.turn button:focus-visible{outline:3px solid #fff;outline-offset:3px}
-@media(max-width:700px){.sessions{margin-inline:-10px;padding:.9rem;border-radius:22px}.console{grid-template-columns:minmax(0,1fr);justify-items:center}.lp{justify-content:center}.lp>div{flex-basis:100%}.sleeve{width:min(100%,340px)}.face{width:100%;order:-1}.made .sessions .now{text-align:center}.beat,.turn{justify-content:center}.big{width:min(8.6rem,170px);height:min(8.6rem,170px)}.songs li{gap:.4rem .8rem;padding:.8rem}.songs li>div{display:contents}.songs h4{grid-column:2;grid-row:1}.songs li:has(.tap){grid-template-columns:auto minmax(0,1fr)}.songs time{grid-column:2;grid-row:2;margin-top:-.4rem}.songs .tap{grid-column:1;grid-row:1/3}.songs p{grid-column:1/-1}}
+button.big:focus-visible,.tap:focus-visible,.slide:focus-visible,.turn button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:700px){.sessions{margin-inline:-10px;padding:.9rem;border-radius:22px}.console{grid-template-columns:minmax(0,1fr);justify-items:center}.lp{justify-content:center}.lp>div{flex-basis:100%}.sleeve{width:min(100%,340px)}.face{width:100%;order:-1}.made .sessions .now{text-align:center}.beat,.turn{justify-content:center}button.big{width:min(8.6rem,170px);height:min(8.6rem,170px)}.songs li{gap:.4rem .8rem;padding:.8rem}.songs li>div{display:contents}.songs h4{grid-column:2;grid-row:1}.songs li:has(.tap){grid-template-columns:auto minmax(0,1fr)}.songs time{grid-column:2;grid-row:2;margin-top:-.4rem}.songs .tap{grid-column:1;grid-row:1/3}.songs p{grid-column:1/-1}}
 @media(prefers-reduced-motion:no-preference){.on .beat i{opacity:1;animation:beat 1.7s ease-in-out infinite alternate}.beat i:nth-child(4n+1){animation-duration:1.3s!important}.beat i:nth-child(4n+2){animation-duration:2.1s!important;animation-delay:-.7s!important}.beat i:nth-child(5n){animation-delay:-1.4s!important}@keyframes beat{0%{clip-path:inset(80% 0 0)}45%{clip-path:inset(35% 0 0)}70%{clip-path:inset(58% 0 0)}100%{clip-path:inset(6% 0 0)}}}
 
 /* Les's artwork: each piece on a deep mat in a gold frame, so the white paper doesn't glare */
@@ -317,3 +330,19 @@ blockquote.short footer{font-size:.95rem}
 .speaker{width:1.35em;height:1.35em;margin-right:.45em;vertical-align:-.3em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .speaker path{fill:none}
 #listen{scroll-margin-top:1rem}
+.ryerson .panel>p+h3,.ryerson .panel>h3{margin:1.9rem 0 .5rem}
+/* The same purple metal as the player on The Atlantis Ascension */
+.sessions{--m:linear-gradient(135deg,#efe8ff 0,#a488ff 9%,#5E30EB 20%,#2b1284 33%,#7f58ff 45%,#e4daff 52%,#6a3df0 60%,#2b1284 74%,#8e6bff 87%,#efe8ff 100%);border:9px solid transparent;background:repeating-linear-gradient(90deg,rgb(255 255 255/.055) 0 1px,transparent 1px 3px,rgb(8 2 40/.14) 3px 4px,transparent 4px 7px) padding-box,linear-gradient(180deg,#2a1474,#140741) padding-box,var(--m) border-box;box-shadow:0 0 0 1px #14063f,0 0 46px -4px rgb(94 48 235/.85),inset 0 3px 10px rgb(0 0 0/.55)}
+.sessions .console{border:5px solid transparent;background:repeating-linear-gradient(90deg,rgb(255 255 255/.055) 0 1px,transparent 1px 3px,rgb(8 2 40/.14) 3px 4px,transparent 4px 7px) padding-box,linear-gradient(168deg,#6b45dc 0,#3f1fae 16%,#2a1283 38%,#4c29c4 55%,#241070 76%,#3a1ba2 100%) padding-box,var(--m) border-box;box-shadow:0 10px 26px -8px rgb(5 0 30/.9),inset 0 2px 0 rgb(255 255 255/.22),inset 0 -14px 30px rgb(12 2 56/.5)}
+.sessions .face{padding:1rem 1.2rem;border-radius:14px;background:linear-gradient(180deg,#0b0428,#150a42);box-shadow:inset 0 3px 12px #000,0 1px 0 rgb(255 255 255/.3)}
+.sessions button.big{border:7px solid transparent;background:radial-gradient(circle,#0d0530 60%,transparent 60.5%),conic-gradient(var(--t) var(--done),rgb(207 192 255/.2) 0) padding-box,var(--m) border-box;box-shadow:0 5px 16px rgb(5 0 30/.8),0 0 30px -2px var(--g)}
+.sessions .tap{border:3px solid transparent;background:radial-gradient(circle at 50% 30%,#8d68ff,#3a18b0 72%) padding-box,var(--m) border-box}
+.sessions .turn button{border:2px solid transparent;border-radius:999px;background:linear-gradient(180deg,#5E30EB,#34159e) padding-box,var(--m) border-box}
+.sessions .songs li{border-color:rgb(176 150 255/.5);background:linear-gradient(180deg,rgb(74 42 178/.62),rgb(30 13 92/.8));box-shadow:inset 0 1px 0 rgb(255 255 255/.16)}
+.sessions .songs li.lit{border-color:var(--t);background:linear-gradient(90deg,#5E30EB,#33169a)}
+@media(max-width:700px){.sessions{border-width:6px;padding:12px}.sessions .console{padding:12px}.sessions .face{padding:12px}.sessions .turn button{padding-inline:1rem}}
+/* live copies only: a door or portrait whose page isn't live yet */
+.kin div.soon{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1.8rem;align-items:center;color:#fff;font-size:1.12rem;line-height:1.6;text-shadow:0 1px 2px #000,0 0 8px #000}.kin .soon strong{text-decoration:none}
+.people .soon{color:#fff;text-align:center}.people .soon em{font-family:inherit;font-size:.9rem}
+.soon em{display:block;margin-top:.4rem;font-style:italic;font-weight:400;font-size:1rem}.legacy .door p.soon{font-style:italic}
+@media(max-width:760px){.kin div.soon{grid-template-columns:minmax(0,1fr);gap:1.1rem;text-align:center}}
