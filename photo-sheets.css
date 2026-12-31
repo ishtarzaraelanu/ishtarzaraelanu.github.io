@@ -1,5 +1,9 @@
 /* Written by add_photos.py: where each photo sits on its picture sheet */
 .ph{display:block;width:100%;aspect-ratio:var(--r);background-repeat:no-repeat}
+.k001{--r:0.66881;background-image:url(family/s01.jpg);background-size:250.8021% 302.1459%;background-position:0.0709% 0.0354%}
+.k002{--r:0.66595;background-image:url(family/s01.jpg);background-size:251.8797% 302.1459%;background-position:99.9293% 0.0354%}
+.k003{--r:1.50161;background-image:url(family/s01.jpg);background-size:167.7396% 453.7057%;background-position:0.1056% 42.9092%}
+.k004{--r:0.57010;background-image:url(family/s01.jpg);background-size:294.2284% 302.1459%;background-position:91.2791% 50.0000%}
 .k005{--r:1.50161;background-image:url(family/s01.jpg);background-size:167.7396% 453.7057%;background-position:0.1056% 71.6064%}
 .k006{--r:0.66595;background-image:url(family/s01.jpg);background-size:251.8797% 302.1459%;background-position:99.9293% 99.9646%}
 .k007{--r:1.50161;background-image:url(family/s02.jpg);background-size:201.1445% 404.4039%;background-position:0.0707% 0.0353%}
@@ -143,6 +147,8 @@
 .k225{--r:0.76681;background-image:url(family/s40.jpg);background-size:242.0709% 302.1459%;background-position:92.7774% 50.0000%}
 .k226{--r:1.49041;background-image:url(family/s40.jpg);background-size:185.6223% 450.3198%;background-position:0.0835% 72.7024%}
 .k227{--r:0.71030;background-image:url(family/s40.jpg);background-size:261.3293% 302.1459%;background-position:88.2022% 99.9646%}
+.k228{--r:1.68553;background-image:url(family/s41.jpg);background-size:524.6269% 841.8239%;background-position:0.0439% 0.0424%}
+.k229{--r:0.71955;background-image:url(family/s41.jpg);background-size:1107.0866% 758.3569%;background-position:55.2385% 0.0430%}
 .k230{--r:1.55506;background-image:url(family/s41.jpg);background-size:201.1445% 297.7753%;background-position:0.0707% 18.7289%}
 .k231{--r:0.67382;background-image:url(family/s41.jpg);background-size:298.5138% 191.4878%;background-position:75.5615% 28.7725%}
 .k232{--r:1.52122;background-image:url(family/s41.jpg);background-size:201.1445% 291.2949%;background-position:0.0707% 70.8760%}
@@ -156,4 +162,9 @@
 .k240{--r:0.69456;background-image:url(family/s43.jpg);background-size:253.5530% 201.1445%;background-position:0.0671% 0.0707%}
 .k241{--r:0.58870;background-image:url(family/s43.jpg);background-size:299.1495% 201.1445%;background-position:64.8566% 0.0707%}
 .k244{--r:7.31937;background-image:url(family/s44.jpg);background-size:169.1702% 2005.7592%;background-position:0.1034% 0.0275%}
+.k245{--r:0.66595;background-image:url(family/s44.jpg);background-size:254.0279% 274.0343%;background-position:98.5356% 0.0411%}
+.k246{--r:0.60801;background-image:url(family/s44.jpg);background-size:278.2353% 274.0343%;background-position:0.0660% 8.4669%}
+.k247{--r:0.68026;background-image:url(family/s44.jpg);background-size:248.6856% 274.0343%;background-position:99.9293% 58.0764%}
+.k248{--r:1.74750;background-image:url(family/s44.jpg);background-size:169.1702% 478.8750%;background-position:0.1034% 53.3817%}
+.k249{--r:0.64664;background-image:url(family/s44.jpg);background-size:261.6150% 274.0343%;background-position:0.0684% 99.9589%}
 .k250{--r:0.67668;background-image:url(family/s45.jpg);background-size:100.2114% 100.1431%;background-position:50.0000% 50.0000%}
