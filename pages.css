@@ -47,10 +47,20 @@ a.cover:hover{filter:drop-shadow(0 0 22px rgba(125,243,255,.65))}
 .b4{background-size:800.0% 184.375%;background-position:42.8571% 0.0%}
 .b5{background-size:800.0% 184.375%;background-position:57.1429% 0.0%}
 .b6{background-size:800.0% 184.375%;background-position:71.4286% 0.0%}
-/* books-extra.webp holds the Tragedy & Transcendence cover (left) and the Obsidian Mirror logo (right) */
+/* books-extra.webp holds the Tragedy & Transcendence cover (left); the logo beside it is not used now */
 .b7{background:url(books-extra.webp) 0 0/282.828% auto no-repeat}
-.press{margin:0 0 2.2rem;text-align:center}
-.press span{display:block;width:min(440px,94%);aspect-ratio:880/1025;margin:0 auto;background:url(books-extra.webp) 100% 0/159.091% 100% no-repeat;filter:drop-shadow(0 0 14px rgb(3 8 18/.85))}
+/* Top of the Books page: Ishtar's banner, always whole, then the title and its framed line, centred under the logo */
+.mercury .top{padding-bottom:26px}
+.mercury .titled{display:block}
+.mercury .back{display:inline-block}
+.mercury .top .banner{margin:1.4rem 0 1.7rem}
+.mercury .titled>div{display:block;text-align:center}
+.mercury h1.title{margin:0}
+.mercury .title .row{justify-content:center}
+.mercury .sub{position:relative;width:fit-content;max-width:100%;margin:1.5rem auto 0;padding:1.05rem 1.9rem;background:linear-gradient(100deg,rgb(27 42 74/.92),rgb(11 60 80/.88));font:700 clamp(1.05rem,1.7vw,1.3rem)/1.5 'Orbitron',sans-serif;letter-spacing:.03em;text-align:center;text-wrap:balance;color:#f1f5f9;text-shadow:0 1px 2px #000,0 0 14px rgb(125 243 255/.55);box-shadow:0 0 26px -4px rgb(20 184 166/.7)}
+.mercury .sub::after{content:"";position:absolute;inset:-4px;pointer-events:none;border:30px solid transparent;border-image:var(--frame) 216/30px stretch}
+.mercury main.wrap{padding-top:1.8rem}
+@media(max-width:640px){.mercury .top .banner{width:100vw;max-width:none;margin-inline:calc(50% - 50vw);border-inline:0;border-radius:0}.mercury .sub{width:auto;padding:1.05rem 1.2rem}}
 .book p.about{margin-top:.8rem;color:var(--soft)}
 
 /* The "Read here" reader on Books (books.js) */
@@ -141,6 +151,7 @@ figcaption strong{display:block;font-weight:500;font-size:1.08rem;color:#fff}
 figcaption span{font-size:.95rem;color:#b7c5d6}
 .evo{display:grid;grid-template-columns:repeat(3,1fr);gap:3.4rem;margin-bottom:3rem;align-items:start}
 .evo.n2.tall{grid-template-columns:repeat(2,minmax(0,290px))}
+.evo.n3.tall{grid-template-columns:repeat(3,minmax(0,290px))}
 .rider{margin-top:4rem}.rider img{display:block;width:100%;height:auto;border-radius:10px}
 .evo figure{position:relative}
 .evo figure+figure::before{content:"\2192";position:absolute;left:-2.6rem;top:4.2rem;font-size:1.9rem;line-height:1;color:var(--aqua)}
@@ -161,7 +172,7 @@ figcaption span{font-size:.95rem;color:#b7c5d6}
 .view p{font-size:1.08rem;text-align:center}
 .view .btns{position:relative;margin:0}
 @media(max-width:900px){.project,.self,.designs{grid-template-columns:repeat(3,1fr)}.evo{gap:2.6rem}.evo figure+figure::before{left:-2.1rem;top:3rem;font-size:1.5rem}}
-@media(max-width:560px){.project,.self,.designs{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}.evo,.evo.n2.tall{grid-template-columns:1fr;gap:3.4rem}.evo figure+figure::before,.evo.tall figure+figure::before{content:"\2193";left:0;right:0;top:-2.7rem;text-align:center;font-size:1.9rem}.wall .pic{width:100%}.wall:not(.project):not(.self):not(.designs) figure{width:100%}.wall figcaption{max-width:none}}
+@media(max-width:560px){.project,.self,.designs{grid-template-columns:1fr 1fr;gap:1.6rem 1rem}.evo,.evo.n2.tall,.evo.n3.tall{grid-template-columns:1fr;gap:3.4rem}.evo figure+figure::before,.evo.tall figure+figure::before{content:"\2193";left:0;right:0;top:-2.7rem;text-align:center;font-size:1.9rem}.wall .pic{width:100%}.wall:not(.project):not(.self):not(.designs) figure{width:100%}.wall figcaption{max-width:none}}
 .s1{background-image:url(art-1.webp)}
 .i1{--r:1.4003;aspect-ratio:941/672;background-size:425.0797% 400.0%;background-position:0.0% 0.0%}
 .i2{--r:1.4315;aspect-ratio:962/672;background-size:415.8004% 400.0%;background-position:32.9164% 0.0%}
@@ -180,7 +191,6 @@ figcaption span{font-size:.95rem;color:#b7c5d6}
 .i22{--r:1.4993;aspect-ratio:1000/667;background-size:400.0% 402.9985%;background-position:66.6667% 99.7526%}
 .i23{--r:1.4993;aspect-ratio:1000/667;background-size:400.0% 402.9985%;background-position:100.0% 99.7526%}
 .s2{background-image:url(art-2.webp)}
-.i24{--r:1.4993;aspect-ratio:1000/667;background-size:400.0% 471.3643%;background-position:0.0% 0.0%}
 .i26{--r:1.3333;aspect-ratio:896/672;background-size:446.4286% 467.8571%;background-position:32.2165% 0.0%}
 .i27{--r:1.4993;aspect-ratio:1000/667;background-size:400.0% 471.3643%;background-position:66.6667% 0.0%}
 .i28{--r:1.4993;aspect-ratio:1000/667;background-size:400.0% 471.3643%;background-position:100.0% 0.0%}
@@ -211,6 +221,7 @@ figcaption span{font-size:.95rem;color:#b7c5d6}
 .i88{--r:0.7143;aspect-ratio:640/896;background-size:700.0% 428.5714%;background-position:31.25% 97.8261%}
 .i89{--r:0.6104;aspect-ratio:586/960;background-size:764.5051% 400.0%;background-position:47.2522% 100.0%}
 .i90{--r:1.0000;aspect-ratio:960/960;background-size:466.6667% 400.0%;background-position:70.4545% 100.0%}
+.i94{--r:.8;aspect-ratio:768/960;background-size:583.3333% 400.0%;background-position:92.6724% 100%}
 .project .wide{grid-column:span 2}
 figcaption .note{display:block}
 .film{margin:0 0 2.6rem;text-align:center}
@@ -230,6 +241,8 @@ figcaption a{display:inline!important;color:#0a5f70}
 .fx-art .spin.live .ring figure{width:auto;scroll-margin-top:8rem}
 .fx-art .spin.live .ring figure>a{width:max-content;max-width:none}
 .s3{background-image:url(art-3.webp)}
+.i24{--r:1.3781;aspect-ratio:1323/960;background-size:338.6243% 400.0%;background-position:38.4859% 100.0%}
+.i91{--r:0.5906;aspect-ratio:567/960;background-size:790.1235% 400.0%;background-position:16.3557% 100.0%}
 .i14{--r:0.5000;aspect-ratio:480/960;background-size:933.3333% 400.0%;background-position:0.0% 0.0%}
 .i15{--r:0.6987;aspect-ratio:640/916;background-size:700.0% 419.214%;background-position:16.6667% 0.0%}
 .i16{--r:0.6667;aspect-ratio:640/960;background-size:700.0% 400.0%;background-position:33.3333% 0.0%}
@@ -246,7 +259,9 @@ figcaption a{display:inline!important;color:#0a5f70}
 .i37{--r:0.6667;aspect-ratio:640/960;background-size:700.0% 400.0%;background-position:100.0% 33.3333%}
 .i38{--r:0.6667;aspect-ratio:640/960;background-size:700.0% 400.0%;background-position:0.0% 66.6667%}
 .i39{--r:0.6667;aspect-ratio:640/960;background-size:700.0% 400.0%;background-position:16.6667% 66.6667%}
-.i41{--r:0.4625;aspect-ratio:444/960;background-size:1009.009% 400.0%;background-position:31.7146% 66.6667%}
+.i41{--r:0.6667;aspect-ratio:444/666;background-size:1009.009% 576.5766%;background-position:31.7146% 65.1229%}
+.i92{--r:0.9146;aspect-ratio:878/960;background-size:510.2506% 400.0%;background-position:70.683% 100.0%}
+.i93{--r:1.2935;aspect-ratio:1040/804;background-size:430.7692% 477.6119%;background-position:99.8837% 94.8617%}
 .i43{--r:0.7503;aspect-ratio:640/853;background-size:700.0% 450.1758%;background-position:50.0% 64.2785%}
 .i44{--r:0.7494;aspect-ratio:640/854;background-size:700.0% 449.6487%;background-position:66.6667% 64.3001%}
 .i45{--r:0.7503;aspect-ratio:640/853;background-size:700.0% 450.1758%;background-position:83.3333% 64.2785%}
@@ -363,3 +378,56 @@ figcaption a{display:inline!important;color:#0a5f70}
 @keyframes orb{from{box-shadow:0 0 20px 0 rgb(45 230 212/.6),inset 0 2px 5px rgb(255 255 255/.55)}to{box-shadow:0 0 42px 9px rgb(45 230 212/.85),inset 0 2px 5px rgb(255 255 255/.55)}}
 /* The album: Ishtar's purple #5E30EB, like the lettering on its cover */
 .empire .disc{background-image:url(covers.webp?v=2);box-shadow:0 0 0 2px #5E30EB,0 0 34px 2px rgb(94 48 235/.85)}
+
+/* Large text: the carousel controls wrap to a new row instead of breaking a word */
+.venus .spin-bar{flex-wrap:wrap}.venus .spin-bar>*{white-space:nowrap;flex:none}
+/* Every title and the line under it sit centred beneath the picture; names stay in one piece */
+.fx-art .wall:not(.ring) figure{display:flex;flex-direction:column;align-items:center}
+.fx-art figcaption{margin-inline:auto;text-wrap:balance}.fx-art .view p{text-wrap:balance}
+@media(max-width:560px){.fx-art .wall:not(.ring) figure,.fx-art .wall:not(.ring) figure>a{width:100%}}
+/* In the collections the picture fills its column */
+.fx-art :is(.project,.self,.designs) figure{align-items:stretch!important}
+/* A long line wraps under its picture instead of pushing the next picture away */
+@media(min-width:561px){.fx-art .wall:not(.ring) figcaption{width:0;min-width:100%}}
+/* A name moves to the next line whole, and only breaks when it is wider than the picture */
+.nw{font-weight:inherit;display:inline-block;max-width:100%}
+.fx-art :is(.project,.self,.designs) figure{min-width:0}
+
+/* Light sliding across the silver frame of a touched picture (gallery.js). Only the frame: the middle is cut out, so the art stays as it is */
+.fx-art figure>a{position:relative}
+.gleam{position:absolute;inset:0;padding:12px;border-radius:3px;pointer-events:none;background:linear-gradient(112deg,rgb(11 90 120/0) 36%,rgb(11 90 120/.6) 42%,rgb(120 240 250/.95) 45.5%,#fff 47.5%,#fff 52.5%,rgb(120 240 250/.95) 54.5%,rgb(11 90 120/.6) 58%,rgb(11 90 120/0) 64%) 100% 0/240% 100% no-repeat;-webkit-mask:linear-gradient(#000,#000) content-box,linear-gradient(#000,#000);-webkit-mask-composite:xor;mask:linear-gradient(#000,#000) content-box exclude,linear-gradient(#000,#000);filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 9px rgb(40 215 230/.95));animation:gleam .95s cubic-bezier(.4,.3,.6,.8) both}
+@keyframes gleam{to{background-position:0 0}}
+/* An evolution melting from its first version into its last */
+.melt{position:relative;display:block;flex:none;cursor:pointer}.view .pic[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){.gleam{display:none}}
+
+/* Pan and Daemonia, on a sheet of their own that is only fetched once a cover is tapped */
+.s5{background-image:url(art-5.webp)}
+.i95{--r:.7146;aspect-ratio:686/960;background-size:193.2945% 100%;background-position:0 0}
+.i96{--r:.6667;aspect-ratio:640/960;background-size:207.1875% 100%;background-position:100% 0}
+.pic>b{display:none}
+.pic.veiled{display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:.6rem;cursor:pointer;background:radial-gradient(circle at 50% 40%,#28456b,#14233f 62%,#0c1629)}
+.view .pic.veiled{position:relative;z-index:2}
+.pic.veiled>b{display:block;font-weight:500;font-size:1.12rem;line-height:1.5;text-align:center;color:#f1f5f9;text-shadow:0 1px 3px #050b18}
+/* gallery words centred */
+.venus .lead{margin-inline:auto;text-align:center;text-wrap:pretty}
+/* The player in purple metal (#5E30EB): brushed plates, a polished frame, violet light */
+.jukebox{--glow:#8f6bff;--beam:#cfc0ff;--rim:linear-gradient(135deg,#efe8ff 0,#a488ff 9%,#5E30EB 20%,#2b1284 33%,#7f58ff 45%,#e4daff 52%,#6a3df0 60%,#2b1284 74%,#8e6bff 87%,#efe8ff 100%);--chip:linear-gradient(180deg,#5E30EB,#34159e);--chip2:linear-gradient(180deg,#7a50ff,#4a22c4);border-width:9px;background:repeating-linear-gradient(90deg,rgb(255 255 255/.055) 0 1px,transparent 1px 3px,rgb(8 2 40/.14) 3px 4px,transparent 4px 7px) padding-box,linear-gradient(180deg,#2a1474,#140741) padding-box,var(--rim) border-box;box-shadow:0 0 0 1px #14063f,0 0 46px -4px rgb(94 48 235/.85),inset 0 0 0 1px rgb(10 2 45/.8),inset 0 3px 10px rgb(0 0 0/.55)}
+.jukebox .deck{border:5px solid transparent;background:repeating-linear-gradient(90deg,rgb(255 255 255/.055) 0 1px,transparent 1px 3px,rgb(8 2 40/.14) 3px 4px,transparent 4px 7px) padding-box,linear-gradient(168deg,#6b45dc 0,#3f1fae 16%,#2a1283 38%,#4c29c4 55%,#241070 76%,#3a1ba2 100%) padding-box,var(--rim) border-box;box-shadow:0 10px 26px -8px rgb(5 0 30/.9),inset 0 2px 0 rgb(255 255 255/.22),inset 0 -14px 30px rgb(12 2 56/.5)}
+.jukebox .screen{padding:1rem 1.2rem;border-radius:14px;background:linear-gradient(180deg,#0b0428,#150a42);box-shadow:inset 0 3px 12px #000,0 1px 0 rgb(255 255 255/.3)}
+.jukebox .orb{background:radial-gradient(circle,#0d0530 60%,transparent 60.5%),conic-gradient(var(--beam) var(--done),rgb(207 192 255/.2) 0) padding-box,var(--rim) border-box;border:7px solid transparent;box-shadow:0 5px 16px rgb(5 0 30/.8),0 0 30px -2px var(--glow)}
+.jukebox .orb::before{background:radial-gradient(circle at 50% 28%,#d9ccff,#7a50ff 40%,#5E30EB 62%,#31149a);box-shadow:0 0 26px 2px rgb(143 107 255/.75),inset 0 2px 5px rgb(255 255 255/.6)}
+.jukebox .now-bank,.empire h3{color:#d5c8ff}.jukebox .now-title{color:#f4efff;text-shadow:0 0 14px var(--glow)}
+.jukebox .times{color:#e6deff}
+.jukebox .seek::-webkit-slider-runnable-track{background:linear-gradient(90deg,#5E30EB,var(--beam)) 0/var(--done) 100% no-repeat,rgb(207 192 255/.26)}
+.jukebox .seek::-moz-range-track{background:linear-gradient(90deg,#5E30EB,var(--beam)) 0/var(--done) 100% no-repeat,rgb(207 192 255/.26)}
+.jukebox .seek::-webkit-slider-thumb{background:radial-gradient(circle at 40% 30%,#fff 12%,#c9b8ff 45%,#5E30EB)}
+.jukebox .seek::-moz-range-thumb{background:radial-gradient(circle at 40% 30%,#fff 12%,#c9b8ff 45%,#5E30EB)}
+.jukebox .bank h2{color:#f4efff;text-shadow:0 0 14px rgb(143 107 255/.8)}
+.jukebox .empire .disc{box-shadow:0 0 0 1px var(--beam),0 0 30px -4px var(--glow)}
+.jukebox .setlist li{border-color:rgb(176 150 255/.5);background:linear-gradient(180deg,rgb(74 42 178/.62),rgb(30 13 92/.8));box-shadow:inset 0 1px 0 rgb(255 255 255/.16)}
+.jukebox .setlist li.lit{border-color:var(--beam);background:linear-gradient(90deg,#5E30EB,#33169a);box-shadow:0 0 22px -5px var(--glow),inset 0 1px 0 rgb(255 255 255/.3)}
+.jukebox .key{border:3px solid transparent;background:radial-gradient(circle at 50% 30%,#8d68ff,#3a18b0 72%) padding-box,var(--rim) border-box;box-shadow:0 0 14px -2px var(--glow)}
+.jukebox .key:hover,.jukebox .lit>.key{background:radial-gradient(circle at 50% 30%,#c1aeff,#5E30EB 70%) padding-box,var(--rim) border-box}
+.jukebox .what p{color:#e2daff}
+@media(max-width:640px){.jukebox{border-width:6px}.jukebox .screen{padding:.8rem}}

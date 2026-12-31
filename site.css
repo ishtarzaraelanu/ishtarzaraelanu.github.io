@@ -1,0 +1,1380 @@
+/* Orbitron, Exo 2, Share Tech Mono: SIL Open Font License, stored with the site */
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 300; font-display: swap; src: url(fonts/exo-2-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 300; font-display: swap; src: url(fonts/exo-2-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/exo-2-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/exo-2-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/exo-2-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family: 'Exo 2'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/exo-2-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Orbitron'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/orbitron-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Orbitron'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/orbitron-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Orbitron'; font-style: normal; font-weight: 900; font-display: swap; src: url(fonts/orbitron-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family: 'Share Tech Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/share-tech-mono-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+  @font-face{font-family:'Roboto';font-style:normal;font-weight:300;font-display:swap;src:url(fonts/roboto-latin-300-normal.woff2) format('woff2')}
+  @font-face{font-family:'Roboto';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/roboto-latin-400-normal.woff2) format('woff2')}
+  @font-face{font-family:'Roboto';font-style:italic;font-weight:400;font-display:swap;src:url(fonts/roboto-latin-400-italic.woff2) format('woff2')}
+  @font-face{font-family:'Roboto';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/roboto-latin-500-normal.woff2) format('woff2')}
+  :root{
+    --bg:#05070f;
+    --bg-2:#0b1022;
+    --hull:#070b16;
+    --panel:rgba(17,24,39,.72);
+    --teal:#14F1D9;
+    --navy-neon:#4D7CFF;
+    --navy:#1B2A4A;
+    --purple:#B44CFF;
+    --silver:#94A3B8;
+    --white:#F1F5F9;
+    --gold:#D4AF37;
+    --nav-h:78px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;background:var(--bg)}
+  body{
+    background-color:var(--bg);
+    background:
+      radial-gradient(1200px 600px at 10% 30%, rgba(46,91,255,.14), transparent 60%),
+      radial-gradient(900px 500px at 100% 60%, rgba(180,76,255,.12), transparent 60%),
+      linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%);
+    color:var(--white);
+    font-family:'Roboto',system-ui,sans-serif;
+    font-weight:300;
+    line-height:1.65;
+    overflow-x:hidden;
+    padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom));
+  }
+  a{color:var(--teal);text-decoration:none}
+  a:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+
+  /* ===================== COCKPIT LANDING ===================== */
+  .cockpit{
+    position:relative;height:calc(100vh - var(--nav-h));height:calc(100svh - var(--nav-h));
+    min-height:560px;overflow:hidden;background:#000;container-type:size;
+  }
+  .space-bg{
+    position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(60% 40% at 30% 30%, rgba(90,70,160,.16), transparent 70%),
+      radial-gradient(45% 30% at 75% 22%, rgba(40,90,170,.14), transparent 70%),
+      linear-gradient(160deg, transparent 30%, rgba(160,170,220,.07) 45%, rgba(200,190,230,.09) 50%, rgba(160,170,220,.06) 55%, transparent 70%),
+      #01020a;
+  }
+  #stars,#earth{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+  /* planets in an arc above Earth: each one opens a section */
+  .planets{position:absolute;inset:0;z-index:2;pointer-events:none}
+  .planet{
+    position:absolute;transform:translate(-50%,-50%);pointer-events:auto;
+    display:flex;flex-direction:column;align-items:center;gap:.35rem;text-decoration:none;
+  }
+  .planet img{display:block;width:100%;height:auto;border-radius:50%;transition:transform .35s,filter .35s;filter:drop-shadow(0 0 0 rgba(0,0,0,0))}
+  .planet.saturn-btn img{border-radius:0}
+  .planet .pl-label{
+    font-family:'Orbitron',sans-serif;font-size:clamp(.5rem,.75cqw,.72rem);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;
+    color:#dff9ff;text-shadow:0 0 6px rgba(20,241,217,.9),0 0 14px rgba(20,241,217,.5);
+    padding:.15rem .5rem;border-radius:999px;background:rgba(2,8,20,.55);border:1px solid rgba(20,241,217,.35);
+    opacity:.9;transition:opacity .25s,border-color .25s,box-shadow .25s;
+  }
+  .planet:hover img,.planet:focus-visible img{transform:scale(1.12);filter:drop-shadow(0 0 14px rgba(20,241,217,.75)) drop-shadow(0 0 30px rgba(180,76,255,.45))}
+  .planet:hover .pl-label,.planet:focus-visible .pl-label{opacity:1;border-color:#14F1D9;box-shadow:0 0 12px rgba(20,241,217,.6)}
+  .planet:focus-visible{outline:none}
+  .no-webgl #earth{display:none}
+
+  /* live window display (code-drawn, see-through, sits behind the planets so they stay clickable) */
+  .hudlayer{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;pointer-events:none;
+    width:max(100cqw, calc(100cqh * 3840 / 2168));aspect-ratio:3840/2168}
+  .hudlayer svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .hudlayer .ln{fill:none;stroke:#5ff7ff;stroke-width:2.4;vector-effect:non-scaling-stroke}
+  .hudlayer .glow{filter:drop-shadow(0 0 3px rgba(95,247,255,.9)) drop-shadow(0 0 10px rgba(46,140,255,.6))}
+  .hudlayer text{font-family:'Share Tech Mono',monospace;fill:#bff9ff;letter-spacing:4px}
+  .hudlayer .hd{font-size:30px;letter-spacing:3px;fill:#e6fdff}
+  .hudlayer .sm{font-size:25px;letter-spacing:2px;fill:#8fe9ff;opacity:.85}
+  .hudlayer .spin{transform-box:view-box;transform-origin:1920px 560px;animation:spin 90s linear infinite}
+  .hudlayer .spin.r{animation-duration:140s;animation-direction:reverse}
+  .hudlayer .spin.f{animation-duration:40s}
+  .hudlayer .dia{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
+  .hudlayer .mh-link{position:absolute;left:61.2%;top:33.4%;width:4.2%;height:7.6%;pointer-events:auto;border-radius:6px}
+  .hudlayer .mh-link:hover,.hudlayer .mh-link:focus-visible{box-shadow:0 0 0 1px #5ff7ff,0 0 18px #14F1D9,inset 0 0 14px rgba(20,241,217,.5);outline:none}
+  .hudlayer .mh-label{fill:#e6fdff;font-size:27px}
+  .hudlayer .pulse{animation:hpulse 4s ease-in-out infinite}
+  .hudlayer .cur{animation:blink 1.1s steps(1) infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes hpulse{0%,100%{opacity:.55}50%{opacity:1}}
+
+  /* The cockpit photo keeps its shape and covers the screen (sides or top crop as needed) */
+  .stage{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;
+    width:max(100cqw, calc(100cqh * 3840 / 2168));aspect-ratio:3840/2168;pointer-events:none;
+  }
+  .cockpit-img{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none}
+
+  /* my own lights over the console buttons */
+  .pad{
+    position:absolute;transform:translate(-50%,-50%);width:3.4%;aspect-ratio:3/1;border-radius:50%;
+    background:radial-gradient(closest-side,var(--pc) 0%,color-mix(in srgb,var(--pc) 55%,transparent) 45%,transparent 100%);
+    mix-blend-mode:screen;animation:pad 2.8s ease-in-out infinite;
+  }
+  .pad.t{--pc:#5ff7ff}.pad.p{--pc:#c47cff}
+  .pad.d1{animation-delay:.5s}.pad.d2{animation-delay:1.1s}.pad.d3{animation-delay:1.7s}.pad.d4{animation-delay:2.2s}
+  .pad.slow{animation-duration:4.6s}
+  @keyframes pad{0%,100%{opacity:.25;transform:translate(-50%,-50%) scale(.85)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}}
+  @keyframes blink{0%,60%,100%{opacity:1}70%,90%{opacity:.25}}
+
+  /* name, on the glass */
+  .hud{
+    position:absolute;left:24%;right:24%;top:9.6%;
+    display:flex;flex-direction:column;align-items:center;text-align:center;pointer-events:none;
+  }
+  .hud .status{
+    font-family:'Share Tech Mono',monospace;font-size:clamp(.6rem,.85cqw,.8rem);letter-spacing:.4em;text-transform:uppercase;
+    color:#5ff7ff;opacity:.9;text-shadow:0 0 8px rgba(20,241,217,.9);
+  }
+  .hud h1{
+    margin-top:.3rem;font-family:'Orbitron',sans-serif;font-weight:900;
+    font-size:clamp(1.6rem,3.3cqw,3.8rem);line-height:1.08;letter-spacing:.05em;color:#fff;
+    text-shadow:0 0 6px rgba(255,255,255,.55),0 0 18px rgba(20,241,217,.95),0 0 42px rgba(46,91,255,.75),0 0 80px rgba(180,76,255,.5);
+  }
+  .hud .sub{
+    margin-top:.45rem;font-family:'Orbitron',sans-serif;font-weight:500;
+    font-size:clamp(.62rem,1cqw,.95rem);letter-spacing:.24em;text-transform:uppercase;color:#fff;
+    text-shadow:0 0 12px rgba(180,76,255,.95);
+  }
+
+  /* live buttons built into the three console screens (no boxes: the screens stay as they are) */
+  .scr{position:absolute;pointer-events:none}
+  .scr .glass{position:absolute;inset:0;overflow:hidden;clip-path:var(--clip)}
+  .scr .sweep{position:absolute;top:0;bottom:0;width:18%;left:-20%;
+    background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--c) 10%,transparent) 70%,color-mix(in srgb,var(--c) 35%,transparent) 96%,transparent);
+    mix-blend-mode:screen;animation:sweep 7s linear infinite;animation-delay:var(--d,0s)}
+  .scr .scan{position:absolute;inset:0;mix-blend-mode:screen;opacity:.5;
+    background:repeating-linear-gradient(0deg,rgba(150,240,255,.05) 0 1px,transparent 1px 4px);animation:flick 5s steps(1) infinite}
+  @keyframes sweep{from{left:-20%}to{left:105%}}
+  @keyframes flick{0%,100%{opacity:.5}48%{opacity:.35}50%{opacity:.6}}
+  .scr .ui{position:absolute;inset:var(--inset);display:flex;flex-direction:column;gap:.25cqw;transform:skewY(var(--sk,0deg));transform-origin:center}
+  .scr-title{display:flex;align-items:center;gap:.45cqw;font-family:'Share Tech Mono',monospace;font-size:clamp(.5rem,.66cqw,.74rem);letter-spacing:.32em;text-transform:uppercase;
+    color:var(--c);text-shadow:0 0 2px #00131f,0 0 8px var(--c)}
+  .scr-title .st-led{width:.42cqw;height:.42cqw;min-width:5px;min-height:5px;border-radius:50%;background:var(--c);box-shadow:0 0 6px var(--c),0 0 12px var(--c);animation:blink 2.2s infinite}
+  .scr ul{list-style:none;display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:.1cqw .8cqw;flex:1;align-content:space-evenly}
+  .scr.one ul{grid-template-columns:1fr}
+  .node{position:relative;display:flex;align-items:center;gap:.45cqw;pointer-events:auto;padding:.12cqw .1cqw;white-space:nowrap;
+    font-family:'Exo 2',sans-serif;font-weight:600;font-size:clamp(.55rem,.7cqw,.8rem);letter-spacing:.03em;line-height:1.15;
+    color:#eafdff;text-shadow:0 0 2px #001020,0 0 3px #001020,0 0 9px var(--c)}
+  .node .spot{flex:none;position:relative;width:.75cqw;height:.75cqw;min-width:9px;min-height:9px;border-radius:50%;
+    border:1.5px solid var(--c);box-shadow:0 0 6px var(--c),inset 0 0 4px var(--c)}
+  .node .spot::after{content:"";position:absolute;inset:28%;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c),0 0 14px var(--c);animation:spot 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+  .node::after{content:"";position:absolute;left:1.6cqw;right:20%;bottom:0;height:1px;background:linear-gradient(90deg,var(--c),transparent);box-shadow:0 0 6px var(--c);opacity:0;transform:scaleX(.2);transform-origin:left;transition:opacity .2s,transform .25s}
+  @keyframes spot{0%,100%{opacity:.45;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
+  a.node:hover,a.node:focus-visible{color:#fff;text-shadow:0 0 2px #001020,0 0 10px var(--c),0 0 18px var(--c);outline:none}
+  a.node:hover .spot,a.node:focus-visible .spot{background:color-mix(in srgb,var(--c) 40%,transparent);box-shadow:0 0 10px var(--c),0 0 22px var(--c)}
+  a.node:hover::after,a.node:focus-visible::after{opacity:1;transform:none}
+  a.node:active{transform:translateY(1px)}
+  .node.off{color:#b9c6da;cursor:default}
+  .node.off .spot{opacity:.55;box-shadow:none}.node.off .spot::after{animation:none;opacity:.35}
+  .node .soon{font-family:'Share Tech Mono',monospace;font-size:.8em;letter-spacing:.15em;text-transform:uppercase;color:var(--c);opacity:.8;margin-left:.3cqw}
+  .node.memory{--c:#d39bff}
+  .node .heart{font-weight:400;font-style:italic;font-size:.9em;color:#ecd6ff;margin-left:.35cqw}
+
+  .scr.comms{--c:#5ff7ff;left:14.1%;top:52.6%;width:23.2%;height:12.5%;--clip:polygon(10.3% 16.4%,100% 0%,93.7% 95%,0% 100%);--inset:17% 5% 9% 10%;--sk:-2.6deg}
+  .scr.library{--c:#8fb0ff;--d:2.3s;left:36.6%;top:52.0%;width:26.8%;height:12.1%;--clip:polygon(5.6% 0,94.4% 0,100% 100%,0 100%);--inset:9% 9% 10% 9%}
+  .scr.decks{--c:#d39bff;--d:4.6s;left:62.7%;top:52.6%;width:23.2%;height:12.5%;--clip:polygon(0% 0%,89.7% 16.4%,100% 100%,6.3% 95%);--inset:17% 8% 9% 9%;--sk:2.6deg}
+  .scr.library ul{grid-template-columns:auto auto}
+
+
+  /* little digital music box on top of the middle console */
+  .musicbox{position:absolute;left:50%;bottom:50.6%;transform:translateX(-50%);width:12.2%;pointer-events:auto;z-index:2}
+  .mb-body{position:relative;padding:.35cqw .45cqw .4cqw;border-radius:1cqw 1cqw .55cqw .55cqw;
+    background:linear-gradient(180deg,#f4f7ff 0%,#c9d3ea 45%,#8d9bbb 100%);
+    box-shadow:0 0 0 1px rgba(95,247,255,.55),0 0 14px rgba(20,241,217,.45),0 0 26px rgba(180,76,255,.3),0 .4cqw .8cqw rgba(0,0,30,.5)}
+  .mb-body::before{content:"";position:absolute;left:12%;right:12%;top:-.32cqw;height:.32cqw;border-radius:.3cqw .3cqw 0 0;background:linear-gradient(90deg,#14B8A6,#4D7CFF,#B44CFF);box-shadow:0 0 8px #14F1D9}
+  .mb-screen{position:relative;height:2.6cqw;min-height:26px;border-radius:.45cqw;overflow:hidden;background:radial-gradient(120% 140% at 50% 0%,#0b2a4a,#030a1c 70%);box-shadow:inset 0 0 8px rgba(0,0,0,.8),inset 0 0 0 1px rgba(95,247,255,.35)}
+  .mb-screen canvas{position:absolute;inset:0;width:100%;height:100%}
+  .mb-title{position:absolute;left:.4cqw;right:.4cqw;top:.12cqw;font-family:'Share Tech Mono',monospace;font-size:clamp(.42rem,.5cqw,.6rem);letter-spacing:.12em;color:#9ff6ff;text-shadow:0 0 6px #14F1D9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:uppercase}
+  .mb-ctrls{display:flex;justify-content:center;gap:.45cqw;margin-top:.3cqw}
+  .mb-ctrls button{all:unset;cursor:pointer;display:grid;place-items:center;width:1.55cqw;height:1.15cqw;min-width:18px;min-height:14px;border-radius:.35cqw;
+    background:linear-gradient(180deg,#1d2a48,#0c1428);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 0 1px rgba(95,247,255,.45);color:#5ff7ff;transition:box-shadow .2s,color .2s}
+  .mb-ctrls button svg{width:55%;height:55%;fill:currentColor;filter:drop-shadow(0 0 3px currentColor)}
+  .mb-ctrls button:hover,.mb-ctrls button:focus-visible{color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 0 1px #5ff7ff,0 0 10px #14F1D9}
+  .mb-ctrls .play{color:#d39bff;box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 0 1px rgba(211,155,255,.6)}
+  .mb-ctrls .play:hover,.mb-ctrls .play:focus-visible{box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 0 1px #d39bff,0 0 12px #B44CFF}
+  .musicbox .ico-pause{display:none}.musicbox.playing .ico-pause{display:block}.musicbox.playing .ico-play{display:none}
+  .mb-ctrls button:disabled{opacity:.4;cursor:default}
+  @media(max-width:760px),(orientation:portrait) and (max-width:1100px){.musicbox{width:44cqw;left:50%;bottom:52.4%}.mb-screen{height:34px}.mb-title{font-size:.5rem}.mb-ctrls{gap:8px;margin-top:5px}.mb-ctrls button{width:30px;height:22px}}
+
+  /* pilot photo on the centre pedestal */
+  .monitor{
+    position:absolute;left:50%;top:80%;width:11%;transform:translateX(-50%);pointer-events:auto;
+    padding:3px;border-radius:8px;background:linear-gradient(180deg,#e9eefa,#9aa6c0);
+    box-shadow:0 0 0 1px rgba(95,247,255,.6),0 0 18px rgba(20,241,217,.45),0 8px 18px rgba(0,0,0,.45);
+  }
+  .monitor .screen{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#000}
+  .monitor img{width:100%;height:100%;object-fit:cover;object-position:35% 30%;display:block}
+  .monitor .screen::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px),linear-gradient(135deg,rgba(255,255,255,.18),transparent 40%)}
+  .monitor .tag{position:absolute;left:7px;top:5px;z-index:2;font-family:'Share Tech Mono',monospace;font-size:.55rem;letter-spacing:.2em;color:#5ff7ff;text-shadow:0 0 6px #14F1D9;background:rgba(0,0,0,.45);padding:1px 4px;border-radius:2px}
+
+
+  /* ===================== BOTTOM CONSOLE MENU ===================== */
+  .console{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    height:calc(var(--nav-h) + env(safe-area-inset-bottom));
+    padding:0 10px env(safe-area-inset-bottom);
+    background:
+      repeating-linear-gradient(90deg,rgba(255,255,255,.015) 0 1px,transparent 1px 3px),
+      linear-gradient(180deg,#252c3b 0%,#151a25 40%,#0b0e15 100%);
+    border-top:1px solid #4a5468;
+    box-shadow:0 -1px 0 #05070b,0 -8px 24px rgba(0,0,0,.6);
+  }
+  .console::before{
+    content:"";position:absolute;left:8%;right:8%;top:-1px;height:2px;
+    background:linear-gradient(90deg,transparent,rgba(20,241,217,.8),rgba(77,124,255,.8),rgba(180,76,255,.8),transparent);
+    box-shadow:0 0 10px rgba(20,241,217,.6);
+  }
+  .console ul{
+    list-style:none;height:var(--nav-h);max-width:980px;margin:0 auto;
+    display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:center;
+  }
+  .console a{
+    position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+    height:50px;border-radius:7px;
+    background:linear-gradient(180deg,#1d2535 0%,#121826 55%,#0c111b 100%);
+    border:1px solid #2e3850;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.09),inset 0 -1px 0 rgba(0,0,0,.6),0 3px 0 #05070b,0 4px 8px rgba(0,0,0,.5);
+    color:#c9d3e3;
+    font-family:'Orbitron',sans-serif;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;
+    transition:color .2s,box-shadow .2s,transform .12s,background .2s;
+  }
+  .console a .dot{
+    width:22px;height:3px;border-radius:3px;background:var(--c,var(--teal));
+    box-shadow:0 0 6px var(--c,var(--teal)),0 0 12px var(--c,var(--teal));opacity:.5;transition:opacity .2s;
+  }
+  .console a:hover,.console a.active{
+    color:#fff;text-shadow:0 0 8px var(--c,var(--teal));
+    background:linear-gradient(180deg,#24304a 0%,#172036 60%,#0f1626 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 0 16px -3px var(--c,var(--teal)),0 3px 0 #05070b;
+  }
+  .console a:active{transform:translateY(2px);box-shadow:inset 0 1px 3px rgba(0,0,0,.7)}
+  .console a:hover .dot,.console a.active .dot{opacity:1}
+  .console li:nth-child(1) a{--c:var(--teal)}
+  .console li:nth-child(2) a{--c:var(--purple)}
+  .console li:nth-child(3) a{--c:var(--navy-neon)}
+  .console li:nth-child(4) a{--c:var(--teal)}
+  .console li:nth-child(5) a{--c:var(--purple)}
+  .console li:nth-child(6) a{--c:var(--teal)}
+  .console li:nth-child(7) a{--c:var(--navy-neon)}
+
+  /* Links */
+  .link-group{font-family:'Orbitron',sans-serif;font-weight:500;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);text-shadow:0 0 10px var(--teal);margin:1.8rem 0 .8rem;display:flex;align-items:center;gap:.8rem}
+  .link-group::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(20,241,217,.6),transparent)}
+  .link-group:first-of-type{margin-top:.4rem}
+  #links{--accent:var(--teal)}
+  .links{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .link-tile{
+    position:relative;display:flex;flex-direction:column;gap:.2rem;
+    padding:1.1rem 3rem 1.1rem 1.3rem;border-radius:14px;
+    background:linear-gradient(90deg,rgba(20,241,217,.10),rgba(46,91,255,.08));
+    border:1px solid rgba(20,241,217,.55);
+    box-shadow:0 0 18px -6px var(--teal);
+    transition:transform .2s,box-shadow .2s;
+  }
+  a.link-tile:hover{transform:translateY(-3px);box-shadow:0 0 28px -4px var(--teal)}
+  .lt-type{font-family:'Orbitron',sans-serif;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--teal)}
+  .lt-name{color:var(--white);font-weight:600;font-size:1.05rem}
+  .lt-arrow{position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--teal);text-shadow:0 0 10px var(--teal)}
+  .link-tile.pending{border-style:dashed;border-color:rgba(148,163,184,.4);box-shadow:none;background:var(--panel)}
+  .link-tile.pending .lt-type{color:var(--silver)}
+  .link-tile.pending .lt-name{color:var(--silver);font-weight:400}
+
+  /* ===================== SECTIONS ===================== */
+  main{max-width:1100px;margin:0 auto;padding:0 16px;position:relative}
+  section{padding:5.5rem 0 1rem;scroll-margin-top:10px}
+  h2{
+    font-family:'Orbitron',sans-serif;font-weight:700;
+    font-size:clamp(1.5rem,4vw,2.3rem);letter-spacing:.12em;text-transform:uppercase;
+    display:flex;align-items:center;gap:1rem;margin-bottom:.6rem;
+  }
+  h2::after{
+    content:"";flex:1;height:2px;border-radius:2px;
+    background:linear-gradient(90deg,var(--accent,var(--teal)),transparent);
+    box-shadow:0 0 12px var(--accent,var(--teal));
+  }
+  h2 span{color:var(--accent,var(--teal));text-shadow:0 0 14px var(--accent,var(--teal))}
+  .intro{color:var(--silver);max-width:640px;margin-bottom:2rem}
+  #books{--accent:var(--teal)}
+  #tarot{--accent:var(--purple)}
+  #music{--accent:var(--navy-neon)}
+  #videos{--accent:var(--teal)}
+  #gallery{--accent:var(--purple)}
+  #about{--accent:var(--navy-neon)}
+
+  .grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+  .card{
+    position:relative;background:var(--panel);
+    border:1px solid rgba(148,163,184,.18);border-radius:18px;padding:1.5rem;
+    transition:transform .25s,box-shadow .25s,border-color .25s;overflow:hidden;
+  }
+  .card::before{
+    content:"";position:absolute;inset:0 0 auto 0;height:3px;
+    background:linear-gradient(90deg,var(--accent,var(--teal)),var(--purple));
+    box-shadow:0 0 14px var(--accent,var(--teal));
+  }
+  .card:hover{transform:translateY(-4px);border-color:var(--accent,var(--teal));box-shadow:0 0 26px -4px var(--accent,var(--teal))}
+  .card h3{font-family:'Orbitron',sans-serif;font-weight:500;font-size:1rem;letter-spacing:.08em;margin-bottom:.4rem}
+  .card p{color:var(--silver);font-size:.95rem}
+  .badge{
+    display:inline-block;margin-top:1rem;font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.18em;
+    text-transform:uppercase;padding:.35rem .8rem;border-radius:999px;
+    border:1px solid var(--accent,var(--teal));color:var(--accent,var(--teal));
+    box-shadow:0 0 10px -2px var(--accent,var(--teal)) inset;
+  }
+  .feature{
+    display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:center;
+    background:linear-gradient(135deg,rgba(180,76,255,.14),rgba(46,91,255,.10));
+    border:1px solid rgba(180,76,255,.45);border-radius:22px;padding:2rem;
+    box-shadow:0 0 40px -10px rgba(180,76,255,.6);
+  }
+  .tarot-cards{display:flex;justify-content:center;gap:.8rem}
+  .tcard{
+    width:76px;height:124px;border-radius:10px;
+    background:
+      radial-gradient(circle at 50% 50%,rgba(20,241,217,.35),transparent 55%),
+      repeating-linear-gradient(45deg,rgba(180,76,255,.35) 0 6px,transparent 6px 12px),
+      var(--navy);
+    border:1.5px solid var(--purple);box-shadow:0 0 18px rgba(180,76,255,.6);
+  }
+  .tcard:nth-child(1){transform:rotate(-8deg) translateY(6px)}
+  .tcard:nth-child(3){transform:rotate(8deg) translateY(6px)}
+  @media(min-width:760px){.feature{grid-template-columns:1.3fr 1fr}}
+  .gallery{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .gallery figure{
+    aspect-ratio:4/3;border-radius:14px;overflow:hidden;
+    border:1px solid rgba(180,76,255,.35);background:var(--panel);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .gallery figure:hover img{transform:scale(1.05)}
+  .gallery .empty{color:var(--silver);font-family:'Orbitron',sans-serif;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+  .about{
+    background:var(--panel);border:1px solid rgba(46,91,255,.4);border-radius:22px;padding:2rem;
+    box-shadow:0 0 36px -12px var(--navy-neon);
+  }
+  .about p{color:var(--silver);max-width:720px}
+  .keepsakes{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:1.5rem;align-items:start}
+  .keepsakes figure{background:var(--panel);border:1px solid rgba(46,91,255,.4);border-radius:18px;padding:1rem;box-shadow:0 0 30px -14px var(--navy-neon)}
+  .keepsakes img{display:block;width:100%;height:auto;border-radius:8px;transition:transform .3s}
+  .keepsakes a:hover img{transform:scale(1.02)}
+  .keepsakes figcaption{margin-top:.7rem;color:var(--silver);font-size:.9rem;text-align:center}
+  footer{
+    margin-top:6rem;padding:2.5rem 16px;text-align:center;
+    border-top:1px solid rgba(20,241,217,.25);color:var(--silver);font-size:.9rem;
+  }
+  footer .credit{margin-top:.8rem;font-size:.75rem;opacity:.6}
+  footer .name{font-family:'Orbitron',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--white);margin-bottom:.4rem}
+
+  /* ===================== SMALL SCREENS ===================== */
+  .monitor video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .monitor .tap-sound{all:unset;cursor:pointer;position:absolute;right:5px;bottom:5px;z-index:3;display:flex;align-items:center;gap:4px;
+    padding:2px 7px 2px 5px;border-radius:999px;background:rgba(3,10,28,.7);border:1px solid rgba(95,247,255,.7);
+    font-family:'Share Tech Mono',monospace;font-size:clamp(.45rem,.55cqw,.62rem);letter-spacing:.14em;text-transform:uppercase;color:#bff9ff;
+    text-shadow:0 0 6px #14F1D9;box-shadow:0 0 10px rgba(20,241,217,.55);animation:tapglow 2.4s ease-in-out infinite}
+  .monitor .tap-sound[hidden]{display:none}
+  .monitor .tap-sound svg{width:12px;height:12px;fill:none;stroke:#5ff7ff;stroke-width:2;stroke-linecap:round}
+  .monitor .tap-sound svg path:first-child{fill:#5ff7ff;stroke:none}
+  .monitor .tap-sound.on span{display:none}
+  @keyframes tapglow{0%,100%{box-shadow:0 0 6px rgba(20,241,217,.4)}50%{box-shadow:0 0 16px rgba(20,241,217,.9),0 0 24px rgba(180,76,255,.4)}}
+  /* little silver stand under the pilot screen, with a neon teal glow */
+  .monitor{box-shadow:0 0 0 1px rgba(95,247,255,.8),0 0 14px rgba(20,241,217,.7),0 0 34px rgba(20,241,217,.35),0 8px 18px rgba(0,0,0,.45)!important}
+  .monitor::before{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);width:12%;height:15%;
+    background:linear-gradient(90deg,#8e9bb8,#f4f7ff 45%,#b7c2da 60%,#7d89a6);border-radius:0 0 3px 3px;box-shadow:0 0 6px rgba(20,241,217,.5)}
+  .monitor::after{content:"";position:absolute;left:50%;top:113%;transform:translateX(-50%);width:66%;height:11%;border-radius:50%;
+    background:radial-gradient(60% 70% at 50% 35%,#ffffff,#c9d3ea 55%,#7f8cab);
+    box-shadow:0 0 0 1.5px #5ff7ff,0 0 10px #14F1D9,0 0 24px rgba(20,241,217,.6),0 4px 8px rgba(0,0,0,.45);animation:standglow 3.2s ease-in-out infinite}
+  @keyframes standglow{0%,100%{box-shadow:0 0 0 1.5px #5ff7ff,0 0 8px #14F1D9,0 0 18px rgba(20,241,217,.45),0 4px 8px rgba(0,0,0,.45)}50%{box-shadow:0 0 0 1.5px #9ffbff,0 0 14px #14F1D9,0 0 32px rgba(20,241,217,.75),0 4px 8px rgba(0,0,0,.45)}}
+  @media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+    :root{--nav-h:72px}
+    .hud{left:calc(50% - 50cqw + 14px);right:calc(50% - 50cqw + 14px);top:9%}
+    .monitor{top:auto;transform:none;bottom:calc(50% - 50cqh + 34px);left:calc(50% - 50cqw + 10px);width:calc(50cqw - 15px)}
+    .scr .glass{display:none}
+    .scr .ui{position:static;transform:none;gap:.3rem}
+    .scr{pointer-events:auto;padding:.45rem .5rem .5rem;border-radius:10px;background:rgba(3,12,30,.78);border:1px solid color-mix(in srgb,var(--c) 55%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--c) 35%,transparent);backdrop-filter:blur(3px)}
+    .scr.comms{left:calc(50% - 50cqw + 10px);width:calc(50cqw - 15px);top:58%;height:auto}
+    .right-col{display:flex;flex-direction:column;gap:.5rem;position:absolute;top:58%;left:calc(50% + 5px);width:calc(50cqw - 15px);pointer-events:none}
+    .right-col .scr{position:static;width:100%;height:auto}
+    .scr ul,.scr.library ul{grid-template-columns:1fr;gap:.15rem}
+    .scr-title{font-size:.56rem}
+    .scr-title .st-led{width:6px;height:6px}
+    .node{font-size:.5rem;gap:.4rem;padding:.2rem 0;letter-spacing:.04em}
+    .node .spot{width:10px;height:10px}
+    .node::after{left:16px}
+    .hudlayer{display:none}
+    .planet .pl-label{font-size:.46rem;letter-spacing:.12em;padding:.1rem .35rem}
+    .console{padding-left:6px;padding-right:6px}
+    .console ul{gap:4px}
+    .console a{font-size:.46rem;letter-spacing:.03em;height:48px;border-radius:9px}
+    .console a .dot{width:16px}
+  }
+  @media(prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+
+/* former inline styles, moved here so the security policy can forbid inline styles */
+.s1{left:17.63% !important;top:67.9% !important}
+.s2{left:22.45% !important;top:69.7% !important}
+.s3{left:27.0% !important;top:69.2% !important}
+.s4{left:31.3% !important;top:68.9% !important}
+.s5{left:44.2% !important;top:69.3% !important}
+.s6{left:49.8% !important;top:68.9% !important}
+.s7{left:55.8% !important;top:69.5% !important}
+.s8{left:68.6% !important;top:69.0% !important}
+.s9{left:72.9% !important;top:69.3% !important}
+.s10{left:77.5% !important;top:69.8% !important}
+.s11{left:82.3% !important;top:68.0% !important}
+.s12{--d:.4s !important}
+.s13{--d:.8s !important}
+.s14{--d:1.2s !important}
+.s15{--d:1.6s !important}
+.s16{--d:2s !important}
+.s17{--d:.5s !important}
+.s18{--d:1s !important}
+.s19{--d:1.5s !important}
+.s20{margin-bottom:0 !important}
+.s21{margin-bottom:1.25rem !important}
+
+/* title block is centred between the roof rim and Jupiter by space.js */
+.stage .hud{transform-origin:50% 0}
+
+/* planet name labels: rings glow teal */
+.planet .pl-label{border-color:#14B8A6;box-shadow:0 0 0 1px rgba(20,184,166,.35),0 0 8px rgba(20,184,166,.85),0 0 18px rgba(0,142,155,.6),inset 0 0 6px rgba(20,184,166,.35);animation:plglow 3.4s ease-in-out infinite}
+.planet:hover .pl-label,.planet:focus-visible .pl-label{border-color:#5ff7ff;box-shadow:0 0 0 1px rgba(95,247,255,.6),0 0 12px #14B8A6,0 0 26px rgba(0,142,155,.9),inset 0 0 8px rgba(20,184,166,.5)}
+@keyframes plglow{0%,100%{box-shadow:0 0 0 1px rgba(20,184,166,.3),0 0 6px rgba(20,184,166,.7),0 0 14px rgba(0,142,155,.5),inset 0 0 5px rgba(20,184,166,.3)}50%{box-shadow:0 0 0 1px rgba(20,184,166,.45),0 0 11px rgba(20,184,166,.95),0 0 24px rgba(0,142,155,.75),inset 0 0 7px rgba(20,184,166,.45)}}
+.hudlayer .rings-shift{transform:translateY(104px)}
+.hudlayer .readouts{transform:translate(-520px,85px)}
+.hudlayer .mh-link{top:38%}
+
+/* live panel activity: radar sweeps, turning dials, bar graphs, data tickers (decorative, behind the buttons) */
+.scr .fx{position:absolute;pointer-events:none;mix-blend-mode:screen}
+.scr .radar{aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:conic-gradient(from 0deg,transparent 0 290deg,color-mix(in srgb,var(--c) 25%,transparent) 330deg,color-mix(in srgb,var(--c) 75%,transparent) 360deg);
+  animation:radar 4.2s linear infinite;opacity:.85}
+.scr .dial{aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);border:1.5px dashed color-mix(in srgb,var(--c) 80%,transparent);
+  box-shadow:0 0 8px color-mix(in srgb,var(--c) 50%,transparent);animation:dial 11s linear infinite}
+.scr .dial.rev{border-style:dotted;animation-duration:17s;animation-direction:reverse}
+.scr .blip{width:.35cqw;height:.35cqw;min-width:4px;min-height:4px;border-radius:50%;background:#fff;box-shadow:0 0 6px var(--c),0 0 12px var(--c);animation:blip 4.2s ease-out infinite}
+@keyframes radar{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes dial{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes blip{0%,70%,100%{opacity:0}75%{opacity:1}}
+.scr .bars{display:flex;align-items:flex-end;gap:2px;height:8%}
+.scr .bars i{flex:1;background:linear-gradient(0deg,color-mix(in srgb,var(--c) 85%,transparent),color-mix(in srgb,var(--c) 25%,transparent));box-shadow:0 0 4px var(--c);
+  height:30%;animation:bar 1.6s ease-in-out infinite alternate}
+.scr .bars i:nth-child(3n){animation-duration:1.1s}.scr .bars i:nth-child(4n+1){animation-duration:2.3s}.scr .bars i:nth-child(5n+2){animation-delay:-.7s}.scr .bars i:nth-child(2n){animation-delay:-1.3s}
+@keyframes bar{from{height:15%}to{height:100%}}
+.scr .ticker{font-family:'Share Tech Mono',monospace;font-size:clamp(.32rem,.42cqw,.5rem);letter-spacing:.12em;color:color-mix(in srgb,var(--c) 90%,#fff);
+  text-shadow:0 0 5px var(--c);white-space:nowrap;overflow:hidden;opacity:.9}
+.scr .led{width:.3cqw;height:.3cqw;min-width:4px;min-height:4px;border-radius:50%;background:var(--c);box-shadow:0 0 6px var(--c);animation:ledb 1.3s steps(1) infinite}
+.scr .led:nth-of-type(2n){animation-duration:.9s;background:#d39bff;box-shadow:0 0 6px #B44CFF}
+.scr .led:nth-of-type(3n){animation-duration:2.1s}
+@keyframes ledb{50%{opacity:.15}}
+/* portrait tablets (iPad): phone layout, larger text */
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){
+  .scr-title{font-size:.85rem}
+  .node{font-size:.82rem;padding:.35rem 0}
+  .node .spot{width:14px;height:14px}
+  .node::after{left:20px}
+  .scr{padding:.8rem .9rem .9rem}
+  .planet .pl-label{font-size:.72rem;padding:.15rem .55rem}
+  .console a{font-size:.7rem;height:60px}
+  .musicbox{width:36cqw}.mb-screen{height:48px}.mb-title{font-size:.7rem}.mb-ctrls button{width:40px;height:28px}
+}
+/* ===== bottom row: family, history and community, with the Mess Hall galaxy in the middle ===== */
+.console ul{grid-template-columns:1fr 1fr 1.05fr 1fr 1fr;max-width:1040px}
+.console li:nth-child(1) a{--c:#14B8A6}.console li:nth-child(2) a{--c:#B44CFF}
+.console li:nth-child(4) a{--c:#4d7cff}.console li:nth-child(5) a{--c:#14F1D9}
+.console a{text-align:center;line-height:1.25;padding:0 6px}
+.console a.soon{opacity:.55;cursor:default;pointer-events:none}
+.console a.soon::after{content:"soon";position:absolute;right:6px;top:4px;font-family:'Share Tech Mono',monospace;font-size:.5rem;letter-spacing:.12em;color:#5ff7ff;text-transform:uppercase}
+.console .galaxy-slot{position:relative;height:100%}
+.console a.galaxy-btn{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);height:auto;width:min(118px,100%);
+  aspect-ratio:1;border-radius:50%;padding:0;justify-content:flex-end;gap:0;
+  background:radial-gradient(circle at 50% 45%,#16244a 0%,#0b1020 62%,#05070b 100%);
+  border:1px solid rgba(95,247,255,.7);
+  box-shadow:0 0 0 3px #0b0e15,0 0 0 4px rgba(180,76,255,.55),0 0 18px rgba(20,241,217,.55),0 0 34px rgba(180,76,255,.35),inset 0 0 18px rgba(20,241,217,.25);
+  color:#e9fbff;font-size:.58rem;letter-spacing:.16em;text-shadow:0 0 6px #14F1D9,0 0 12px #14F1D9}
+.console a.galaxy-btn img{position:absolute;inset:4%;width:92%;height:92%;pointer-events:none}
+.console a.galaxy-btn span{position:relative;margin-bottom:16%;padding:.1rem .35rem;border-radius:4px;background:rgba(5,7,11,.55)}
+.console a.galaxy-btn:hover,.console a.galaxy-btn:focus-visible{border-color:#9ffbff;box-shadow:0 0 0 3px #0b0e15,0 0 0 4px #d39bff,0 0 26px #14F1D9,0 0 48px rgba(180,76,255,.6),inset 0 0 22px rgba(20,241,217,.4);transform:translateX(-50%)}
+.console a.galaxy-btn:active{transform:translateX(-50%) translateY(2px)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .console a{font-size:.44rem;letter-spacing:.06em;padding:0 3px}
+  .console a.galaxy-btn{width:min(84px,100%);font-size:.42rem;letter-spacing:.08em;bottom:4px}
+}
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){
+  .console a{font-size:.66rem}
+  .console a.galaxy-btn{width:min(108px,100%);font-size:.56rem}
+}
+@media(min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .console a.galaxy-btn{width:min(100px,100%);bottom:4px}
+  .monitor{top:77.5%}
+}
+/* bottom row polish: glowing borders, smaller text, the glow light fixed in the same place on every button */
+.console li a[data-page],.console li a.soon{
+  justify-content:center;padding:10px 6px 0;font-size:.56rem;letter-spacing:.12em;
+  border-color:color-mix(in srgb,var(--c) 75%,transparent);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent),0 0 10px color-mix(in srgb,var(--c) 55%,transparent),0 0 22px color-mix(in srgb,var(--c) 25%,transparent),0 3px 0 #05070b}
+.console li a .dot{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:26px;height:3px;opacity:.85;margin:0}
+.console li a.soon{opacity:.6}
+.console li a.soon::after{top:auto;bottom:3px;right:50%;transform:translateX(50%);font-size:.42rem}
+.console a.galaxy-btn{background:radial-gradient(circle at 50% 50%,#0c1430 0%,#05070b 70%);
+  border:1.5px solid #5ff7ff;box-shadow:0 0 0 3px #0b0e15,0 0 10px #14F1D9,0 0 22px rgba(20,241,217,.5),0 0 30px rgba(180,76,255,.3)}
+.console a.galaxy-btn img{inset:0;width:100%;height:100%}
+.console a.galaxy-btn span{margin-bottom:9%;font-size:.5rem;letter-spacing:.14em;background:rgba(5,7,11,.6)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .console li a[data-page],.console li a.soon{font-size:.4rem;letter-spacing:.06em;padding-top:12px}
+  .console li a .dot{top:7px;width:20px}
+  .console a.galaxy-btn span{font-size:.38rem;letter-spacing:.08em}
+}
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){
+  .console li a[data-page],.console li a.soon{font-size:.56rem}
+  .console a.galaxy-btn span{font-size:.5rem}
+}
+@media(max-width:760px){.console li a.soon::after{bottom:auto;top:3px;right:4px;transform:none;font-size:.34rem}}
+/* ===== Mess Hall galaxy floating in the window (trial) ===== */
+.console ul{grid-template-columns:repeat(4,1fr);max-width:900px}
+.sky-galaxy{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;display:block;text-decoration:none;aspect-ratio:1}
+.sky-galaxy img{display:block;width:100%;height:100%;filter:drop-shadow(0 0 6px rgba(20,241,217,.45));transition:transform .35s,filter .35s}
+.sky-galaxy span{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);white-space:nowrap;
+  font-family:'Orbitron',sans-serif;font-size:clamp(.42rem,.7cqw,.7rem);letter-spacing:.16em;text-transform:uppercase;color:#ffffff;
+  text-shadow:0 0 3px #14F1D9,0 0 8px #14F1D9,0 0 16px rgba(20,241,217,.9),0 0 26px rgba(180,76,255,.7)}
+.sky-galaxy:hover img,.sky-galaxy:focus-visible img{transform:scale(1.08);filter:drop-shadow(0 0 12px #14F1D9) drop-shadow(0 0 22px rgba(180,76,255,.6))}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.sky-galaxy span{font-size:.42rem;letter-spacing:.1em}}
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){.sky-galaxy span{font-size:.6rem}}
+/* galaxy centred: lower the Musick box onto the console to open space above it; galaxy floats gently */
+.musicbox{bottom:48.2%}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.musicbox{bottom:49.6%}}
+.sky-galaxy{aspect-ratio:auto;z-index:1}
+.sky-galaxy img{object-fit:contain;animation:galfloat 7s ease-in-out infinite}
+.sky-galaxy span{bottom:-2px}
+@keyframes galfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sky-galaxy:hover img,.sky-galaxy:focus-visible img{animation-play-state:paused}
+.sky-galaxy{display:flex;flex-direction:column;align-items:center}
+.sky-galaxy img{flex:1 1 auto;min-height:0;width:100%;height:auto}
+.sky-galaxy span{position:static;transform:none;line-height:1;margin-top:1px}
+@media(min-width:761px) and (orientation:landscape),(min-width:1101px){.musicbox{bottom:47.4%}}
+@media(prefers-reduced-motion:reduce){.sky-galaxy img{animation:none}}
+/* ===== console buttons: deck links under the right panel, chase pattern under Simulation Matrix ===== */
+.pad.deck{pointer-events:auto;cursor:pointer;width:4.2%;animation:deckglow 3.2s ease-in-out infinite;display:block}
+.pad.deck.s9{animation-delay:.4s}.pad.deck.s10{animation-delay:.8s}.pad.deck.s11{animation-delay:1.2s}
+.pad.deck:hover,.pad.deck:focus-visible{animation:none;opacity:1;transform:translate(-50%,-50%) scale(1.35);filter:brightness(1.4);outline:none}
+.pad.deck.soon{cursor:default;pointer-events:none;animation:decksoon 4s ease-in-out infinite}
+@keyframes deckglow{0%,100%{opacity:.75;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+@keyframes decksoon{0%,100%{opacity:.15}50%{opacity:.4}}
+.pad.chase{animation:chase 1.8s linear infinite}
+.pad.chase.c2{animation-delay:.6s}.pad.chase.c3{animation-delay:1.2s}
+@keyframes chase{0%,40%,100%{opacity:.18;transform:translate(-50%,-50%) scale(.85)}10%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}25%{opacity:.6}}
+.plate-label{position:absolute;left:73.23%;top:67.48%;transform:translate(-50%,-50%);width:10.3%;height:1.9%;
+  display:flex;align-items:center;justify-content:center;white-space:nowrap;
+  background:linear-gradient(180deg,#02308a 0%,#03409c 55%,#0874cf 100%);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+  font-family:'Exo 2','Roboto',sans-serif;font-weight:600;font-size:calc(max(100vw,177.1vh) * .0072);letter-spacing:.06em;text-transform:uppercase;color:#fff;
+  text-shadow:0 0 4px rgba(160,240,255,.9),0 0 10px rgba(20,241,217,.6)}
+/* the panel itself no longer lists the decks; phones and upright iPads show them as lit buttons */
+.scr.decks .deck-btns{display:none}
+.scr-title .rd-m{display:none}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .scr-title .rd-t{display:none}.scr-title .rd-m{display:inline}
+  .scr.decks .deck-btns{display:grid;grid-template-columns:1fr;gap:.35rem;list-style:none}
+  .dbtn{display:flex;align-items:center;gap:.5rem;padding:.35rem .5rem;border-radius:8px;text-decoration:none;color:#e9fbff;
+    font-size:.5rem;letter-spacing:.04em;background:rgba(5,12,30,.6);border:1px solid #c47cff;box-shadow:0 0 8px rgba(196,124,255,.5)}
+  .dbtn i{flex:none;width:18px;height:6px;border-radius:50%;background:radial-gradient(closest-side,#c47cff,transparent);box-shadow:0 0 6px #c47cff,0 0 12px #c47cff;animation:dbtn 2.4s ease-in-out infinite}
+  .deck-btns li:nth-child(odd) .dbtn{border-color:#5ff7ff;box-shadow:0 0 8px rgba(95,247,255,.5)}
+  .deck-btns li:nth-child(odd) .dbtn i{background:radial-gradient(closest-side,#5ff7ff,transparent);box-shadow:0 0 6px #5ff7ff,0 0 12px #5ff7ff}
+  .deck-btns li:nth-child(2) i{animation-delay:.4s}.deck-btns li:nth-child(3) i{animation-delay:.8s}.deck-btns li:nth-child(4) i{animation-delay:1.2s}
+  .dbtn.soon{opacity:.55;pointer-events:none}
+  .dbtn.soon::after{content:"soon";margin-left:auto;font-family:'Share Tech Mono',monospace;font-size:.42rem;color:#5ff7ff;letter-spacing:.12em;text-transform:uppercase}
+}
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){.dbtn{font-size:.8rem}}
+@keyframes dbtn{0%,100%{opacity:.6}50%{opacity:1}}
+@media(max-width:760px){.scr.decks .deck-btns{gap:.2rem}.dbtn{padding:.18rem .4rem;gap:.35rem;line-height:1.15}.dbtn i{width:12px;height:5px}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .scr.decks .deck-btns{grid-template-columns:1fr 1fr}
+  .dbtn{justify-content:center;text-align:center;flex-direction:column;gap:.2rem;padding:.3rem .25rem;position:relative}
+  .dbtn.soon::after{position:absolute;top:1px;right:4px;margin:0;font-size:.34rem}
+  .scr.decks .scr-title{letter-spacing:.12em}
+}
+@media(orientation:portrait) and (min-width:761px) and (max-width:1100px){.dbtn{font-size:.72rem;padding:.5rem .3rem}.dbtn.soon::after{font-size:.5rem}}
+@media(max-width:760px) and (max-height:620px){
+  .scr.comms,.right-col{top:53%}
+  .scr-title{letter-spacing:.14em}
+  .node{padding:.12rem 0}
+  .right-col{gap:.35rem}
+}
+@media(max-width:760px) and (max-height:620px){.dbtn{font-size:.4rem;padding:.2rem .2rem;gap:.12rem}.dbtn i{height:4px}.scr.decks .deck-btns{gap:.15rem}}
+/* Random Musick Generator: track list button and list */
+.mb-ctrls button.list svg{width:62%;height:62%}
+.mb-list{position:fixed;z-index:60;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,420px);max-height:min(78vh,560px);display:flex;flex-direction:column;
+  background:linear-gradient(180deg,rgba(11,42,74,.97),rgba(3,10,28,.98));border:1px solid #14B8A6;border-radius:14px;
+  box-shadow:0 0 0 1px rgba(20,241,217,.25),0 0 22px rgba(20,241,217,.35),0 0 40px rgba(180,76,255,.25);color:#e6fbff;font-family:'Exo 2',sans-serif}
+.mb-list[hidden]{display:none}
+.mb-list-head{display:flex;align-items:center;justify-content:space-between;padding:.7rem .9rem .5rem;border-bottom:1px solid rgba(20,184,166,.35)}
+.mb-list-head span{font-family:'Orbitron',sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#9ff6ff;text-shadow:0 0 8px rgba(20,241,217,.7)}
+.mb-list-close{background:none;border:1px solid rgba(20,184,166,.6);color:#9ff6ff;border-radius:8px;width:32px;height:32px;font-size:1.2rem;line-height:1;cursor:pointer}
+.mb-list-items{list-style:none;margin:0;padding:.4rem;overflow-y:auto;counter-reset:t}
+.mb-list-items li{counter-increment:t}
+.mb-list-items button{display:flex;gap:.6rem;align-items:center;width:100%;min-height:40px;text-align:left;background:none;border:1px solid transparent;border-radius:9px;color:#e6fbff;font:inherit;font-size:.86rem;padding:.4rem .6rem;cursor:pointer}
+.mb-list-items button::before{content:counter(t,decimal-leading-zero);font-family:'Share Tech Mono',monospace;color:#14B8A6;font-size:.75rem}
+.mb-list-items button:hover,.mb-list-items button:focus-visible{border-color:#14B8A6;background:rgba(20,184,166,.12);outline:none}
+.mb-list-items button.on{border-color:#B44CFF;background:rgba(180,76,255,.16);box-shadow:0 0 10px rgba(180,76,255,.4)}
+.mb-list-note{margin:0;padding:.5rem .9rem .7rem;font-size:.7rem;color:#94A3B8;border-top:1px solid rgba(20,184,166,.25)}
+/* Mess Hall label sits across the galaxy, not underneath it, so it doesn't read as the player's name */
+.sky-galaxy{display:block}
+.sky-galaxy img{height:100%}
+.sky-galaxy span{position:absolute;left:50%;top:50%;bottom:auto;transform:translate(-50%,-50%);margin:0;pointer-events:none}
+.sky-galaxy span{text-shadow:0 0 2px #020a1e,0 0 3px #020a1e,0 0 6px #14F1D9,0 0 14px rgba(20,241,217,.9),0 0 24px rgba(180,76,255,.7)}
+.mb-list-items li{display:flex;align-items:center;gap:.3rem}
+.mb-list-items li button{flex:1 1 auto}
+.mb-list-items a.ia{flex:none;font-size:.68rem;letter-spacing:.04em;color:#14B8A6;text-decoration:none;border:1px solid rgba(20,184,166,.5);border-radius:8px;padding:.35rem .5rem;min-height:32px;display:inline-flex;align-items:center}
+.mb-list-items a.ia:hover,.mb-list-items a.ia:focus-visible{color:#e6fbff;border-color:#14F1D9;box-shadow:0 0 8px rgba(20,241,217,.5);outline:none}
+/* Card buttons (Ishtar, 24 Dec): straight labels TAROT / EMO / SIGHT, soft blink one after another */
+.pad.deck{animation:deckblink 3.6s ease-in-out infinite}
+.pad.deck.s8{animation-delay:0s}.pad.deck.s9{animation-delay:1.2s}.pad.deck.s10{animation-delay:2.4s}
+@keyframes deckblink{0%,45%,100%{opacity:.55;filter:brightness(1)}15%{opacity:1;filter:brightness(1.6)}}
+.pad.deck .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;
+  font-family:'Exo 2','Roboto',sans-serif;font-weight:700;font-size:calc(max(100vw,177.1vh) * .0066);letter-spacing:.08em;text-transform:uppercase;color:#fff;
+  text-shadow:0 0 2px #020a1e,0 0 3px #020a1e,0 0 6px rgba(160,240,255,.9)}
+.pad.deck:hover,.pad.deck:focus-visible{transform:translate(-50%,-50%) scale(1.15)}
+.dbtn{text-transform:uppercase;letter-spacing:.12em}
+.deck-btns li:nth-child(1) .dbtn i{animation:dbtnblink 3.6s ease-in-out infinite}
+.deck-btns li:nth-child(2) .dbtn i{animation:dbtnblink 3.6s ease-in-out 1.2s infinite}
+.deck-btns li:nth-child(3) .dbtn i{animation:dbtnblink 3.6s ease-in-out 2.4s infinite}
+@keyframes dbtnblink{0%,45%,100%{opacity:.5;filter:brightness(1)}15%{opacity:1;filter:brightness(1.8)}}
+@media(prefers-reduced-motion:reduce){.pad.deck,.deck-btns .dbtn i{animation:none;opacity:1}}
+/* keep the label crisp: only the light blinks, the words stay full strength */
+.pad.deck{background:none;mix-blend-mode:normal;animation:none;opacity:1}
+.pad.deck::before{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;
+  background:radial-gradient(closest-side,var(--pc) 0%,color-mix(in srgb,var(--pc) 55%,transparent) 45%,transparent 100%);
+  animation:deckblink 3.6s ease-in-out infinite}
+.pad.deck.s9::before{animation-delay:1.2s}.pad.deck.s10::before{animation-delay:2.4s}
+.pad.deck.soon::before{animation:decksoon 4s ease-in-out infinite}
+.pad.deck.soon .pl{opacity:.55}
+@media(prefers-reduced-motion:reduce){.pad.deck::before{animation:none;opacity:1}}
+.pad.deck .pl{text-shadow:0 0 1px #020a1e,0 0 2px #020a1e,0 0 3px #020a1e,0 1px 4px #020a1e,0 0 8px rgba(160,240,255,.8)}
+/* 24 Dec (Ishtar): plate reads BEYOND THE VEIL SENSORS */
+.plate-label{letter-spacing:.03em}
+/* 24 Dec (Ishtar): plate and button labels follow the panel's gentle curve, sloping down to the right like the painted lettering */
+.plate-label{background-clip:padding-box}
+.plate-label svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plate-label text,.pad.deck svg.pl text{font-family:'Exo 2','Roboto',sans-serif;font-weight:700;fill:#fff;stroke:#020a1e;paint-order:stroke;stroke-linejoin:round}
+.plate-label text{font-size:58px;letter-spacing:4px;stroke-width:5px}
+.plate-label svg{filter:drop-shadow(0 0 3px rgba(160,240,255,.85)) drop-shadow(0 0 7px rgba(20,241,217,.5))}
+.pad.deck svg.pl{position:absolute;left:50%;top:50%;width:100%;height:100%;transform:translate(-50%,-50%);overflow:visible;pointer-events:none;filter:drop-shadow(0 0 3px rgba(160,240,255,.8))}
+.pad.deck svg.pl text{font-size:62px;letter-spacing:6px;stroke-width:9px}
+.plate-label text{font-size:66px;letter-spacing:5px;stroke-width:5px}
+.pad.deck svg.pl text{font-size:46px;letter-spacing:4px;stroke-width:7px}
+.plate-label text{font-size:54px;letter-spacing:3px}
+/* 24 Dec: the card words are now painted into the cockpit picture itself; the site only adds the soft blinking light */
+.pad.deck::before{background:radial-gradient(closest-side,color-mix(in srgb,var(--pc) 70%,transparent) 0%,color-mix(in srgb,var(--pc) 35%,transparent) 50%,transparent 100%)}
+@keyframes deckblink{0%,45%,100%{opacity:.25}15%{opacity:.8}}
+/* 24 Dec: no "Readings" title floating on the right screen; on desktop/landscape that screen's title row is hidden completely (the nav keeps its name for screen readers) */
+.scr.decks .scr-title{display:none}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.scr.decks .scr-title{display:flex}}
+/* 24 Dec: AWARA SIMULATION MATRIX - side buttons are links (words painted into the picture), middle button casts the hologram */
+.pad.alink{pointer-events:auto;cursor:pointer;display:block;background:none;mix-blend-mode:normal;animation:none;opacity:1}
+.pad.alink::before{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--pc) 70%,transparent) 0%,color-mix(in srgb,var(--pc) 35%,transparent) 50%,transparent 100%);
+  animation:chase 1.8s linear infinite}
+.pad.alink.c3::before{animation-delay:1.2s}
+.pad.alink:hover::before,.pad.alink:focus-visible::before{animation:none;opacity:1}
+.pad.alink:focus-visible{outline:none}
+.holo{position:absolute;left:50%;top:52.6%;width:11.5%;height:17%;transform:translateX(-50%);pointer-events:none;mix-blend-mode:screen}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.holo{display:none}}
+@media(prefers-reduced-motion:reduce){.pad.alink::before{animation:none;opacity:.6}}
+/* 24 Dec: Learning Library now sits under Comms on the left screen */
+.scr.comms .ui>ul:first-of-type{flex:0 1 auto}
+.scr-title.sub{margin-top:.35cqw}
+.scr.comms ul.ll{flex:0 0 auto;grid-template-columns:auto}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.scr-title.sub{margin-top:.35rem}}
+.scr ul li.ll-item{display:flex;flex-direction:column;gap:.05cqw}
+.ll-tag{font-family:'Share Tech Mono',monospace;font-size:clamp(.42rem,.5cqw,.6rem);letter-spacing:.28em;text-transform:uppercase;color:#7fe9ff;opacity:.85;padding-left:1.4cqw}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.scr ul li.ll-item{margin-top:.3rem}.ll-tag{font-size:.5rem;padding-left:0;margin-bottom:.1rem}}
+.holo{top:51.5%;height:18.5%;width:13%}
+/* 24 Dec: Awara's real network - tall and narrow, standing between the screen title and the middle button */
+.holo{left:49.83%;top:55.4%;height:13.8%;width:5%}
+.holo{top:55.4%;height:13.8%}
+.holo{height:10.2%}
+/* 24 Dec: The Atlantis Ascension has two homes - YouTube (main) and ReverbNation (small second link) */
+.aa-item{display:flex;flex-direction:column;align-items:flex-start}
+.aa-rn{display:block;margin-left:1.4cqw;font-size:.62cqw;letter-spacing:.06em;color:#9feaff;opacity:.85;text-decoration:none;text-shadow:0 0 6px rgba(20,241,217,.6);pointer-events:auto}
+.aa-rn:hover,.aa-rn:focus-visible{opacity:1;color:#fff}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.aa-rn{font-size:.72rem;margin:.1rem 0 0 1.4rem}}
+.aa-rn{font-size:.72cqw;color:#e6fbff;opacity:1;font-weight:600;text-shadow:0 0 4px #000,0 0 8px rgba(20,241,217,.9),0 0 2px #000}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.aa-rn{font-size:.62rem;font-weight:500;color:#9feaff;text-shadow:none}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.scr .aa-rn{font-size:.44rem}}
+.holo{mix-blend-mode:normal}
+/* 24 Dec (Ishtar's choice B): Musick box sits centred on a silver stand on the top ledge; Awara's network stands below it over the middle screen */
+.mb-stand{display:none}
+@media(min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .musicbox{bottom:53.2%}
+  .mb-stand{display:block;position:absolute;left:50%;top:100%;transform:translateX(-50%);width:100%;height:42%;pointer-events:none}
+  .mb-stand::before{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:9%;height:70%;background:linear-gradient(90deg,#8e9bb8,#f4f7ff 45%,#b7c2da 60%,#7d89a6);border-radius:0 0 3px 3px;box-shadow:0 0 6px rgba(20,241,217,.5)}
+  .mb-stand::after{content:"";position:absolute;left:50%;top:62%;transform:translateX(-50%);width:62%;height:38%;border-radius:50%;background:radial-gradient(60% 70% at 50% 35%,#ffffff,#c9d3ea 55%,#7f8cab);box-shadow:0 0 10px rgba(20,241,217,.55)}
+  .holo{top:50.2%;height:18.8%;width:6%}
+}
+.venus-btn .pl-label{letter-spacing:.06em;padding-left:.45em;padding-right:.45em}
+.venus-btn .pl-label{font-size:clamp(.44rem,.64cqw,.62rem)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.venus-btn .pl-label{font-size:.4rem;letter-spacing:.04em}}
+
+/* 24 Dec (Ishtar chose B): Mess Hall = built-in overhead panel in the ceiling, centred; replaces the window galaxy */
+
+.mhp{position:absolute;transform:translate(-50%,-50%) perspective(700px) rotateX(var(--rx,16deg));pointer-events:auto;text-decoration:none;display:block;
+ padding:.28cqw;border-radius:.7cqw;background:linear-gradient(180deg,#f4f7fc 0%,#b9c4da 38%,#7d8aa8 60%,#dde4f0 100%);
+ box-shadow:0 .25cqw .6cqw rgba(5,10,40,.55),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -1px 0 rgba(40,50,90,.6),0 0 1.2cqw rgba(20,241,217,.25)}
+.mhp .scr2{position:relative;height:100%;border-radius:.5cqw;overflow:hidden;background:radial-gradient(130% 160% at 50% 0%,#0d3a66 0%,#04122e 55%,#020818 100%);
+ box-shadow:inset 0 0 .5cqw rgba(0,0,0,.8),inset 0 0 0 1px rgba(20,241,217,.55),0 0 .5cqw rgba(20,241,217,.45);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.mhp b{font:700 calc(var(--fs) * 1cqw)/1 'Orbitron',sans-serif;letter-spacing:.18em;color:#d9fffb;text-shadow:0 0 .2cqw #14F1D9,0 0 .6cqw #14F1D9,0 0 1.1cqw rgba(180,76,255,.6);padding-left:.18em}
+.mhp svg{width:78%;height:28%;margin-top:.25cqw;filter:drop-shadow(0 0 .2cqw #14F1D9)}
+.mhp i{position:absolute;top:50%;width:.45cqw;height:.45cqw;border-radius:50%;transform:translateY(-50%);background:#14F1D9;box-shadow:0 0 .4cqw #14F1D9,0 0 .9cqw #14F1D9}
+.mhp i.l{left:.55cqw}.mhp i.r{right:.55cqw;background:#B44CFF;box-shadow:0 0 .4cqw #B44CFF,0 0 .9cqw #B44CFF}
+.mhp.b{left:50%;top:2.4%;width:12%;height:3.4%;--fs:.95;--rx:-14deg}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .mhp.b{width:156px;height:36px;padding:3px;border-radius:9px}
+  .mhp.b .scr2{border-radius:7px}
+  .mhp.b b{font-size:.62rem}
+  .mhp.b i{width:5px;height:5px}.mhp.b i.l{left:6px}.mhp.b i.r{right:6px}
+}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.mhp.b{top:22px}}
+/* 24 Dec: words centred in the space above the signal line; phone panel slim like the iPad one, clear of the purple strip, with a larger invisible tap area */
+.mhp .scr2{justify-content:flex-end}
+.mhp b{flex:1;display:flex;align-items:center;justify-content:center;width:100%}
+.mhp svg{flex:0 0 auto;height:24%;margin:0 0 9%}
+.mhp::after{content:"";position:absolute;inset:-10px -6px}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .mhp.b{top:15px;width:140px;height:22px;padding:2px;border-radius:7px}
+  .mhp.b .scr2{border-radius:5px}
+  .mhp.b b{font-size:.5rem}
+  .mhp.b i{width:4px;height:4px}.mhp.b i.l{left:5px}.mhp.b i.r{right:5px}
+}
+.mhp svg{margin:0 0 2px;height:22%}.mhp b{min-height:0;line-height:1}
+/* 24 Dec: Comms list removed from the left screen (all links are on links.html). The Pod is painted on the middle
+   SYSTEM CORE button (pad s3). Phones and upright iPads get one row of buttons: Substack, YouTube, The Pod. */
+.scr.comms .ui{display:none}
+.pad.alink.s3::before{animation:dbtnblink 3.6s ease-in-out .6s infinite}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .scr.comms{height:auto!important;min-height:0!important}
+  .scr.comms .ui{display:block}
+  .scr.comms .ch-btns{display:grid;grid-template-columns:1fr;gap:.35rem;list-style:none;margin:0;padding:0}
+  .ch-btns li:nth-child(2) .dbtn{border-color:#c47cff;box-shadow:0 0 8px rgba(196,124,255,.45)}
+}
+@media(prefers-reduced-motion:reduce){.pad.alink.s3::before{animation:none;opacity:.6}}
+/* 24 Dec: System Core buttons BLOG (s2), THE POD (s3), DATA FORGE (s4); phone group titled System Core, then Awara's two */
+.pad.alink.s2::before{animation:dbtnblink 3.6s ease-in-out 0s infinite}
+.pad.alink.s4::before{animation:dbtnblink 3.6s ease-in-out 1.2s infinite}
+.pad.alink.s3::before{animation:dbtnblink 3.6s ease-in-out .6s infinite}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .scr.comms .scr-title{display:flex}
+  .scr.comms .scr-title.sub{margin-top:.5rem}
+  .core-btns li:nth-child(2) .dbtn{border-color:#5ff7ff;box-shadow:0 0 8px rgba(95,247,255,.5)}
+  .core-btns li:nth-child(odd) .dbtn{border-color:#c47cff;box-shadow:0 0 8px rgba(196,124,255,.45)}
+  .core-btns li:nth-child(odd) .dbtn i{background:radial-gradient(closest-side,#c47cff,transparent);box-shadow:0 0 6px #c47cff,0 0 12px #c47cff}
+  .core-btns li:nth-child(2) .dbtn i{background:radial-gradient(closest-side,#5ff7ff,transparent);box-shadow:0 0 6px #5ff7ff,0 0 12px #5ff7ff}
+  .awara-btns{grid-template-columns:1fr 1fr!important}
+}
+@media(prefers-reduced-motion:reduce){.pad.alink.s2::before,.pad.alink.s4::before{animation:none;opacity:.6}}
+@media(max-width:760px){
+  .core-btns{grid-template-columns:repeat(3,1fr)!important;gap:.2rem!important}
+  .ch-btns .dbtn{justify-content:center;text-align:center;flex-direction:column;gap:.15rem;padding:.25rem .15rem;font-size:.5rem;letter-spacing:.06em}
+  .scr.comms .scr-title.sub{margin-top:.3rem}
+}
+.monitor video.pilot-vid{transition:object-position .8s ease}
+@media(prefers-reduced-motion:reduce){.monitor video.pilot-vid{transition:none}}
+/* 24 Dec: large text mode (see site.js). Nothing changes for normal text sizes. */
+.tz-probe{position:absolute;left:-9999px;top:0;line-height:1;font-family:monospace;white-space:nowrap;visibility:hidden;pointer-events:none}
+.bigdir{display:none}
+.big-text .bigdir{display:block;position:relative;z-index:5;max-width:980px;margin:0 auto;padding:1.2rem 14px calc(1.5rem + env(safe-area-inset-bottom));
+  background:linear-gradient(180deg,#0b1426,#111827)}
+.big-text .bd-title{font-family:'Orbitron',sans-serif;font-size:1.25rem;letter-spacing:.08em;color:#fff;text-align:center;margin:0 0 .8rem;
+  text-shadow:0 0 8px rgba(20,241,217,.9),0 0 22px rgba(180,76,255,.6)}
+.big-text .bd-group{margin:0 0 1.1rem}
+.big-text .bd-group h2{font-family:'Orbitron',sans-serif;font-size:1rem;letter-spacing:.06em;color:#5ff7ff;margin:0 0 .5rem;text-shadow:0 0 8px rgba(20,241,217,.6)}
+.big-text .bd-group ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,11rem),1fr));gap:.55rem}
+.big-text .bd-btn{display:flex;align-items:center;min-height:3rem;height:100%;padding:.6rem .8rem;border-radius:10px;text-decoration:none;
+  font-family:'Roboto',system-ui,sans-serif;font-size:1rem;line-height:1.25;color:#e9fbff;white-space:normal;overflow-wrap:anywhere;
+  background:#0d1830;border:1.5px solid #14B8A6;box-shadow:0 0 8px rgba(20,184,166,.45)}
+.big-text .bd-group li:nth-child(even) .bd-btn{border-color:#b44cff;box-shadow:0 0 8px rgba(180,76,255,.45)}
+.big-text .bd-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.big-text .bd-btn.soon{opacity:.55}
+.big-text .bd-btn.soon::after{content:"soon";margin-left:auto;padding-left:.5rem;font-size:.8rem;color:#5ff7ff;text-transform:uppercase;letter-spacing:.1em}
+/* the small in-scene lettering steps aside; the picture, planets, Musick box and painted buttons stay */
+.big-text .planet .pl-label{display:none}
+.big-text .mhp{display:none}
+.big-text .scr .ui{display:none}
+.big-text .console{display:none}
+.big-text body{padding-bottom:0}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .big-text .scr{display:none}
+  .big-text .monitor{display:none}
+}
+.big-text .bigdir h2{display:block;font-size:1rem;margin:0 0 .5rem;padding:0;text-transform:none}
+.big-text .bigdir h2::after{display:none}
+.big-text .bigdir h1{margin:0 0 .8rem;padding:0}
+.big-text .bd-group ul{grid-template-columns:repeat(auto-fill,minmax(min(100%,8.5rem),1fr))}
+.big-text .bigdir .bd-group{padding:0;scroll-margin-top:0}
+.big-text .bd-group ul{grid-template-columns:repeat(auto-fill,minmax(min(100%,6rem),1fr))}
+.big-text .bd-btn{overflow-wrap:break-word;hyphens:manual;flex-wrap:wrap;column-gap:.5rem}
+.big-text .bd-btn.soon::after{margin-left:0;padding-left:0}
+@media(min-width:761px){.big-text .bd-group ul{grid-template-columns:repeat(auto-fill,minmax(min(100%,11rem),1fr))}}
+/* 24 Dec (Ishtar): Musick player comes off its stand */
+.mb-stand{display:none!important}
+/* 24 Dec (Ishtar): the pilot screen is a hovering panel tilted back, with no stand: a soft glow pool floats below it */
+.monitor{--mx:-50%;transform-origin:50% 100%;transform:translateX(var(--mx)) perspective(700px) rotateX(14deg);animation:pilothover 7s ease-in-out infinite}
+.monitor::before{display:none!important}
+.monitor::after{top:118%!important;width:80%!important;height:9%!important;background:radial-gradient(closest-side,rgba(20,241,217,.55),rgba(20,241,217,.18) 60%,rgba(20,241,217,0))!important;box-shadow:none!important;filter:blur(3px);animation:pilotpool 7s ease-in-out infinite!important}
+@keyframes pilothover{0%,100%{transform:translateX(var(--mx)) translateY(0) perspective(700px) rotateX(14deg)}50%{transform:translateX(var(--mx)) translateY(-4px) perspective(700px) rotateX(14deg)}}
+@keyframes pilotpool{0%,100%{opacity:.9}50%{opacity:.6}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.monitor{--mx:0px}}
+@media(prefers-reduced-motion:reduce){.monitor,.monitor::after{animation:none!important}}
+.monitor .screen{cursor:pointer}
+.monitor .screen:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.monitor video:fullscreen{object-fit:contain;transform:none}
+/* large text on phones and upright iPads: pilot screen and Awara's network sit together above the Ship's Directory */
+.bd-media{display:none}
+.big-text .bd-media.on{display:flex;align-items:center;justify-content:center;gap:4%;position:relative;z-index:5;max-width:640px;margin:1rem auto .2rem;padding:0 14px}
+.bd-media .monitor{position:relative!important;left:auto!important;top:auto!important;bottom:auto!important;width:56%!important;flex:0 0 auto;margin-bottom:22px}
+.bd-media .holo{display:block!important;position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:32%!important;height:auto!important;aspect-ratio:9/19;flex:0 0 auto}
+.big-text .bd-media.on ~ .bigdir{padding-top:.6rem}
+/* 24 Dec: the three cards below the cockpit open the three deck readers (they were decoration before) */
+.tarot-cards{flex-wrap:wrap}
+a.tcard{display:flex;align-items:flex-end;justify-content:center;text-decoration:none;width:5rem;min-height:8.2rem;height:auto;padding:0 .2rem .55rem;box-sizing:border-box;transition:box-shadow .2s ease,border-color .2s ease}
+a.tcard span{font-family:'Orbitron',sans-serif;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-shadow:0 0 6px #14F1D9,0 0 2px #000;overflow-wrap:anywhere;text-align:center}
+a.tcard:hover,a.tcard:focus-visible{border-color:#5ff7ff;box-shadow:0 0 22px rgba(20,241,217,.8);outline:none}
+a.badge{text-decoration:none}
+a.badge:hover,a.badge:focus-visible{box-shadow:0 0 14px var(--teal);outline:none}
+/* large text, phones and upright iPads: the pilot screen shows in the media block even though the console view hides it */
+.big-text .bd-media.on .monitor{display:block!important}
+/* 24 Dec (Ishtar): the three cards keep their size with large text, smaller words, always one row; every option's text centred */
+.tarot-cards{flex-wrap:nowrap}
+a.tcard{width:76px;min-height:124px;flex:0 0 auto}
+a.tcard span{font-size:10px;letter-spacing:.06em}
+a.badge{text-align:center}
+.big-text .bd-btn{justify-content:center;text-align:center}
+.big-text .bd-group h2,.big-text .bigdir h2{text-align:center}
+.big-text .bd-btn.soon::after{flex-basis:100%;text-align:center}
+/* 24 Dec (Ishtar): Awara Simulation Matrix and Beyond the Veil Sensors light up like System Core.
+   (Their old "chase" light also moved the glow off the button, so it barely showed.) */
+.pad.s5::before,.pad.s6::before,.pad.s7::before,.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before{content:"";position:absolute;inset:0;border-radius:50%;mix-blend-mode:screen;transform:none;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--pc) 70%,transparent) 0%,color-mix(in srgb,var(--pc) 35%,transparent) 50%,transparent 100%)}
+.pad.s5::before{animation:dbtnblink 3.6s ease-in-out 0s infinite}
+.pad.s6::before{animation:dbtnblink 3.6s ease-in-out .6s infinite}
+.pad.s7::before{animation:dbtnblink 3.6s ease-in-out 1.2s infinite}
+.pad.deck.s8::before{animation:dbtnblink 3.6s ease-in-out 0s infinite}
+.pad.deck.s9::before{animation:dbtnblink 3.6s ease-in-out .6s infinite}
+.pad.deck.s10::before{animation:dbtnblink 3.6s ease-in-out 1.2s infinite}
+.pad.s5:hover::before,.pad.s7:hover::before,.pad.deck:hover::before,.pad.s5:focus-visible::before,.pad.s7:focus-visible::before,.pad.deck:focus-visible::before{animation:none;opacity:1;filter:brightness(1.8)}
+@media(prefers-reduced-motion:reduce){.pad.s5::before,.pad.s6::before,.pad.s7::before,.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before{animation:none;opacity:.6}}
+/* option rows centred: buttons wrap from the middle, not the left */
+.big-text .bd-group ul{display:flex;flex-wrap:wrap;justify-content:center}
+.big-text .bd-group li{flex:0 1 calc(50% - .3rem);min-width:0}
+@media(min-width:761px){.big-text .bd-group li{flex:0 1 11rem}}
+/* 24 Dec (Ishtar): the Mess Hall ceiling sign curves with the roof recess (lower in the middle), drawn as one SVG,
+   and stays visible with large text (its lettering scales with the sign, not with the text setting) */
+.mhp.b{background:none!important;padding:0!important;box-shadow:none!important;border-radius:0!important}
+.mhp svg.mh{display:block;width:100%;height:100%;margin:0!important;flex:none;filter:drop-shadow(0 2px 3px rgba(5,10,40,.55)) drop-shadow(0 0 6px rgba(20,241,217,.25))}
+.mhp.b{height:auto!important;aspect-ratio:400/70}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.mhp.b{width:170px!important;top:20px}}
+@media(max-width:380px){.mhp.b{width:150px!important;top:16px}}
+.big-text .mhp{display:block!important}
+.mh-l{animation:mhblink 3.2s ease-in-out infinite}.mh-l.r{animation-delay:1.6s}
+@keyframes mhblink{0%,100%{opacity:1}50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.mh-l{animation:none}}
+/* 24 Dec (Ishtar): Mess Hall sign sharp: no 3D tilt on it (the tilt made iPad draw it soft), crisp lettering */
+.mhp.b{transform:translate(-50%,-50%)!important;will-change:auto}
+.mhp svg.mh{filter:drop-shadow(0 2px 3px rgba(5,10,40,.55))}
+.mh-l{filter:drop-shadow(0 0 2px currentColor)}
+/* 24 Dec: the black console words sit on their own layer above the pulsing button lights, so they stay solid black */
+.ink-layer{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;user-select:none}
+/* 24 Dec (Ishtar): card words drawn inside each card, so a larger text setting can never split them */
+a.tcard{padding:0 .2rem 10px}
+a.tcard svg.tc-l{display:block;width:100%;height:auto;filter:drop-shadow(0 0 3px #14F1D9)}
+/* cards grow with the visitor's text size (words grow with them, never split) */
+a.tcard{width:clamp(76px,5.2rem,112px);min-height:auto;aspect-ratio:76/124}
+/* 24 Dec (Ishtar): planet titles, bottom row and screen words stay visible with large text,
+   drawn at the scene's own size (the Ship's Directory below still has them in large text) */
+.big-text .planet .pl-label{display:block;zoom:var(--k,1)}
+.big-text .console{display:block;zoom:var(--k,1)}
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .big-text .scr.library .ui{display:flex}
+  .big-text .scr.library .ui>*{zoom:var(--k,1)}
+}
+.big-text .hud .status{font-size:clamp(calc(.6rem*var(--k,1)),.85cqw,calc(.8rem*var(--k,1)))}
+.big-text .hud h1{margin-top:calc(.3rem*var(--k,1));font-size:clamp(calc(1.6rem*var(--k,1)),3.3cqw,calc(3.8rem*var(--k,1)))}
+.big-text .hud .sub{margin-top:calc(.45rem*var(--k,1));font-size:clamp(calc(.62rem*var(--k,1)),1cqw,calc(.95rem*var(--k,1)))}
+/* 24 Dec (Ishtar): Mess Hall sign lights so people know to tap it. A light runs round the frame (each bulb peaks once every 2.4 s), end lights pulse with a halo; words stay steady. Still for Reduce Motion. */
+.mh-d{opacity:.25;animation:mhrun 2.4s linear infinite}
+@keyframes mhrun{0%{opacity:1}18%{opacity:.25}100%{opacity:.25}}
+.mh-d.d0{animation-delay:-2.40s}
+.mh-d.d1{animation-delay:-2.30s}
+.mh-d.d2{animation-delay:-2.20s}
+.mh-d.d3{animation-delay:-2.10s}
+.mh-d.d4{animation-delay:-2.00s}
+.mh-d.d5{animation-delay:-1.90s}
+.mh-d.d6{animation-delay:-1.80s}
+.mh-d.d7{animation-delay:-1.70s}
+.mh-d.d8{animation-delay:-1.60s}
+.mh-d.d9{animation-delay:-1.50s}
+.mh-d.d10{animation-delay:-1.40s}
+.mh-d.d11{animation-delay:-1.30s}
+.mh-d.d12{animation-delay:-1.20s}
+.mh-d.d13{animation-delay:-1.10s}
+.mh-d.d14{animation-delay:-1.00s}
+.mh-d.d15{animation-delay:-0.90s}
+.mh-d.d16{animation-delay:-0.80s}
+.mh-d.d17{animation-delay:-0.70s}
+.mh-d.d18{animation-delay:-0.60s}
+.mh-d.d19{animation-delay:-0.50s}
+.mh-d.d20{animation-delay:-0.40s}
+.mh-d.d21{animation-delay:-0.30s}
+.mh-d.d22{animation-delay:-0.20s}
+.mh-d.d23{animation-delay:-0.10s}
+.mh-l{animation:mhpulse 2s ease-in-out infinite}.mh-l.r{animation-delay:1s}
+@keyframes mhpulse{0%,100%{opacity:1}50%{opacity:.3}}
+.mh-h{transform-box:fill-box;transform-origin:center;opacity:0;animation:mhhalo 2s ease-out infinite}.mh-h.r{animation-delay:1s}
+@keyframes mhhalo{0%{opacity:.9;transform:scale(.6)}70%{opacity:0;transform:scale(1.5)}100%{opacity:0}}
+.mhp.b:hover .mh-d,.mhp.b:focus-visible .mh-d{opacity:1;animation:none}
+@media(prefers-reduced-motion:reduce){.mh-d{animation:none;opacity:.8}.mh-l{animation:none;opacity:1}.mh-h{animation:none;opacity:0}}
+.mh-d{opacity:.35}
+@keyframes mhrun{0%{opacity:1;filter:drop-shadow(0 0 3px #fff)}22%{opacity:.35;filter:none}100%{opacity:.35}}
+@keyframes mhpulse{0%,100%{opacity:1}50%{opacity:.55}}
+@keyframes mhrun{0%,8%{opacity:1;filter:drop-shadow(0 0 4px #fff) drop-shadow(0 0 2px currentColor)}30%{opacity:.3;filter:none}100%{opacity:.3}}
+/* 24 Dec (Ishtar): moving console screens on phones and narrow windows too */
+.pfx{display:none}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .pfx{display:block;position:absolute;pointer-events:none;overflow:hidden;clip-path:var(--clip);}
+  .pfx.comms{--c:#5ff7ff;left:14.1%;top:52.6%;width:23.2%;height:12.5%;--clip:polygon(10.3% 16.4%,100% 0%,93.7% 95%,0% 100%)}
+  .pfx.library{--c:#8fb0ff;--d:2.3s;left:36.6%;top:52.0%;width:26.8%;height:12.1%;--clip:polygon(5.6% 0,94.4% 0,100% 100%,0 100%)}
+  .pfx.decks{--c:#d39bff;--d:4.6s;left:62.7%;top:52.6%;width:23.2%;height:12.5%;--clip:polygon(0% 0%,89.7% 16.4%,100% 100%,6.3% 95%)}
+}
+
+/* phone live layer uses the same effects */
+  .pfx .sweep{position:absolute;top:0;bottom:0;width:18%;left:-20%;
+    background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--c) 10%,transparent) 70%,color-mix(in srgb,var(--c) 35%,transparent) 96%,transparent);
+    mix-blend-mode:screen;animation:sweep 7s linear infinite;animation-delay:var(--d,0s)}
+  .pfx .scan{position:absolute;inset:0;mix-blend-mode:screen;opacity:.5;
+    background:repeating-linear-gradient(0deg,rgba(150,240,255,.05) 0 1px,transparent 1px 4px);animation:flick 5s steps(1) infinite}
+.pfx .fx{position:absolute;pointer-events:none;mix-blend-mode:screen}
+.pfx .radar{aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);
+  background:conic-gradient(from 0deg,transparent 0 290deg,color-mix(in srgb,var(--c) 25%,transparent) 330deg,color-mix(in srgb,var(--c) 75%,transparent) 360deg);
+  animation:radar 4.2s linear infinite;opacity:.85}
+.pfx .dial{aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);border:1.5px dashed color-mix(in srgb,var(--c) 80%,transparent);
+  box-shadow:0 0 8px color-mix(in srgb,var(--c) 50%,transparent);animation:dial 11s linear infinite}
+.pfx .dial.rev{border-style:dotted;animation-duration:17s;animation-direction:reverse}
+.pfx .blip{width:.35cqw;height:.35cqw;min-width:4px;min-height:4px;border-radius:50%;background:#fff;box-shadow:0 0 6px var(--c),0 0 12px var(--c);animation:blip 4.2s ease-out infinite}
+.pfx .bars{display:flex;align-items:flex-end;gap:2px;height:8%}
+.pfx .bars i{flex:1;background:linear-gradient(0deg,color-mix(in srgb,var(--c) 85%,transparent),color-mix(in srgb,var(--c) 25%,transparent));box-shadow:0 0 4px var(--c);
+  height:30%;animation:bar 1.6s ease-in-out infinite alternate}
+.pfx .bars i:nth-child(3n){animation-duration:1.1s}.pfx .bars i:nth-child(4n+1){animation-duration:2.3s}.pfx .bars i:nth-child(5n+2){animation-delay:-.7s}.pfx .bars i:nth-child(2n){animation-delay:-1.3s}
+.pfx .ticker{font-family:'Share Tech Mono',monospace;font-size:clamp(.32rem,.42cqw,.5rem);letter-spacing:.12em;color:color-mix(in srgb,var(--c) 90%,#fff);
+  text-shadow:0 0 5px var(--c);white-space:nowrap;overflow:hidden;opacity:.9}
+.pfx .led{width:.3cqw;height:.3cqw;min-width:4px;min-height:4px;border-radius:50%;background:var(--c);box-shadow:0 0 6px var(--c);animation:ledb 1.3s steps(1) infinite}
+.pfx .led:nth-of-type(2n){animation-duration:.9s;background:#d39bff;box-shadow:0 0 6px #B44CFF}
+.pfx .led:nth-of-type(3n){animation-duration:2.1s}
+.pfx .ticker{font-size:clamp(4px,.42cqw,7px)}
+@media(prefers-reduced-motion:reduce){.pfx *{animation:none!important}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .scr{position:relative}
+  .scr.comms,.right-col{position:absolute}
+  .scr .glass{display:block;clip-path:none;border-radius:inherit;opacity:.5;z-index:0}
+  .scr .ui{position:relative;inset:auto;z-index:1}
+  .scr .glass .ticker{display:none}
+  .scr .glass .radar,.scr .glass .dial{opacity:.55}
+}
+/* spinning planets: the globe canvas sits exactly over the picture and takes its hover glow */
+.planet img.pl-spun{visibility:hidden}
+.planet .pl-spin{position:absolute;left:0;top:0;width:100%;height:auto;aspect-ratio:1;pointer-events:none;transition:transform .35s,filter .35s}
+.planet:hover .pl-spin,.planet:focus-visible .pl-spin{transform:scale(1.12);filter:drop-shadow(0 0 14px rgba(20,241,217,.75)) drop-shadow(0 0 30px rgba(180,76,255,.45))}
+.planet img.pl-sway{animation:plsway 9s ease-in-out infinite;transform-origin:50% 50%}
+@keyframes plsway{0%,100%{rotate:-2deg}50%{rotate:2deg}}
+/* the planets first appear exactly as painted, then ease into turning */
+.planet img.pl-spun{visibility:visible}
+.planet .pl-spin{opacity:0;transition:opacity 4s ease-in-out,transform .35s,filter .35s}
+.planet .pl-spin.on{opacity:1}
+.planet:hover img.pl-spun{opacity:0}
+.planet .pl-label.two{white-space:nowrap;text-align:center;line-height:1.15}
+/* 25 Dec (Ishtar, full-screen iPad): with Safari page zoom or larger text, the planet labels and the
+   middle screen's words grew against the scene and ran into each other and the struts. In the
+   landscape/desktop cockpit they are now sized from the stage's own width only (no rem floor), so
+   they always keep the same place in the picture. */
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .planet .pl-label,.big-text .planet .pl-label{font-size:calc(max(100cqw,177.1cqh)*.0062);zoom:1;padding:.2em .7em}
+  .venus-btn .pl-label,.big-text .venus-btn .pl-label{font-size:calc(max(100cqw,177.1cqh)*.0056)}
+  .scr.library .scr-title,.big-text .scr.library .scr-title{font-size:calc(max(100cqw,177.1cqh)*.0054);zoom:1;color:#e8f2ff;
+    text-shadow:0 0 2px #000,0 0 3px #000,0 0 4px #00131f,0 0 10px var(--c)}
+  .scr.library .node,.big-text .scr.library .node{font-size:calc(max(100cqw,177.1cqh)*.0058);zoom:1}
+  .big-text .scr.library .ui>*{zoom:1}
+  .scr.library .aa-rn{font-size:calc(max(100cqw,177.1cqh)*.005)}
+}
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .scr.library .scr-title,.big-text .scr.library .scr-title{font-family:'Orbitron',sans-serif;font-weight:700;letter-spacing:.18em;color:#fff;font-size:calc(max(100cqw,177.1cqh)*.0058);
+    text-shadow:0 0 2px #000,0 0 3px #000,0 0 5px #001020,0 0 12px rgba(143,176,255,.9)}
+  .scr.library .glass .ticker{display:none}
+  .scr .ticker{font-size:calc(max(100cqw,177.1cqh)*.0036)}
+}
+/* 25 Dec (Ishtar): Flight Guide - a welcome card on first visit, reopened from the Flight Guide button.
+   Text uses rem so it follows the visitor's own text size. */
+.fg-open{position:absolute;z-index:40;left:max(10px,1.2cqw);top:max(10px,1.4cqh);display:flex;align-items:center;gap:.45em;
+  font-family:'Orbitron',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#eafdff;
+  background:linear-gradient(180deg,#14284d,#0b1730);border:1px solid #5ff7ff;border-radius:999px;padding:.45em .9em;cursor:pointer;
+  box-shadow:0 0 0 1px rgba(95,247,255,.3),0 0 10px rgba(20,184,166,.8),inset 0 0 6px rgba(20,184,166,.4);text-shadow:0 0 6px rgba(20,241,217,.8)}
+.fg-open:hover,.fg-open:focus-visible{outline:none;border-color:#fff;box-shadow:0 0 0 2px #5ff7ff,0 0 18px #14B8A6}
+.fg-dot{width:.6em;height:.6em;border-radius:50%;background:#5ff7ff;box-shadow:0 0 6px #5ff7ff,0 0 12px #14B8A6;animation:fgdot 2s ease-in-out infinite}
+@keyframes fgdot{0%,100%{opacity:1}50%{opacity:.35}}
+.fguide{width:min(34rem,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;padding:1.4rem 1.5rem 1.2rem;border-radius:22px;
+  color:#eaf6ff;background:radial-gradient(120% 90% at 50% 0%,#1b2a4a 0%,#0d1730 55%,#070d1c 100%);
+  border:1px solid #5ff7ff;box-shadow:0 0 0 1px rgba(203,217,230,.6),0 0 24px rgba(20,184,166,.7),0 0 60px rgba(0,142,155,.45),inset 0 0 18px rgba(20,184,166,.25);
+  font-family:'Roboto',system-ui,sans-serif;font-size:1rem;line-height:1.45}
+.fguide::backdrop{background:rgba(2,6,16,.62);backdrop-filter:blur(2px)}
+.fguide[open]{animation:fgin .55s cubic-bezier(.2,.9,.25,1.1)}
+@keyframes fgin{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+.fguide h2{margin:0 0 .2rem;text-align:center;font-family:'Orbitron',sans-serif;font-size:1.5rem;letter-spacing:.08em;color:#fff;text-shadow:0 0 10px rgba(20,241,217,.9),0 0 24px rgba(20,184,166,.6)}
+.fg-lead{margin:0 0 .9rem;text-align:center;color:#94A3B8}
+.fg-list{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.fg-list li{position:relative;padding-left:1.5rem}
+.fg-list li::before{content:"";position:absolute;left:.2rem;top:.45em;width:.6rem;height:.6rem;border-radius:50%;background:#14B8A6;box-shadow:0 0 6px #5ff7ff}
+.fg-list b{color:#5ff7ff;font-weight:700}
+.fg-big{display:none}
+.big-text .fg-big{display:block}
+.fg-go{display:block;margin:1.1rem auto .5rem;font-family:'Orbitron',sans-serif;font-weight:700;font-size:1rem;letter-spacing:.1em;color:#fff;cursor:pointer;
+  background:linear-gradient(180deg,#0B7285,#065463);border:1px solid #5ff7ff;border-radius:999px;padding:.6em 1.6em;box-shadow:0 0 14px rgba(20,184,166,.8)}
+.fg-go:hover,.fg-go:focus-visible{outline:none;background:linear-gradient(180deg,#14B8A6,#0B7285);box-shadow:0 0 0 2px #fff,0 0 22px #14B8A6}
+.fg-again{margin:0;text-align:center;font-size:.85rem;color:#94A3B8}
+/* Ishtar's ship flies in above the title once guide-ship.webp is added to the site */
+.fg-ship{display:flex;justify-content:center;margin:-.4rem 0 .4rem}
+.fg-ship img{width:min(60%,14rem);height:auto;filter:drop-shadow(0 0 12px rgba(20,241,217,.6))}
+.fguide[open] .fg-ship img{animation:fgfly 1.6s cubic-bezier(.15,.8,.25,1) both,fgfloat 5s ease-in-out 1.6s infinite}
+@keyframes fgfly{from{opacity:0;transform:translate(-60vw,-18vh) scale(.25) rotate(-12deg)}to{opacity:1;transform:none}}
+@keyframes fgfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.fguide[open],.fguide[open] .fg-ship img,.fg-dot{animation:none}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.fg-open{font-size:.62rem;top:8px;left:8px}}
+.fguide{margin:auto;inset:0;position:fixed}
+.fguide h2{display:block;font-size:clamp(1.25rem,5vw,1.6rem);text-transform:none;margin:0 0 .8rem;outline:none}
+.fguide h2::after{display:none}
+.fguide .fg-list{padding:0;margin:0}
+.fguide .fg-list li{padding-left:1.4rem;margin:0}
+@media(max-width:560px){.fguide{padding:1.1rem 1.1rem 1rem}.fg-ship img{width:min(55%,11rem)}}
+.fguide h2{margin-bottom:.15rem}.fguide .fg-lead{color:#5ff7ff;font-family:"Orbitron",sans-serif;font-weight:700;letter-spacing:.08em;margin:0 0 .9rem}
+.fg-ship img{max-height:26dvh;width:auto;max-width:min(60%,14rem)}
+/* 25 Dec (Ishtar): guide background = outer space (Andromeda, Pleiades, Sirius), drawn by site.js, a little see-through */
+.fguide{background-color:rgba(5,10,24,.82);background-size:cover;background-position:center;backdrop-filter:blur(1.5px)}
+.fguide::backdrop{background:rgba(2,6,16,.45);backdrop-filter:none}
+.fguide p,.fguide li{text-shadow:0 0 3px #000,0 0 6px #000}
+.fg-ship{margin:.6rem 0 .5rem}
+@keyframes fgfly{from{opacity:0;transform:translate(-38vw,-6vh) scale(.3) rotate(-10deg)}to{opacity:1;transform:none}}
+.fguide{background-color:rgba(5,10,24,.45)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.uranus-btn .pl-label{letter-spacing:.06em;padding-left:.4em;padding-right:.4em}}
+/* 25 Dec (Ishtar): tap a planet for its card (science, energy, why it opens its page); tap its name to go there */
+.planet img,.planet .pl-spin{cursor:help}
+.pcard{width:min(30rem,calc(100vw - 24px));text-align:left;background-color:rgba(7,13,30,.9)}
+.pcard .pc-img{display:block;width:min(30%,7rem);height:auto;margin:0 auto .4rem;filter:drop-shadow(0 0 14px rgba(20,241,217,.45))}
+.pcard h2{text-align:center}
+.pcard h3{margin:.8rem 0 .25rem;font-family:'Orbitron',sans-serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#5ff7ff}
+.pcard p{margin:0}
+.pcard .pc-why{margin-top:.9rem;padding-top:.7rem;border-top:1px solid rgba(95,247,255,.3);color:#F1F5F9;font-style:italic}
+.pcard .pc-go{text-align:center;text-decoration:none;width:max-content;max-width:100%}
+.pc-close{display:block;margin:.2rem auto 0;background:none;border:0;color:#94A3B8;font:inherit;font-size:.9rem;text-decoration:underline;cursor:pointer;padding:.4rem .8rem}
+.pc-close:hover,.pc-close:focus-visible{color:#fff;outline:none}
+#awara-holo{pointer-events:auto;cursor:pointer}
+#awara-holo:focus-visible{outline:2px solid #5ff7ff;outline-offset:2px;border-radius:8px}
+.fg-ship img{max-height:19dvh}
+.fguide .fg-list{gap:.5rem}
+.fg-go{margin:.9rem auto .4rem}
+/* phones: Transmissions is long, so the Mars name sits above its planet, clear of Art Gallery and About */
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.mars-btn{flex-direction:column-reverse}}
+.fguide{background-color:rgba(5,10,24,.62)}
+.fg-ship img{max-height:16dvh}
+/* 25 Dec: wider guide so the lines fit without smaller text */
+.fguide{width:min(40rem,calc(100vw - 24px));padding:1.1rem 1.6rem 1rem}
+.fguide .fg-list{gap:.38rem}
+.fguide .fg-lead{margin:.1rem 0 .5rem}
+.fguide .fg-again{margin:.35rem 0 0}
+.fguide .fg-go{margin-top:.6rem}
+/* 25 Dec (Ishtar): more breathing room in the Flight Guide */
+.fguide{width:min(46rem,calc(100vw - 24px));padding:2.4rem 3rem 2.2rem}
+.fguide .fg-ship{margin:.6rem 0 1.4rem}
+.fguide h2{margin:0 0 .35rem}
+.fguide .fg-lead{margin:0 0 1.5rem}
+.fguide .fg-list{gap:1rem;margin:0 0 .4rem}
+.fguide .fg-go{margin-top:1.8rem}
+.fguide .fg-again{margin:1.1rem 0 0}
+@media(max-width:560px){.fguide{padding:1.8rem 1.5rem 1.6rem}.fguide .fg-list{gap:.85rem}}
+.fg-more{position:sticky;bottom:-2.2rem;margin:0 -3rem -2.2rem;padding:1.6rem 0 .7rem;text-align:center;font:600 .8rem/1 Orbitron,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#5ff7ff;background:linear-gradient(to bottom,rgba(5,10,24,0),rgba(5,10,24,.92) 60%);opacity:0;pointer-events:none;transition:opacity .3s}
+.fg-more::after{content:"";display:block;width:.55rem;height:.55rem;margin:.45rem auto 0;border-right:2px solid #5ff7ff;border-bottom:2px solid #5ff7ff;transform:rotate(45deg)}
+.fg-more.on{opacity:1;pointer-events:auto;cursor:pointer}
+@media(max-width:560px){.fg-more{bottom:-1.6rem;margin:0 -1.5rem -1.6rem}}
+.fg-more{font-size:0;padding:2.2rem 0 .8rem;background:linear-gradient(to bottom,rgba(5,10,24,0),rgba(5,10,24,.55) 45%,rgba(5,10,24,.9))}
+.fg-more::after{width:2.4rem;height:2.4rem;margin:0 auto;border:2px solid #5ff7ff;border-radius:50%;transform:none;background:rgba(5,10,24,.85) no-repeat center/1rem;box-shadow:0 0 10px rgba(95,247,255,.5);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%235ff7ff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.fg-more{background:none;padding:0 1rem .9rem 0;height:0;overflow:visible}.fg-more::after{margin:-3.3rem 0 0 auto}
+.fg-more,.fguide .fg-more{bottom:0;margin:0 -1.8rem 0 0}.fg-more::after{margin:-3.2rem 0 0 auto}@media(max-width:560px){.fg-more,.fguide .fg-more{bottom:0;margin:0 -.8rem 0 0}}
+/* 25 Dec (Ishtar): bottom row = The Family Legacy Project + Zebra Crossings */
+.console ul{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px;gap:18px}
+.console li:nth-child(1) a{--c:#B44CFF}.console li:nth-child(2) a{--c:#14F1D9}
+.console ul{max-width:min(860px,100%)}
+.console li a[data-page]{padding:14px 10px 4px;white-space:nowrap}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.console li a[data-page]{white-space:normal;padding-top:14px}}
+@media(min-width:1101px){.console li a[data-page]{font-size:.74rem;letter-spacing:.14em}}
+.pcard .pc-go{letter-spacing:.03em;padding-left:.9rem;padding-right:.9rem;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;line-height:1.25}
+.pcard,.fguide.pcard{width:min(32rem,calc(100vw - 24px));padding:1.8rem 1.8rem 1.4rem}
+@media(max-width:560px){.pcard,.fguide.pcard{padding:1.3rem .9rem 1.1rem}}
+.pcard .pc-go{overflow-wrap:normal;padding-left:.6rem;padding-right:.6rem}
+@media(max-width:380px){.pcard .pc-go{letter-spacing:0;padding-left:.35rem;padding-right:.35rem}.pcard,.fguide.pcard{padding-left:.7rem;padding-right:.7rem;width:calc(100vw - 16px)}}
+.wavefx{position:absolute;pointer-events:none;display:block}
+/* 26 Dec: "my brother" sits under Keystroke on the middle screen so it never runs past the panel */
+.scr.library .node.memory{flex-wrap:wrap;align-items:baseline}
+.scr.library .node.memory .heart{display:block;flex-basis:100%;margin-left:1.6em;margin-top:.1em}
+/* 26 Dec (Ishtar): beacon button, top right, mirroring the Flight Guide button */
+.beacon-btn{left:auto;right:max(10px,1.2cqw);border-color:#B44CFF;box-shadow:0 0 0 1px rgba(180,76,255,.3),0 0 10px rgba(180,76,255,.6),inset 0 0 6px rgba(180,76,255,.35);text-shadow:0 0 6px rgba(211,155,255,.8)}
+.beacon-btn:hover,.beacon-btn:focus-visible{border-color:#fff;box-shadow:0 0 0 2px #d39bff,0 0 18px #B44CFF}
+.bc-dot{width:.6em;height:.6em;border-radius:50%;background:#6b5a8a;box-shadow:none;transition:background .3s}
+.beacon-btn[aria-pressed="true"] .bc-dot{background:#e6c8ff;box-shadow:0 0 6px #d39bff,0 0 14px #B44CFF;animation:fgdot 2s ease-in-out infinite}
+.beacon-btn[aria-pressed="true"]{background:linear-gradient(180deg,#2a1a4d,#160d30)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.beacon-btn{font-size:.62rem;top:8px;right:8px;left:auto}}
+@media(prefers-reduced-motion:reduce){.beacon-btn[aria-pressed="true"] .bc-dot{animation:none}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .beacon-btn{padding:.55em;gap:0}
+  .beacon-btn .bc-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .beacon-btn .bc-dot{width:.9em;height:.9em}
+}
+/* phones: the two corner buttons stay clear of the Mess Hall sign, even with large text */
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .fg-open:not(.beacon-btn){padding:.5em .8em;gap:0}
+  .fg-open:not(.beacon-btn) .fg-dot,.fg-w1{display:none}
+}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.fg-open:not(.beacon-btn){padding:.5em .6em;letter-spacing:.05em}}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .beacon-btn .bc-dot,.beacon-btn[aria-pressed="true"] .bc-dot{width:1.25em;height:1.25em;border-radius:0;box-shadow:none;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e6c8ff' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='2.2' fill='%23e6c8ff'/%3E%3Cpath d='M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2'/%3E%3C/svg%3E")}
+  .beacon-btn[aria-pressed="false"] .bc-dot{opacity:.6}
+}
+/* 26 Dec: clear space below the guide's last line */
+.fguide .fg-again{margin:1.1rem 0 1.8rem}
+.fguide::after{content:"";display:block;height:.8rem}
+.bc-hint{position:absolute;z-index:41;right:max(10px,1.2cqw);top:calc(max(10px,1.4cqh) + 3.2em);max-width:min(15rem,70vw);padding:.5em .8em;border-radius:12px;
+  font:600 .72rem/1.35 'Roboto',sans-serif;color:#f1e6ff;background:rgba(22,13,48,.92);border:1px solid #B44CFF;box-shadow:0 0 12px rgba(180,76,255,.5);
+  opacity:0;pointer-events:none;transition:opacity .4s;text-align:right}
+.bc-hint.on{opacity:1}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.bc-hint{right:8px;top:calc(8px + 3.4em);font-size:.68rem}}
+/* 26 Dec (Ishtar): planet names off the screen (kept for screen readers and the Ship's Directory);
+   one line invites people to tap a planet. Labelled version saved in cockpit-with-planet-labels/. */
+.planet .pl-label,.big-text .planet .pl-label{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+.tap-hint{position:absolute;z-index:6;left:50%;top:var(--th-top,40.5%);transform:translateX(-50%);margin:0;pointer-events:none;white-space:nowrap;
+  font-family:'Orbitron',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.16em;color:#eafdff;
+  font-size:calc(max(100cqw,177.1cqh)*.0068);text-shadow:0 0 6px rgba(20,241,217,.9),0 0 14px rgba(20,184,166,.7),0 1px 2px #000;
+  animation:thglow 4s ease-in-out infinite}
+@keyframes thglow{0%,100%{opacity:.75}50%{opacity:1}}
+/* Flight Guide button draws the eye: a slow breathing glow and a soft ring, no flashing */
+.fg-open:not(.beacon-btn){animation:fgbreathe 3.6s ease-in-out infinite}
+.fg-open:not(.beacon-btn)::after{content:"";position:absolute;inset:-4px;border-radius:999px;border:2px solid rgba(95,247,255,.7);pointer-events:none;animation:fgring 3.6s ease-out infinite}
+@keyframes fgbreathe{0%,100%{box-shadow:0 0 0 1px rgba(95,247,255,.35),0 0 10px rgba(20,184,166,.7),inset 0 0 6px rgba(20,184,166,.4)}50%{box-shadow:0 0 0 2px rgba(95,247,255,.8),0 0 26px rgba(20,241,217,.95),0 0 46px rgba(20,184,166,.55),inset 0 0 10px rgba(20,184,166,.6)}}
+@keyframes fgring{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(1.22,1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.tap-hint,.fg-open:not(.beacon-btn){animation:none}.fg-open:not(.beacon-btn){box-shadow:0 0 0 2px rgba(95,247,255,.8),0 0 22px rgba(20,241,217,.9)}.fg-open:not(.beacon-btn)::after{display:none}}
+/* the planet list inside the Flight Guide */
+.fguide .fg-planets{list-style:none;margin:.7rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:.45rem .8rem}
+.fguide .fg-planets li{padding:0;margin:0}
+.fguide .fg-planets li::before{display:none}
+.fguide .fg-planets a{display:flex;align-items:baseline;gap:.5em;padding:.45em .75em;border:1px solid rgba(95,247,255,.45);border-radius:10px;background:rgba(11,23,48,.6);color:#eafdff;text-decoration:none}
+.fguide .fg-planets a:hover,.fguide .fg-planets a:focus-visible{border-color:#5ff7ff;box-shadow:0 0 10px rgba(20,184,166,.6);outline:none}
+.fguide .fg-planets i{font-style:normal;font-family:'Orbitron',sans-serif;font-size:.78em;letter-spacing:.1em;text-transform:uppercase;color:#5ff7ff;min-width:5.2em}
+/* 26 Dec (Ishtar): the Flight Guide button blinks very obviously (once a second) until the visitor
+   taps it; then it rests with its normal glow. Reduce Motion: a steady bright highlight instead. */
+.fg-open.fg-attn{animation:fgblink 1s steps(1,end) infinite}
+.fg-open.fg-attn::after{animation:fgring 1s ease-out infinite}
+@keyframes fgblink{0%{background:linear-gradient(180deg,#14284d,#0b1730);color:#eafdff;text-shadow:0 0 6px rgba(20,241,217,.8);box-shadow:0 0 0 1px rgba(95,247,255,.35),0 0 10px rgba(20,184,166,.7)}
+  50%{background:linear-gradient(180deg,#7ffcff,#14B8A6);color:#03141f;text-shadow:none;box-shadow:0 0 0 3px #eafdff,0 0 28px #5ff7ff,0 0 50px rgba(20,184,166,.8)}}
+.fg-open.fg-attn .fg-dot{animation:none}
+.fg-open:not(.beacon-btn):not(.fg-attn){animation:none}
+.fg-open:not(.beacon-btn):not(.fg-attn)::after{display:none}
+@media(prefers-reduced-motion:reduce){.fg-open.fg-attn{animation:none;background:linear-gradient(180deg,#7ffcff,#14B8A6);color:#03141f;text-shadow:none;box-shadow:0 0 0 3px #eafdff,0 0 24px #5ff7ff}.fg-open.fg-attn::after{display:none}}
+.tap-hint{font-size:max(11px,calc(max(100cqw,177.1cqh)*.0068))}
+.tap-hint{font-size:max(13px,calc(max(100cqw,177.1cqh)*.0092))}
+.tap-hint{line-height:1}
+.tap-hint .th-short{display:none}
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){.tap-hint .th-long{display:none}.tap-hint .th-short{display:inline}.tap-hint{letter-spacing:.12em}}
+.fguide .fg-planets{grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr));max-width:100%;box-sizing:border-box}.fguide .fg-planets a{flex-wrap:wrap;overflow-wrap:anywhere}
+.fguide .fg-go{max-width:100%;white-space:normal;box-sizing:border-box}.fguide .fg-more{max-width:100%}
+/* 26 Dec (Ishtar): what blinks is what to tap. The two bottom buttons blink their light and border
+   (words steady), taking turns: each flashes once every 2 s, one second apart. Under 3 flashes/s.
+   The Flight Guide stays the strongest (whole button fills). Reduce Motion: steady bright light. */
+.console li a[data-page]{animation:botblink 2s steps(1,end) infinite}
+.console li:nth-child(2) a[data-page]{animation-delay:1s}
+.console li a[data-page] .dot{animation:botdot 2s steps(1,end) infinite}
+.console li:nth-child(2) a[data-page] .dot{animation-delay:1s}
+@keyframes botblink{
+  0%{border-color:color-mix(in srgb,var(--c) 75%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent),0 0 10px color-mix(in srgb,var(--c) 55%,transparent),0 3px 0 #05070b}
+  50%{border-color:#fff;box-shadow:inset 0 0 12px color-mix(in srgb,var(--c) 55%,transparent),0 0 0 2px var(--c),0 0 18px var(--c),0 0 34px color-mix(in srgb,var(--c) 60%,transparent),0 3px 0 #05070b}}
+@keyframes botdot{0%{opacity:.3;width:26px}50%{opacity:1;width:44px;background:#fff;box-shadow:0 0 6px #fff,0 0 12px var(--c),0 0 22px var(--c)}}
+@media(prefers-reduced-motion:reduce){
+  .console li a[data-page],.console li a[data-page] .dot{animation:none}
+  .console li a[data-page]{border-color:#fff;box-shadow:0 0 0 2px var(--c),0 0 16px var(--c),0 3px 0 #05070b}
+  .console li a[data-page] .dot{opacity:1}}
+/* 26 Dec (Ishtar): Flight Guide blink darker and slower: deep teal, one blink every 2 s */
+.fg-open.fg-attn{animation:fgblink2 2s steps(1,end) infinite}
+.fg-open.fg-attn::after{animation:fgring2 2s ease-out infinite;border-color:rgba(0,142,155,.8)}
+@keyframes fgblink2{0%{background:linear-gradient(180deg,#14284d,#0b1730);color:#eafdff;text-shadow:0 0 6px rgba(0,142,155,.8);box-shadow:0 0 0 1px rgba(0,142,155,.5),0 0 10px rgba(11,114,133,.6)}
+  50%{background:linear-gradient(180deg,#008E9B,#0B7285);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);box-shadow:0 0 0 2px #008E9B,0 0 22px rgba(0,142,155,.9),0 0 40px rgba(11,114,133,.7)}}
+@keyframes fgring2{0%{transform:scale(1);opacity:.7}60%,100%{transform:scale(1.2,1.45);opacity:0}}
+@media(prefers-reduced-motion:reduce){.fg-open.fg-attn{animation:none;background:linear-gradient(180deg,#008E9B,#0B7285);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);box-shadow:0 0 0 2px #008E9B,0 0 20px rgba(0,142,155,.9)}}
+/* bottom buttons: same family, richer colours instead of white, each lit once every 3 s, in turn */
+.console li:nth-child(1) a[data-page]{--c2:#8B2BE2}.console li:nth-child(2) a[data-page]{--c2:#008E9B}
+.console li a[data-page],.console li a[data-page] .dot{animation-duration:3s}
+.console li:nth-child(2) a[data-page],.console li:nth-child(2) a[data-page] .dot{animation-delay:1.5s}
+@keyframes botblink{
+  0%{border-color:color-mix(in srgb,var(--c) 70%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent),0 0 8px color-mix(in srgb,var(--c) 45%,transparent),0 3px 0 #05070b}
+  50%{border-color:var(--c2);box-shadow:inset 0 0 14px color-mix(in srgb,var(--c2) 60%,transparent),0 0 0 2px var(--c2),0 0 18px var(--c2),0 0 32px color-mix(in srgb,var(--c2) 55%,transparent),0 3px 0 #05070b}}
+@keyframes botdot{0%{opacity:.3;width:26px}50%{opacity:1;width:44px;background:var(--c2);box-shadow:0 0 8px var(--c2),0 0 18px var(--c2)}}
+/* === PLANET HALOS (26 Dec, trial for Ishtar) — to take them off, delete this whole block === */
+.planet::before{content:"";position:absolute;left:50%;top:50%;width:170%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;
+  z-index:-1;pointer-events:none;background:radial-gradient(circle,var(--halo) 0%,color-mix(in srgb,var(--halo) 45%,transparent) 32%,transparent 68%);
+  opacity:.14;animation:plhalo 14s ease-in-out infinite;animation-delay:var(--hd,0s)}
+.planet.saturn-btn::before{width:120%}
+.mercury-btn{--halo:#b9c2cc;--hd:0s}.venus-btn{--halo:#f1d79a;--hd:2s}.mars-btn{--halo:#e0623a;--hd:4s}
+.jupiter-btn{--halo:#e8b27a;--hd:6s}.saturn-btn{--halo:#e9d29a;--hd:8s}.uranus-btn{--halo:#8fe8ef;--hd:10s}.neptune-btn{--halo:#4f7dff;--hd:12s}
+@keyframes plhalo{0%,22%,100%{opacity:.14}11%{opacity:.6}}
+@media(prefers-reduced-motion:reduce){.planet::before{animation:none;opacity:.25}}
+/* === end of planet halos === */
+/* 26 Dec (Ishtar): everything that blinks does it TOGETHER, very slowly: one shared 6 s beat
+   (planet halos, the Map button, the two bottom buttons). Smooth rise and fall, no flashing. */
+.planet::before{animation:plhalo2 6s ease-in-out infinite;animation-delay:0s}
+@keyframes plhalo2{0%,100%{opacity:.12}50%{opacity:.55}}
+.fg-open.fg-attn{animation:fgblink3 6s ease-in-out infinite}
+.fg-open.fg-attn::after{animation:fgring3 6s ease-out infinite}
+@keyframes fgblink3{0%,100%{background:linear-gradient(180deg,#14284d,#0b1730);color:#eafdff;box-shadow:0 0 0 1px rgba(0,142,155,.5),0 0 8px rgba(11,114,133,.5)}
+  50%{background:linear-gradient(180deg,#008E9B,#0B7285);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6);box-shadow:0 0 0 2px #008E9B,0 0 22px rgba(0,142,155,.9),0 0 40px rgba(11,114,133,.7)}}
+@keyframes fgring3{0%,40%{transform:scale(1);opacity:0}50%{opacity:.7;transform:scale(1)}80%,100%{transform:scale(1.2,1.45);opacity:0}}
+.console li a[data-page],.console li a[data-page] .dot,
+.console li:nth-child(2) a[data-page],.console li:nth-child(2) a[data-page] .dot{animation-duration:6s;animation-delay:0s;animation-timing-function:ease-in-out}
+.console li a[data-page]{animation-name:botblink2}.console li a[data-page] .dot{animation-name:botdot2}
+@keyframes botblink2{
+  0%,100%{border-color:color-mix(in srgb,var(--c) 70%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent),0 0 8px color-mix(in srgb,var(--c) 45%,transparent),0 3px 0 #05070b}
+  50%{border-color:var(--c2);box-shadow:inset 0 0 14px color-mix(in srgb,var(--c2) 60%,transparent),0 0 0 2px var(--c2),0 0 18px var(--c2),0 0 32px color-mix(in srgb,var(--c2) 55%,transparent),0 3px 0 #05070b}}
+@keyframes botdot2{0%,100%{opacity:.3;width:26px}50%{opacity:1;width:44px;background:var(--c2);box-shadow:0 0 8px var(--c2),0 0 18px var(--c2)}}
+/* 26 Dec (Ishtar): console buttons WITH words blink on the shared slow 6 s beat (black words stay on top,
+   cockpit-ink layer). Buttons without words (s1, s6 under Awara's hologram, s11) keep a soft steady glow. */
+.pad.alink.s2::before,.pad.alink.s3::before,.pad.alink.s4::before,.pad.s5::before,.pad.s7::before,
+.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before,.deck-btns .dbtn i,.dbtn i{animation:padbeat 6s ease-in-out 0s infinite}
+.pad.deck.s8,.pad.deck.s9,.pad.deck.s10{animation:none;opacity:1}
+@keyframes padbeat{0%,100%{opacity:.4;filter:brightness(1)}50%{opacity:1;filter:brightness(1.7)}}
+.pad.s1,.pad.s6,.pad.s6::before,.pad.deck.s11,.pad.deck.s11::before{animation:none}
+.pad.s1,.pad.s6{opacity:.5}.pad.s6::before{opacity:.55}.pad.deck.s11::before{opacity:.3}
+@media(prefers-reduced-motion:reduce){.pad.alink.s2::before,.pad.alink.s3::before,.pad.alink.s4::before,.pad.s5::before,.pad.s7::before,.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before,.deck-btns .dbtn i,.dbtn i{animation:none;opacity:.8}}
+.deck-btns li .dbtn i,.deck-btns li:nth-child(n) .dbtn i,ul li .dbtn i{animation:padbeat 6s ease-in-out 0s infinite}@media(prefers-reduced-motion:reduce){.deck-btns li:nth-child(n) .dbtn i,ul li .dbtn i{animation:none;opacity:.8}}
+/* planet glow stops for all planets once a visitor touches any planet (sessionStorage: this visit only) */
+html.planets-touched .planet::before{animation:none;opacity:.12}
+/* 26 Dec (Ishtar): blink much more obviously, stronger glow: shared beat now 4 s, nearly dark -> fully lit */
+.planet::before,.fg-open.fg-attn,.fg-open.fg-attn::after,.console li a[data-page],.console li a[data-page] .dot,
+.console li:nth-child(2) a[data-page],.console li:nth-child(2) a[data-page] .dot,
+.pad.alink.s2::before,.pad.alink.s3::before,.pad.alink.s4::before,.pad.s5::before,.pad.s7::before,
+.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before,.deck-btns li:nth-child(n) .dbtn i,ul li .dbtn i{animation-duration:4s}
+.planet::before{width:210%;background:radial-gradient(circle,var(--halo) 0%,color-mix(in srgb,var(--halo) 60%,transparent) 24%,color-mix(in srgb,var(--halo) 22%,transparent) 44%,transparent 68%)}
+.planet.saturn-btn::before{width:150%}
+@keyframes plhalo2{0%,25%,85%,100%{opacity:.04}50%,60%{opacity:.95}}
+@keyframes padbeat{0%,25%,85%,100%{opacity:.08;filter:brightness(.8)}50%,60%{opacity:1;filter:brightness(2.3) drop-shadow(0 0 10px currentColor)}}
+@keyframes fgblink3{0%,25%,85%,100%{background:linear-gradient(180deg,#0e1a33,#070f20);color:#cfe9ee;box-shadow:0 0 0 1px rgba(0,142,155,.35)}
+  50%,60%{background:linear-gradient(180deg,#00A3B2,#0B7285);color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.7);box-shadow:0 0 0 3px #008E9B,0 0 30px #008E9B,0 0 60px rgba(0,142,155,.8)}}
+@keyframes fgring3{0%,45%{transform:scale(1);opacity:0}52%{opacity:.9;transform:scale(1)}85%,100%{transform:scale(1.3,1.7);opacity:0}}
+@keyframes botblink2{
+  0%,25%,85%,100%{border-color:color-mix(in srgb,var(--c) 35%,transparent);box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 3px 0 #05070b}
+  50%,60%{border-color:var(--c2);box-shadow:inset 0 0 22px color-mix(in srgb,var(--c2) 75%,transparent),0 0 0 3px var(--c2),0 0 28px var(--c2),0 0 56px color-mix(in srgb,var(--c2) 70%,transparent),0 3px 0 #05070b}}
+@keyframes botdot2{0%,25%,85%,100%{opacity:.12;width:26px}50%,60%{opacity:1;width:56px;background:var(--c2);box-shadow:0 0 10px var(--c2),0 0 24px var(--c2)}}
+/* worded console buttons: the painted buttons are already bright, so the dim half darkens them and the
+   bright half adds an outer glow; the black words (cockpit-ink layer) sit above all of this */
+.pad.alink.s2::after,.pad.alink.s3::after,.pad.alink.s4::after,.pad.alink.s5::after,.pad.alink.s7::after,
+.pad.deck.s8::after,.pad.deck.s9::after,.pad.deck.s10::after{content:"";position:absolute;inset:6% 4%;border-radius:38%;pointer-events:none;
+  background:rgba(4,8,24,.62);mix-blend-mode:normal;transform:none;animation:paddark 4s ease-in-out 0s infinite}
+@keyframes paddark{0%,25%,85%,100%{opacity:1;box-shadow:none}50%,60%{opacity:0;box-shadow:0 0 18px 6px rgba(20,184,166,.0)}}
+.pad.alink.s2,.pad.alink.s3,.pad.alink.s4,.pad.alink.s5,.pad.alink.s7,.pad.deck.s8,.pad.deck.s9,.pad.deck.s10{animation:padglow 4s ease-in-out 0s infinite;border-radius:38%}
+.pad.p{--pg:#9b3dff}.pad.t{--pg:#008E9B}
+@keyframes padglow{0%,25%,85%,100%{box-shadow:none}50%,60%{box-shadow:0 0 16px 3px var(--pg),0 0 34px 8px color-mix(in srgb,var(--pg) 55%,transparent)}}
+@media(prefers-reduced-motion:reduce){.pad.alink.s2::after,.pad.alink.s3::after,.pad.alink.s4::after,.pad.alink.s5::after,.pad.alink.s7::after,.pad.deck.s8::after,.pad.deck.s9::after,.pad.deck.s10::after{display:none}
+  .pad.alink.s2,.pad.alink.s3,.pad.alink.s4,.pad.alink.s5,.pad.alink.s7,.pad.deck.s8,.pad.deck.s9,.pad.deck.s10{animation:none}}
+/* 26 Dec (Ishtar: "weird dark ovals"): worded console buttons now dim and light EXACTLY in their painted
+   shape. site.js cuts each button face out of the cockpit picture into two small canvases (dim + glow);
+   the old oval layers on these pads are switched off. Black words (ink layer) stay on top. */
+.pad.alink.s2::before,.pad.alink.s3::before,.pad.alink.s4::before,.pad.s5::before,.pad.s7::before,
+.pad.deck.s8::before,.pad.deck.s9::before,.pad.deck.s10::before,
+.pad.alink.s2::after,.pad.alink.s3::after,.pad.alink.s4::after,.pad.alink.s5::after,.pad.alink.s7::after,
+.pad.deck.s8::after,.pad.deck.s9::after,.pad.deck.s10::after{display:none!important;animation:none!important}
+.pad.alink.s2,.pad.alink.s3,.pad.alink.s4,.pad.alink.s5,.pad.alink.s7,.pad.deck.s8,.pad.deck.s9,.pad.deck.s10{animation:none!important;box-shadow:none!important}
+canvas.btnface{position:absolute;pointer-events:none;display:block}
+canvas.btnface.dim{animation:btndim 4s ease-in-out 0s infinite}
+canvas.btnface.glow{mix-blend-mode:screen;filter:drop-shadow(0 0 6px var(--bg)) drop-shadow(0 0 14px var(--bg));animation:btnglow 4s ease-in-out 0s infinite}
+@keyframes btndim{0%,25%,85%,100%{opacity:1}50%,60%{opacity:0}}
+@keyframes btnglow{0%,25%,85%,100%{opacity:0}50%,60%{opacity:1}}
+@media(prefers-reduced-motion:reduce){canvas.btnface.dim{animation:none;opacity:0}canvas.btnface.glow{animation:none;opacity:.5}}
+/* 26 Dec (Ishtar) trial: smaller lights. Whole-button blink version saved in legacy-site/cockpit-whole-button-blink/.
+   - console buttons: only a small light behind each word blinks (site.js btnface glow, cut to the button's shape) */
+canvas.btnface.glow{filter:none;mix-blend-mode:screen}
+/* - bottom buttons: border steady, only the light bar in the middle blinks */
+.console li a[data-page],.console li:nth-child(2) a[data-page]{animation:none}
+/* - Intergalactic Frequencies bullets: little lights that switch on and off, each on its own timing */
+.scr.library .node .spot::after{animation:spotblink 2.7s steps(1,end) infinite}
+.scr.library li:nth-child(2) .node .spot::after{animation-duration:3.4s;animation-delay:.9s}
+.scr.library li:nth-child(3) .node .spot::after{animation-duration:4.1s;animation-delay:1.7s}
+@keyframes spotblink{0%{opacity:1}55%{opacity:.08}}
+@media(prefers-reduced-motion:reduce){.scr.library .node .spot::after{animation:none;opacity:1}}
+/* - tiny status lights inside the panels removed (they can't be tapped) */
+.scr-title .st-led,.scr .fx.led,.scr span.fx[class*="led"],.pfx .led{display:none!important}
+/* - title centred on the screen, its two words either side of Awara's hologram */
+.scr.library .scr-title.lib-title{justify-content:center;width:100%;text-align:center}
+.scr.library .lib-name{display:inline-flex;align-items:center;white-space:nowrap}
+.scr.library .lib-gap{display:inline-block;width:2.6em}
+.scr .led,.pfx .led,.scr .blip,.pfx .blip{display:none!important}
+/* title sits on the dark frame just above the screen, like a nameplate, centred over Awara's hologram */
+.scr.library .scr-title.lib-title{position:relative;transform:translateY(calc(max(100cqw,177.1cqh)*-.0235))}
+.scr.library .lib-gap{width:2.2em}
+/* 26 Dec (Ishtar): the Musick box PLAY button blinks on its own quicker beat (1.5 s) so it's plainly
+   tappable; it rests while musick plays and starts again when paused. Reduce Motion: steady highlight. */
+.musicbox:not(.playing) .mb-ctrls .play{animation:playblink 1.5s ease-in-out infinite}
+@keyframes playblink{0%,100%{background:transparent;color:#d39bff;box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 0 1px rgba(0,142,155,.45)}
+  45%,60%{background:linear-gradient(180deg,#00A3B2,#0B7285);color:#fff;box-shadow:0 0 0 2px #008E9B,0 0 14px #008E9B,0 0 26px rgba(0,142,155,.7)}}
+@media(prefers-reduced-motion:reduce){.musicbox:not(.playing) .mb-ctrls .play{animation:none;background:linear-gradient(180deg,#00A3B2,#0B7285);color:#fff;box-shadow:0 0 0 2px #008E9B,0 0 12px #008E9B}}
+@keyframes playblink{0%,100%{background:linear-gradient(180deg,#1d2a48,#0c1428);color:#d39bff;box-shadow:inset 0 1px 0 rgba(255,255,255,.15),0 0 0 1px rgba(0,142,155,.5)}
+  45%,60%{background:linear-gradient(180deg,#00A3B2,#0B7285);color:#fff;box-shadow:0 0 0 2px #008E9B,0 0 14px #008E9B,0 0 26px rgba(0,142,155,.7)}}
+/* Musick box ticker */
+.mb-title.ticking{text-overflow:clip;overflow:hidden}
+.mb-title .mb-run{display:inline-flex;white-space:nowrap;animation:mbtick 16s linear infinite}
+.mb-title .mb-run span{padding-right:2.5em}
+@keyframes mbtick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.mb-title .mb-run{animation:none;white-space:normal;display:block}.mb-title .mb-run span+span{display:none}.mb-title.ticking{white-space:normal;line-height:1.25}}
+/* centre light strip: travelling line of light (site.js) */
+.stage canvas.striplight{position:absolute;pointer-events:none;mix-blend-mode:normal;filter:drop-shadow(0 0 3px rgba(120,240,255,.9)) drop-shadow(0 0 8px rgba(20,241,217,.6))}
+@media(prefers-reduced-motion:reduce){.stage canvas.striplight{display:none}}
+@media(max-width:560px){.fguide .fg-ship{margin-bottom:2.7rem}}
+
+/* No white flash between pages: the page itself is dark from its first moment (color-scheme in the HTML; buttons and players keep their usual look), and pages fade into each other. */
+:root{color-scheme:light}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}}
+/* 26 Dec: full "The Zebra Crossings Project" name; with large text the row keeps its full width (the zoomed row was shrinking) and words may wrap rather than spill */
+.big-text .console ul{max-width:min(calc(860px / var(--k,1)),100%)}
+.big-text .console li a[data-page]{white-space:normal;text-align:center;line-height:1.25}
+
+/* 31 Dec (Ishtar): Ship's Log button under the Beacon, top right; its window; phone note in the Map */
+.log-btn{left:auto;right:max(10px,1.2cqw);top:calc(max(10px,1.4cqh) + 2.7rem)}
+@media(max-width:760px),(orientation:portrait) and (max-width:1100px){.log-btn{font-size:.62rem;top:calc(8px + 2.6rem);right:8px;left:auto}}
+.logbox{width:min(30rem,calc(100vw - 24px));padding:2rem 2.2rem 1.8rem;text-align:center}
+.logbox h2{margin:0 0 .2rem}
+.logbox p{margin:0 0 1.2rem}
+.log-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem 1.1rem;margin:1.4rem 0 1rem}
+.log-links .fg-go{margin:0;text-decoration:none;display:inline-block}
+.log-close{display:block;margin:1.2rem auto .2rem;font:inherit;font-size:.95rem;color:#cfe9ee;background:none;border:1px solid rgba(148,163,184,.6);border-radius:999px;padding:.5em 1.2em;cursor:pointer}
+.log-close:hover,.log-close:focus-visible{outline:none;border-color:#5ff7ff;color:#fff}
+.fg-phone{display:none}
+@media(max-width:767px),(max-height:480px){.fg-phone{display:block;margin:0 0 1.3rem;padding:0;text-align:center;color:#f1f5f9;font-size:.95rem;line-height:1.5}}
+
+/* 31 Dec (Ishtar): floating obsidian mirror = the shop. Its halo breathes on the shared beat; it floats slowly. */
+.shop-mirror{position:absolute;left:-200px;top:-200px;width:48px;height:64px;pointer-events:auto;z-index:3;opacity:0;transition:opacity .6s;border-radius:50%;
+  filter:drop-shadow(0 0 6px rgba(20,184,166,.75)) drop-shadow(0 0 14px rgba(0,142,155,.5));animation:omfloat 7s ease-in-out infinite}
+.shop-mirror.on{opacity:1}
+.shop-mirror svg{display:block;width:100%;height:100%;overflow:visible}
+.shop-mirror::before{content:"";position:absolute;inset:-35% -45%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(95,247,255,.55),rgba(20,184,166,.25) 55%,transparent 100%);animation:plhalo2 4s ease-in-out infinite}
+.shop-mirror:hover,.shop-mirror:focus-visible{outline:none;filter:drop-shadow(0 0 8px #5ff7ff) drop-shadow(0 0 20px #14B8A6)}
+.shop-mirror .om-star{opacity:.9}
+@keyframes omfloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.shop-mirror{animation:none}.shop-mirror::before{animation:none;opacity:.6}}
+
+.shop-mirror::before{inset:-40%}
+@keyframes omfloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-6px) rotate(6deg)}}
+.shop-mirror::before{z-index:-1}

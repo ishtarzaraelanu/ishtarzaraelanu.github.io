@@ -86,12 +86,12 @@ h2 .emo{width:1.5em;height:1.5em;flex:none;filter:drop-shadow(0 0 6px rgba(31,22
 .ranks img{width:64px;height:77px;filter:drop-shadow(0 0 8px rgba(20,184,166,.45))}
 .ranks h3,.honour h3{font-family:'Orbitron',sans-serif;font-weight:700;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:#eafcff;margin-top:.4rem}
 .ranks p{font-family:'Share Tech Mono',monospace;font-size:.8rem;letter-spacing:.08em;color:var(--teal2)}
-.honour{display:flex;gap:1rem;align-items:center;margin-top:.7rem;padding:1rem 1.1rem;border-radius:14px;border:1px solid rgba(212,175,55,.5);
-  background:linear-gradient(90deg,rgba(212,175,55,.1),rgba(4,20,34,.8) 60%)}
-.honour img{width:72px;height:86px;flex:none;filter:drop-shadow(0 0 10px rgba(212,175,55,.45))}
+.honour{display:flex;gap:1rem;align-items:center;margin-top:.7rem;padding:1rem 1.1rem;border-radius:14px;border:1px solid #c2a66c;
+  background:linear-gradient(90deg,rgba(194,166,108,.1),rgba(4,20,34,.8) 60%)}
+.honour img{width:72px;height:86px;flex:none;filter:drop-shadow(0 0 10px rgba(194,166,108,.45))}
 .honour h3{margin-top:0}
 .honour p{color:#c9d6e0;font-size:.92rem}
-.tag.gold{color:#f3e3a6;border-color:rgba(212,175,55,.7);box-shadow:0 0 8px rgba(212,175,55,.35)}
+.tag.gold{color:#ecdfbe;border-color:#c2a66c;box-shadow:0 0 8px rgba(194,166,108,.35)}
 .roster{border-radius:14px;border:1px solid rgba(125,243,255,.22);background:rgba(2,12,22,.6);padding:.4rem .9rem}
 .roster .empty{color:#9cb3c4;text-align:center;padding:1rem 0}
 .roster table{width:100%;border-collapse:collapse}
@@ -164,19 +164,23 @@ h2 .emo{width:1.5em;height:1.5em;flex:none;filter:drop-shadow(0 0 6px rgba(31,22
   animation:sweepled .7s ease-out forwards}
 @keyframes sweepled{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
 
-/* a forum whose category has not been made yet */
-.cat.waiting{cursor:default}
-.cat.waiting .dot{opacity:.35;animation:none}
-
-/* stops the page sliding sideways on an upright iPad */
-html{overflow-x:clip}
-
 /* the Admiral: Ishtar's own rank */
 .ranks li.admiral{grid-column:1/-1;border-color:rgba(211,155,255,.65);box-shadow:0 0 16px -4px #b44cff}
 .ranks li.admiral img{filter:drop-shadow(0 0 10px rgba(31,228,242,.7))}
 .roster tr.admiral td{background:rgba(180,76,255,.12);color:#f2e6ff}
 @media(min-width:600px){.ranks{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.ranks{grid-template-columns:repeat(6,1fr)}}
+
+/* No white flash between pages: the page itself is dark from its first moment (color-scheme in the HTML; buttons and players keep their usual look), and pages fade into each other. */
+:root{color-scheme:light}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}}
+
+/* a forum whose category has not been made yet */
+.cat.waiting{cursor:default}
+.cat.waiting .dot{opacity:.35;animation:none}
+
+/* stops the page sliding sideways on an upright iPad */
+html{overflow-x:clip}
 /* the forum a direct link points to */
 .cat:target{border-color:var(--teal2);box-shadow:0 0 18px -2px var(--teal)}
 #chat{scroll-margin-top:16px}

@@ -1,0 +1,51 @@
+/* Keepsakes and certificates on Ishtar's page. The ten certificates share one picture, certs.webp. */
+.mine>h2{margin:4.5rem 0 2.4rem;font-size:clamp(1.35rem,3.4vw,2rem);font-weight:900;color:#fff;text-shadow:0 1px 2px #000,0 0 10px #000}
+.keepsakes{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:start}
+.mine figure{scroll-margin-top:1.5rem;min-width:0}
+.mine figure a{border-radius:8px}
+.pic{display:block;background-color:#0c1629;background-repeat:no-repeat}
+.papers{display:flex;flex-wrap:wrap;gap:2.4rem 1.8rem;align-items:flex-start}
+.papers .pic{width:calc(var(--r)*330px);max-width:100%;border-radius:8px;box-shadow:0 0 0 1px #c2a66c,0 10px 26px -10px #000}
+.papers a:hover .pic,.papers a:focus-visible .pic{box-shadow:0 0 0 2px #ecdfbe,0 0 28px -4px #ecdfbe}
+.papers figcaption{max-width:330px}
+.papers figcaption strong{display:block;font-weight:500;font-size:1.08rem;color:#fff}
+.papers figcaption span{font-size:.95rem;color:#e6eef6}
+.papers figcaption :is(strong,span){text-shadow:0 1px 2px #000,0 0 8px #000}
+.earned{margin-top:4rem}.earned h3{font-size:1.25rem;color:#fff}.earned ul{padding-left:1.3rem}.earned li{margin:.4rem 0}.earned p{margin:.9rem 0 0;max-width:46rem}
+/* A certificate seen large */
+.view{position:fixed;inset:0;z-index:9;visibility:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:14px;background:rgb(3 7 14/.97)}
+.view:target{visibility:visible}
+.view .shut{position:absolute;inset:0}
+.view .pic{width:min(94vw,calc(var(--r)*(100vh - 150px)));width:min(94vw,calc(var(--r)*(100dvh - 150px)))}
+.view p{font-size:1.08rem;text-align:center;color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}.view .btns{position:relative}
+.btn{display:inline-block;padding:.6rem 1.1rem;text-decoration:none}
+@media(max-width:560px){.keepsakes{grid-template-columns:1fr}.papers .pic{width:100%}.papers figure{width:100%}.papers figcaption{max-width:none}}
+@media print{.view{display:none}.mine>h2,.papers figcaption *{color:#000;text-shadow:none}}
+.certs{background-image:url(certs.webp)}
+.c1{--r:0.6623;aspect-ratio:1053/1590;background-size:417.8538% 207.5472%;background-position:0.0000% 100.0000%}
+.c2{--r:0.7266;aspect-ratio:1100/1514;background-size:400.0000% 217.9657%;background-position:33.3333% 95.7447%}
+.c3{--r:1.3054;aspect-ratio:1090/835;background-size:403.6697% 395.2096%;background-position:0.0000% 0.0000%}
+.c4{--r:1.4137;aspect-ratio:1090/771;background-size:403.6697% 428.0156%;background-position:33.2326% 0.0000%}
+.c5{--r:1.4137;aspect-ratio:1090/771;background-size:403.6697% 428.0156%;background-position:66.4653% 0.0000%}
+.c6{--r:1.2945;aspect-ratio:1090/842;background-size:403.6697% 391.9240%;background-position:99.6979% 0.0000%}
+.c7{--r:1.2945;aspect-ratio:1090/842;background-size:403.6697% 391.9240%;background-position:0.0000% 34.7844%}
+.c8{--r:1.2945;aspect-ratio:1090/842;background-size:403.6697% 391.9240%;background-position:33.2326% 34.7844%}
+.c9{--r:1.2945;aspect-ratio:1090/842;background-size:403.6697% 391.9240%;background-position:66.4653% 34.7844%}
+.c10{--r:1.2945;aspect-ratio:1090/842;background-size:403.6697% 391.9240%;background-position:99.6979% 34.7844%}
+
+/* The jaguar comes out from under the edge of one box and rests its paws on the next.
+   carousel.js adds "waiting" until it scrolls into view; without the script, or with Reduce Motion on, it is simply there. */
+.deco .made:has(+.jaguar){margin-bottom:0}
+.deco .jaguar+.made{margin-top:0}
+.jaguar{position:relative;z-index:1;width:min(88%,600px);margin:-2px auto -52px;filter:drop-shadow(0 12px 14px rgb(0 0 0/.55));pointer-events:none}
+.jaguar img{display:block;width:100%;height:auto}
+.jaguar .eyes{position:absolute;inset:0;--m:radial-gradient(ellipse 4.2% 4.4% at 35.1% 51.5%,#000 82%,#0000),radial-gradient(ellipse 4.2% 4.4% at 64.4% 51.5%,#000 82%,#0000);-webkit-mask-image:var(--m);mask-image:var(--m)}
+@media(prefers-reduced-motion:no-preference){
+.jaguar.waiting img{opacity:0}
+.jaguar.here .eyes{animation:jag-eyes 1.3s ease-out both}
+.jaguar.here img:first-child{--m:linear-gradient(#000 0 40%,#0000 60%);-webkit-mask-image:var(--m);mask-image:var(--m);-webkit-mask-size:100% 250%;mask-size:100% 250%;animation:jag-body 3.2s 1.2s ease-in-out both}
+}
+@keyframes jag-eyes{0%{opacity:0}45%{opacity:.35}60%{opacity:.1}100%{opacity:1}}
+@keyframes jag-body{from{-webkit-mask-position:0 100%;mask-position:0 100%}to{-webkit-mask-position:0 0;mask-position:0 0}}
+@media print{.jaguar.waiting img{opacity:1}}

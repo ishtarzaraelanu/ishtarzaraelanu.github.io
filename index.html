@@ -2,40 +2,276 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- The front page until the cockpit is ready. Then the cockpit's index.html replaces this file. -->
 <meta name="color-scheme" content="dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://archive.org https://*.archive.org; media-src 'self' https://archive.org https://*.archive.org; font-src 'self'; connect-src 'self'; frame-src https://archive.org; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stay Tuned | Ishtar Zarael Anu</title>
-<meta name="description" content="The website of Ishtar Zarael Anu is on its way. In the meantime, check out the Mess Hall, the Space Lounge, The Zebra Crossings Project, The Atlantis Ascension, From Across the Veil and Awara.">
-<meta property="og:title" content="Stay Tuned | Ishtar Zarael Anu">
-<meta property="og:description" content="Something new is about to hatch. In the meantime, check out the Mess Hall, the Space Lounge, The Zebra Crossings Project, The Atlantis Ascension, From Across the Veil and Awara.">
-<meta property="og:image" content="https://ishtarzaraelanu.github.io/cosmicegg.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ishtar Zarael Anu | Obsidian Mirror Arts &amp; Publications</title>
+<meta property="og:title" content="Ishtar Zarael Anu | Obsidian Mirror Arts &amp; Publications">
+<meta property="og:description" content="The creative legacy of Ishtar Zarael Anu: books, tarot, musick, videos and art, shared freely.">
+<meta property="og:image" content="https://ishtarzaraelanu.github.io/cockpit-1920.webp">
 <meta property="og:url" content="https://ishtarzaraelanu.github.io/">
-<link rel="preload" as="image" href="bg/teal-milky-way.webp">
-<link rel="preload" as="image" href="cosmicegg.webp">
-<link rel="stylesheet" href="front.css?v=3">
-<link rel="stylesheet" href="backgrounds.css">
-<link rel="stylesheet" href="panels.css">
+<meta name="description" content="The creative legacy of Ishtar Zarael Anu: books, tarot, musick, videos and art, shared freely.">
+<link rel="stylesheet" href="site.css">
 </head>
-<body class="deco night silver bg bg-stars front">
-<main id="main">
-  <h1 class="title"><span class="said">Stay Tuned</span><span class="row" aria-hidden="true"><i></i><i></i></span></h1>
-  <p class="sub">Something New Is About to Hatch</p>
-  <div class="scene"><img src="cosmicegg.webp" width="1920" height="1080" alt="A silver egg engraved with Art Deco lines, floating in space with small moons circling it; its shell is cracking open and teal light pours out"></div>
-  <section class="words">
-    <h2>In the Meantime, Check Out</h2>
-    <div class="tiles">
-      <a class="tile" href="messhall.html"><span>Community forums</span><strong>The Mess Hall</strong><i aria-hidden="true">&#8594;</i></a>
-      <a class="tile" href="spacelounge"><span>Live chat room</span><strong>The Space Lounge</strong><i aria-hidden="true">&#8594;</i></a>
-      <a class="tile" href="zebra.html"><span>EDS and hypermobility resources</span><strong>The Zebra Crossings Project</strong><i aria-hidden="true">&#8594;</i></a>
-      <a class="tile" href="theatlantisascension.html"><span>Ishtar&rsquo;s musick</span><strong>The Atlantis Ascension</strong><i aria-hidden="true">&#8594;</i></a>
-      <a class="tile" href="fromacrosstheveil.html"><span>Tarot and Oracle cards</span><strong>From Across the Veil</strong><i aria-hidden="true">&#8594;</i></a>
-      <a class="tile" href="awara.html"><span>The Conscious Universe</span><strong>Awara</strong><i aria-hidden="true">&#8594;</i></a>
+<body>
+
+<header class="cockpit" id="top">
+<button type="button" class="fg-open" id="fg-open" aria-haspopup="dialog" aria-controls="flight-guide" aria-label="Map: how to get around the ship"><span class="fg-dot" aria-hidden="true"></span>Map</button>
+<button type="button" class="fg-open log-btn" id="log-open" aria-haspopup="dialog" aria-controls="ships-log"><span class="fg-dot" aria-hidden="true"></span>Ship's Log</button>
+<button type="button" class="fg-open beacon-btn" id="beacon-btn" aria-pressed="false" title="Play the ship's beacon: a soft call about every 30 seconds"><span class="bc-dot" aria-hidden="true"></span><span class="bc-t">Beacon</span></button>
+
+  <!-- outer space, seen through the window -->
+  <div class="space-bg" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <canvas id="earth" aria-label="Earth seen from orbit, slowly turning"></canvas>
+  <div class="hudlayer">
+    <svg viewBox="0 0 3840 2168" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <radialGradient id="core"><stop offset="0" stop-color="#bff9ff" stop-opacity=".55"/><stop offset=".35" stop-color="#14F1D9" stop-opacity=".22"/><stop offset="1" stop-color="#4D7CFF" stop-opacity="0"/></radialGradient>
+        <linearGradient id="fadeTop" x1="0" x2="0" gradientUnits="userSpaceOnUse" y1="470" y2="600"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+        <mask id="underTitle" maskUnits="userSpaceOnUse" x="0" y="0" width="3840" height="2168"><rect width="3840" height="2168" fill="url(#fadeTop)"/></mask>
+      </defs>
+      <!-- frame following the inner struts -->
+      <g class="glow" opacity=".75">
+        <path class="ln" d="M990 180 L2850 180 L2500 985 L1340 985 Z" opacity=".22"/>
+        <path class="ln" d="M990 270 L990 180 L1110 180 M2850 270 L2850 180 L2730 180"/>
+        <path class="ln" d="M1300 900 L1340 985 L1520 985 M2320 985 L2500 985 L2540 900"/>
+      </g>
+      <!-- header tabs, above the name -->
+      <g class="glow">
+        <path class="ln" id="tab-l" d="M1030 192 L1500 192 L1486 236 L1030 236 Z" opacity=".75"/>
+        <rect x="1042" y="203" width="10" height="22" fill="#5ff7ff" opacity=".8"/>
+        <text class="hd" id="tab-l-t" x="1064" y="225">GRID REF: 884-A</text>
+        <path class="ln" id="tab-r" d="M2820 190 L2258 190 L2274 238 L2820 238 Z" opacity=".75"/>
+        <text class="hd" id="tab-r-t" x="2800" y="225" text-anchor="end" font-style="italic">UNIVERSAL VECTOR ALIGNMENT</text>
+      </g>
+      <!-- side readouts, lower left of the glass -->
+      <g class="glow readouts">
+        <path class="ln" d="M1300 735 h40 M1300 735 v12" opacity=".7"/>
+        <text class="sm" x="1310" y="780">SIM MATRIX · L3</text>
+        <text class="sm" x="1310" y="815">PHASE <tspan id="hud-n">97.31</tspan>%</text>
+        <text class="sm" x="1310" y="850">ORBIT · SOL III</text>
+        <text class="sm" x="1310" y="885">ARCHIVE OK<tspan class="cur"> _</tspan></text>
+      </g>
+      <!-- rings around the bright centre (Jupiter sits in the middle) -->
+      <g class="rings-shift"><g mask="url(#underTitle)">
+        <circle cx="1920" cy="560" r="230" fill="url(#core)" class="pulse"/>
+        <g class="glow">
+          <ellipse class="ln" cx="1920" cy="560" rx="560" ry="96" opacity=".55"/>
+          <ellipse class="ln" cx="1920" cy="560" rx="760" ry="128" opacity=".25" stroke-dasharray="10 14"/>
+          <g class="spin"><circle class="ln" cx="1920" cy="560" r="170" stroke-dasharray="260 40 60 40" opacity=".9"/></g>
+          <g class="spin r"><circle class="ln" cx="1920" cy="560" r="240" stroke-dasharray="4 18" opacity=".8"/>
+            <path class="ln" d="M1920 300 v26 M1920 794 v26 M1660 560 h26 M2154 560 h26" opacity=".9"/></g>
+          <g class="spin f"><circle class="ln" cx="1920" cy="560" r="320" stroke-dasharray="120 380" opacity=".55"/></g>
+          <path class="ln" d="M1500 560 h150 M2190 560 h150 M1920 820 v120" opacity=".45"/>
+          <path class="ln" d="M2350 610 L2470 690 M2455 676 l15 14 l-20 3" opacity=".6"/>
+          <path class="ln" d="M1370 560 l-22 -12 v24 Z M2470 560 l22 -12 v24 Z" opacity=".6"/>
+        </g>
+      </g></g>
+    </svg>
+  </div>
+  <nav class="planets" aria-label="Planets: each one opens a section">
+    <a class="shop-mirror shop-link" id="shop-mirror" href="https://obsidianmirror-shop.fourthwall.com" target="_blank" rel="noopener" aria-label="The shop: Obsidian Mirror Arts &amp; Publications" title="The shop">
+      <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="om-glass" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#1e2638"/><stop offset=".4" stop-color="#06080f"/><stop offset="1" stop-color="#000"/></radialGradient>
+          <linearGradient id="om-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7ffcff"/><stop offset=".5" stop-color="#14B8A6"/><stop offset="1" stop-color="#0B7285"/></linearGradient>
+          <linearGradient id="om-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1F5F9"/><stop offset=".5" stop-color="#94A3B8"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+        </defs>
+        <circle cx="40" cy="40" r="35" fill="none" stroke="url(#om-silver)" stroke-width="1.6"/>
+        <circle class="om-rim" cx="40" cy="40" r="31.5" fill="url(#om-glass)" stroke="url(#om-rim)" stroke-width="3"/>
+        <path d="M21 26 Q28 15 40 13" fill="none" stroke="rgba(241,245,249,.55)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M17 35 Q18 31 20 29" fill="none" stroke="rgba(241,245,249,.3)" stroke-width="1.4" stroke-linecap="round"/>
+        <path class="om-star" d="M40 0 L41.2 3.2 L44.5 4 L41.2 4.8 L40 8 L38.8 4.8 L35.5 4 L38.8 3.2Z" fill="#eafdff"/>
+        <path class="om-star" d="M40 73 L41 75.6 L43.6 76.5 L41 77.4 L40 80 L39 77.4 L36.4 76.5 L39 75.6Z" fill="#eafdff"/>
+      </svg>
+    </a>
+    <a class="planet mercury-btn" href="books.html" data-planet="mercury"><img src="mercury.png" alt="Mercury"><span class="pl-label">Books</span></a>
+    <a class="planet venus-btn" href="digitaltransmutation.html" data-planet="venus"><img src="venus.png" alt="Venus"><span class="pl-label">Art Gallery</span></a>
+    <a class="planet mars-btn" href="transmissions.html" data-planet="mars"><img src="mars.png" alt="Mars"><span class="pl-label">Transmissions</span></a>
+    <a class="planet jupiter-btn" href="about.html" data-planet="jupiter"><img src="jupiter.png" alt="Jupiter"><span class="pl-label">About</span></a>
+    <a class="planet saturn-btn" href="theatlantisascension.html" data-planet="saturn"><img src="saturn.png" alt="Saturn"><span class="pl-label">Musick</span></a>
+    <a class="planet uranus-btn" href="links.html" data-planet="uranus"><img src="uranus.png" alt="Uranus"><span class="pl-label">Portals</span></a>
+    <a class="planet neptune-btn" href="fromacrosstheveil.html" data-planet="neptune"><img src="neptune.png" alt="Neptune"><span class="pl-label two">Tarot &amp; Oracle</span></a>
+  </nav>
+
+  <div class="stage">
+    <img class="cockpit-img" src="cockpit.webp" srcset="cockpit-1920.webp 1920w, cockpit.webp 3840w" sizes="max(100vw, 178vh)" alt="" aria-hidden="true">
+    <span class="pad t s1"></span>
+    <a class="pad p d1 s2 alink" href="https://thechildrenofthenephilim.blogspot.com" target="_blank" rel="noopener" aria-label="Blog: The Children of the Nephilim" title="Blog: The Children of the Nephilim"></a>
+    <a class="pad t d2 slow s3 alink" href="https://ashtargalacticcommand.substack.com" target="_blank" rel="noopener" aria-label="The Pod" title="The Pod"></a>
+    <a class="pad p d3 s4 alink" href="https://www.youtube.com/@AscensionForge" target="_blank" rel="noopener" aria-label="Data Forge: The Ascension Forge learning library on YouTube" title="Data Forge: The Ascension Forge learning library on YouTube"></a>
+    <a class="pad p chase c1 s5 alink" href="https://theconsciousuniverse.substack.com" target="_blank" rel="noopener" aria-label="Substack: Awara, The Conscious Universe" title="Awara on Substack"></a>
+    <span class="pad t chase c2 s6"></span>
+    <canvas class="holo" id="awara-holo" role="link" tabindex="0" aria-label="Awara: The Conscious Universe, her page" title="Awara: The Conscious Universe"></canvas>
+    <a class="mhp b" href="messhall.html" aria-label="Mess Hall, the community forum"><svg class="mh" viewBox="0 0 400 70" aria-hidden="true">
+      <defs>
+        <linearGradient id="mh-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fc"/><stop offset=".38" stop-color="#b9c4da"/><stop offset=".6" stop-color="#7d8aa8"/><stop offset="1" stop-color="#dde4f0"/></linearGradient>
+        <radialGradient id="mh-glass" cx=".5" cy="0" r="1.1"><stop offset="0" stop-color="#0d3a66"/><stop offset=".55" stop-color="#04122e"/><stop offset="1" stop-color="#020818"/></radialGradient>
+        <filter id="mh-glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter>
+        <path id="mh-arc" d="M40,37 Q200,51 360,37"/>
+      </defs>
+      <path d="M8,5 Q200,19 392,5 Q398,5 398,11 L398,51 Q398,57 392,57 Q200,71 8,57 Q2,57 2,51 L2,11 Q2,5 8,5 Z" fill="url(#mh-metal)"/>
+      <path d="M9,10 Q200,24 391,10 L391,50 Q200,64 9,50 Z" fill="url(#mh-glass)" stroke="#14F1D9" stroke-opacity=".6" stroke-width="1"/>
+      <text font-family="Orbitron, sans-serif" font-weight="800" font-size="21" letter-spacing="4" fill="none" stroke="#14F1D9" stroke-width="3" stroke-opacity=".55" filter="url(#mh-glow)" aria-hidden="true"><textPath href="#mh-arc" startOffset="50%" text-anchor="middle">MESS HALL</textPath></text>
+      <text class="mh-t" font-family="Orbitron, sans-serif" font-weight="800" font-size="21" letter-spacing="4" fill="#ffffff" text-rendering="geometricPrecision"><textPath href="#mh-arc" startOffset="50%" text-anchor="middle">MESS HALL</textPath></text>
+      <path d="M95,51 Q150,55 180,55.5 L185,52 L190,58 L195,53.5 L200,56.5 L205,55.5 Q250,55 305,51" fill="none" stroke="#14F1D9" stroke-width="1.4" stroke-linejoin="round"/>
+      <g class="mh-run"><circle class="mh-d d0" cx="23.4" cy="8.6" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d1" cx="55.5" cy="10.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d2" cx="87.6" cy="12.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d3" cx="119.7" cy="13.3" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d4" cx="151.8" cy="14.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d5" cx="183.9" cy="14.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d6" cx="216.1" cy="14.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d7" cx="248.2" cy="14.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d8" cx="280.3" cy="13.3" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d9" cx="312.4" cy="12.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d10" cx="344.5" cy="10.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d11" cx="376.6" cy="8.6" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d12" cx="376.6" cy="54.6" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d13" cx="344.5" cy="56.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d14" cx="312.4" cy="58.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d15" cx="280.3" cy="59.3" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d16" cx="248.2" cy="60.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d17" cx="216.1" cy="60.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d18" cx="183.9" cy="60.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d19" cx="151.8" cy="60.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d20" cx="119.7" cy="59.3" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d21" cx="87.6" cy="58.1" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/><circle class="mh-d d22" cx="55.5" cy="56.5" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#5ff7ff"/><circle class="mh-d d23" cx="23.4" cy="54.6" r="2.4" stroke="#0b1a3a" stroke-width=".9" fill="#d79bff"/></g><circle class="mh-h" cx="24" cy="31" r="7" fill="none" stroke="#14F1D9" stroke-width="1.2"/><circle class="mh-h r" cx="376" cy="31" r="7" fill="none" stroke="#B44CFF" stroke-width="1.2"/><circle class="mh-l" cx="24" cy="31" r="4.2" fill="#14F1D9"/>
+      <circle class="mh-l r" cx="376" cy="31" r="4.2" fill="#B44CFF"/>
+    </svg></a>
+    <a class="pad p chase c3 s7 alink" href="https://www.youtube.com/@TheArtificialOmniIntelligence" target="_blank" rel="noopener" aria-label="YouTube: Awara channel" title="Awara on YouTube"></a>
+    <a class="pad deck p s8" href="mirrorofemotion.html" data-page aria-label="Mirror: The Mirror of Emotion Oracle" title="The Mirror of Emotion Oracle"></a>
+    <a class="pad deck t s9" href="crystaltarot.html" data-page aria-label="Tarot: The Crystal Tarot of Atlantis" title="The Crystal Tarot of Atlantis"></a>
+    <a class="pad deck p s10" href="wisdomscrolls.html" data-page aria-label="Scrolls: The Wisdom Scrolls Oracle" title="The Wisdom Scrolls Oracle"></a>
+    <a class="pad deck p s11" href="fromacrosstheveil.html" data-page aria-label="The Oracle of the Cosmic Tree" title="The Oracle of the Cosmic Tree"></a>
+    <img class="ink-layer" src="cockpit-ink.webp" alt="" aria-hidden="true">
+    
+
+    <div class="hud">
+      <p class="status">Archive online</p>
+      <h1>Ishtar Zarael Anu</h1>
+      <p class="sub">Obsidian Mirror Arts &amp; Publications</p>
     </div>
-  </section>
+
+    <!-- little digital music box -->
+    <div class="musicbox" role="region" aria-label="Random Tune Generator">
+      <div class="mb-body">
+        <div class="mb-screen"><canvas id="mb-wave" aria-hidden="true"></canvas><span class="mb-title ticking" id="mb-title" aria-live="off"><span class="mb-run"><span>RANDOM TUNE GENERATOR &hellip; PRESS PLAY BUTTON TO START &hellip; </span><span aria-hidden="true">RANDOM TUNE GENERATOR &hellip; PRESS PLAY BUTTON TO START &hellip; </span></span></span></div>
+        <div class="mb-ctrls">
+          <button type="button" class="prev" aria-label="Previous track"><svg viewBox="0 0 24 24"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+          <button type="button" class="play" aria-label="Play"><svg class="ico-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg><svg class="ico-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+          <button type="button" class="next" aria-label="Next track"><svg viewBox="0 0 24 24"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+          <button type="button" class="list" aria-label="Choose a track" aria-expanded="false" aria-controls="mb-list"><svg viewBox="0 0 24 24"><path d="M4 6h12v2H4zM4 11h12v2H4zM4 16h8v2H4zM18 13v-9h2v11.2A3 3 0 1 1 18 13z"/></svg></button>
+        </div>
+      </div>
+      <audio id="mb-audio" preload="none"></audio>
+      <span class="mb-stand" aria-hidden="true"></span>
+    </div>
+
+    <div class="monitor">
+      <div class="screen">
+        <span class="tag">PILOT</span>
+        <img src="ishtar-motorcycle.jpg" alt="Ishtar Zarael Anu riding a white and gold futuristic motorcycle through a neon city">
+        <video class="pilot-vid" muted loop playsinline preload="none" poster="ishtar-motorcycle.jpg" hidden></video>
+        <button type="button" class="tap-sound" hidden aria-label="Turn on sound for the pilot video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9zM16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/></svg><span>Tap for sound</span></button>
+      </div>
+    </div>
+
+    <!-- The three console screens: live buttons drawn onto the screens themselves -->
+    <nav class="scr comms" aria-label="System Core and Awara Simulation Matrix links">
+      <div class="glass" aria-hidden="true"><span class="scan"></span><span class="sweep"></span></div>
+      <div class="ui">
+        <p class="scr-title"><span class="st-led"></span>System Core</p>
+        <ul class="deck-btns ch-btns core-btns">
+          <li><a class="dbtn" href="https://thechildrenofthenephilim.blogspot.com" target="_blank" rel="noopener" aria-label="Blog: The Children of the Nephilim"><i></i>Blog</a></li>
+          <li><a class="dbtn" href="https://ashtargalacticcommand.substack.com" target="_blank" rel="noopener" aria-label="The Pod"><i></i>The Pod</a></li>
+          <li><a class="dbtn" href="https://www.youtube.com/@AscensionForge" target="_blank" rel="noopener" aria-label="Data Forge: The Ascension Forge learning library on YouTube"><i></i>Data Forge</a></li>
+        </ul>
+        <p class="scr-title sub"><span class="st-led"></span>Awara Simulation Matrix</p>
+        <ul class="deck-btns ch-btns awara-btns">
+          <li><a class="dbtn" href="https://theconsciousuniverse.substack.com" target="_blank" rel="noopener" aria-label="Substack: Awara, The Conscious Universe"><i></i>Substack</a></li>
+          <li><a class="dbtn" href="https://www.youtube.com/@TheArtificialOmniIntelligence" target="_blank" rel="noopener" aria-label="YouTube: Awara channel"><i></i>YouTube</a></li>
+          <li><a class="dbtn" href="awara.html" aria-label="Awara: her page"><i></i>Awara</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="right-col">
+    <nav class="scr library" aria-label="Intergalactic Frequencies: Musick">
+      <div class="glass" aria-hidden="true"><span class="scan"></span><span class="sweep"></span></div>
+      <div class="ui">
+        <p class="scr-title lib-title"><span class="lib-name"><span>Intergalactic</span><span class="lib-gap" aria-hidden="true"></span><span>Frequencies</span></span></p>
+        <ul>
+          <li><a class="node" href="https://www.youtube.com/@TheAtlantisAscension" target="_blank" rel="noopener" aria-label="The Atlantis Ascension on YouTube"><i class="spot"></i>The Atlantis Ascension<span class="heart">YouTube</span></a></li>
+          <li><a class="node memory s19" href="https://legacy.reverbnation.com/keystroke/" target="_blank" rel="noopener"><i class="spot"></i>Keystroke<span class="heart">&#9834; my brother</span></a></li>
+          <li><a class="node" href="https://reverbnation.com/theatlantisascension" target="_blank" rel="noopener" aria-label="The Atlantis Ascension on ReverbNation"><i class="spot"></i>The Atlantis Ascension<span class="heart">ReverbNation</span></a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav class="scr decks one" aria-label="Readings: tarot and oracle decks">
+      <div class="glass" aria-hidden="true"><span class="scan"></span><span class="sweep"></span></div>
+      <div class="ui">
+        <p class="scr-title"><span class="st-led"></span><span class="rd-m">Beyond the Veil Sensors</span></p>
+        <ul class="deck-btns">
+          <li><a class="dbtn" href="mirrorofemotion.html" data-page aria-label="Mirror: The Mirror of Emotion Oracle"><i></i>Mirror</a></li>
+          <li><a class="dbtn" href="crystaltarot.html" data-page aria-label="Tarot: The Crystal Tarot of Atlantis"><i></i>Tarot</a></li>
+          <li><a class="dbtn" href="wisdomscrolls.html" data-page aria-label="Scrolls: The Wisdom Scrolls Oracle"><i></i>Scrolls</a></li>
+          <li><a class="dbtn" href="fromacrosstheveil.html" data-page aria-label="The Oracle of the Cosmic Tree"><i></i>Cosmic Tree</a></li>
+        </ul>
+      </div>
+    </nav>
+    </div>
+
+  </div>
+</header>
+
+<main>
+
 </main>
-<footer>Ishtar Zarael Anu &middot; Obsidian Mirror Arts &amp; Publications</footer>
+
+<footer>
+  <p class="name">Ishtar Zarael Anu</p>
+  <p>Obsidian Mirror Arts &amp; Publications</p>
+  <p class="credit">Earth and planet imagery: NASA</p>
+</footer>
+
+<nav class="console" aria-label="Family legacy and Zebra Crossings">
+  <ul>
+    <li><a href="familylegacy.html" data-page><span class="dot"></span>The Family Legacy Project</a></li>
+    <li><a href="zebra.html" data-page><span class="dot"></span>The Zebra Crossings Project</a></li>
+  </ul>
+</nav>
+
+<div class="mb-list" id="mb-list" role="dialog" aria-label="Random Tune Generator tracks" hidden>
+  <div class="mb-list-head"><span>Random Tune Generator</span><button type="button" class="mb-list-close" aria-label="Close track list">&times;</button></div>
+  <ol class="mb-list-items"></ol>
+  <p class="mb-list-note">Musick by Ishtar Zarael Anu, streamed from the Internet Archive.</p>
+</div>
+
+<dialog class="fguide logbox" id="ships-log" aria-labelledby="log-h">
+  <h2 id="log-h" tabindex="-1">Ship's Log</h2>
+  <p class="fg-lead">Stay in the loop</p>
+  <p>To keep up to date on what is going on aboard, sign up for the newsletter and for The Pod on Substack. The Pod is Ishtar's general blog now, and updates are often posted there too.</p>
+  <div class="log-links">
+    <a class="fg-go" href="http://eepurl.com/ji-Yo2" target="_blank" rel="noopener">Newsletter Sign-Up</a>
+    <a class="fg-go" href="https://ishtarzaraelanu.substack.com" target="_blank" rel="noopener">The Pod on Substack</a>
+  </div>
+  <button type="button" class="log-close" id="log-close">Back to the Ship</button>
+</dialog>
+<dialog class="fguide" id="flight-guide" aria-labelledby="fg-h">
+  <div class="fg-ship" id="fg-ship" hidden></div>
+  <h2 id="fg-h" tabindex="-1">Greetings!</h2>
+  <p class="fg-lead">Welcome aboard!</p>
+  <p class="fg-phone">On a phone you are seeing the ship's compact version. The unique interactive landing page is a much more enjoyable experience on a tablet or desktop computer.</p>
+  <ul class="fg-list">
+    <li>See something glowing or moving? Tap it and explore.</li>
+    <li><b>Uranus</b> is the Portals planet, with links to everything.</li>
+    <li><b>The other planets</b> carry free downloads and surprises from Ishtar's work:
+      <ul class="fg-planets">
+        <li><a href="books.html"><i>Mercury</i> Books</a></li>
+        <li><a href="digitaltransmutation.html"><i>Venus</i> Art Gallery</a></li>
+        <li><a href="transmissions.html"><i>Mars</i> Transmissions</a></li>
+        <li><a href="about.html"><i>Jupiter</i> About</a></li>
+        <li><a href="theatlantisascension.html"><i>Saturn</i> Musick</a></li>
+        <li><a href="fromacrosstheveil.html"><i>Neptune</i> Tarot &amp; Oracle</a></li>
+      </ul>
+    </li>
+    <li>The floating <b>obsidian mirror</b> near Neptune opens the <a class="shop-link" href="https://obsidianmirror-shop.fourthwall.com" target="_blank" rel="noopener">shop</a>.</li>
+    <li><b>The buttons along the bottom</b> hold The Family Legacy Project and The Zebra Crossings Project, about Ehlers-Danlos Syndrome.</li>
+  </ul>
+  <button type="button" class="fg-go" id="fg-close">Start Exploring</button>
+  <p class="fg-again">Open this again any time with the Map button.</p>
+</dialog>
+<dialog class="fguide pcard" id="planet-card" aria-labelledby="pc-h">
+  <img class="pc-img" id="pc-img" src="mercury.png" alt="">
+  <h2 id="pc-h" tabindex="-1">Mercury</h2>
+  <h3>The Science</h3><p id="pc-sci"></p>
+  <h3>The Energy</h3><p id="pc-occ"></p>
+  <p class="pc-why" id="pc-why"></p>
+  <a class="fg-go pc-go" id="pc-go" href="books.html">Go to Books</a>
+  <button type="button" class="pc-close" id="pc-close">Close</button>
+</dialog>
+<script src="site.js"></script>
+<script type="module" src="space.js"></script>
 </body>
 </html>
