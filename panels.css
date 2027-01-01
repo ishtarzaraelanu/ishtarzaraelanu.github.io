@@ -10,6 +10,7 @@
 .bg-ishtar.deco{--mist:rgb(12 18 78/.62);--chip:linear-gradient(#27307e,#131850)}
 .bg-dad.deco{--mist:rgb(8 42 30/.66);--chip:linear-gradient(#1d5a43,#0c3325);--chip2:linear-gradient(#2f7d5e,#17573F)}
 .bg-musick.deco{--mist:rgb(8 38 62/.66);--chip:linear-gradient(#17506a,#0b2b42)}
+.bg-temple.deco{--mist:rgb(22 14 21/.84);--chip:linear-gradient(#33222f,#170e16)}
 .bg-zebra.deco{--mist:rgb(2 24 34/.64);--chip:linear-gradient(#0e6675,#063842)}
 .veil.deco{--mist:rgb(8 62 74/.5);--chip:linear-gradient(#0e6675,#063842)}
 .silver.deco{--rim:linear-gradient(115deg,#526074 0%,#7b899c 10%,#f8fbfd 18%,#7b899c 27%,#2f3a4b 40%,#526074 50%,#f8fbfd 57%,#7b899c 66%,#526074 76%,#2f3a4b 85%,#7b899c 93%,#526074 100%);--edge:#a9b6c5;--frame:url(fx/frame-deco-silver.svg);--line:url(fx/line-deco-silver.svg);--thin:linear-gradient(90deg,#526074,#f8fbfd 9%,#7b899c 20%,#526074 38%,#a5b2c1 52%,rgb(139 153 171/0))}
@@ -117,7 +118,7 @@ body.bg-zebra.deco .cards>.card{display:inline-block;width:100%;box-sizing:borde
 .silver :is(.rooms,.dust){--b1:#fff;--b2:#eef3f8;--b3:#b9c5d2;--b4:#6d7b8d;--b5:#2c3646}
 /* Dark pages: the velvet has the same shade as the page's framed boxes (measured on screen), with pale words */
 .night .rooms{--words:#fff;--pick:#9af0f6;--under:0 1px 3px rgb(3 8 24/.85);--velvet:#1c3a6c}
-.bg-ishtar .rooms{--velvet:#142281}.bg-dad .rooms{--velvet:#22563a}.bg-musick .rooms{--velvet:#0e334f}
+.bg-ishtar .rooms{--velvet:#142281}.bg-dad .rooms{--velvet:#22563a}.bg-musick .rooms{--velvet:#0e334f}.bg-temple .rooms{--velvet:#2b1b28}
 /* Family pages keep their menu in the middle */
 .fotos>main .rooms,.ryerson>main .rooms{margin-top:1.6rem;text-align:center}.rooms ul{text-align:left}
 /* Page menu: one button that opens a framed list, lined up in columns */

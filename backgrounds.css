@@ -18,6 +18,9 @@
 @media(max-width:640px){.bg-musick .album{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.bg-musick .disc{width:min(100%,260px)}.bg-musick .btns{justify-content:center}}
 
 /* Pages without a background of their own: Ishtar's teal Milky Way */
+/* The Architects: a sand-coloured temple wall with blue cuneiform names */
+.bg-temple{--pic:url(bg/temple-wall.webp);--veil:.1}
+.bg-temple>footer{width:fit-content;max-width:calc(100% - 2rem);margin-inline:auto;padding:.7rem 1.4rem;border-radius:14px;background:rgb(22 14 21/.8)}
 .bg-stars{--pic:url(bg/teal-milky-way.webp);--veil:.34}
 .bg-stars :is(.book,.words,.keepsakes,.earned,.videos>*){background:rgb(5 13 26/.86);border:1px solid rgb(125 243 255/.32);border-radius:16px;padding:1.3rem}
 .bg-stars .books{gap:1.6rem}
@@ -85,6 +88,7 @@
 /* The colour behind each background picture while it loads, so nothing blinks */
 html:has(>.bg-stars){background:#081b26}
 html:has(>.bg-stars.calm){background:#06111b}
+html:has(>.bg-temple){background:#6a5840}
 html:has(>.bg-musick){background:#0c1927}
 html:has(>.bg-ishtar){background:#0f1a5e}
 html:has(>.bg-helen){background:#ab9e8d}
