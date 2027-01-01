@@ -997,7 +997,7 @@ var PILOT_VIDEO = "pilot.mp4";
   fit(); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit); window.addEventListener('load',fit); window.addEventListener('resize',fit);
 })();
 
-/* 31 Dec (Ishtar): Ship's Log, the newsletter and The Pod sign-up. Its button blinks with the others until tapped. */
+/* 31 Dec (Ishtar): Ship's Log, The Pod sign-up (newsletter button removed 1 Jan 2027). Its button blinks with the others until tapped. */
 (function(){
   var d=document.getElementById('ships-log'), b=document.getElementById('log-open'), c=document.getElementById('log-close');
   if(!d||!b) return; var K='shipsLogTapped', t=false; try{ t=localStorage.getItem(K)==='1'; }catch(e){}
