@@ -18,8 +18,8 @@
 @media(max-width:640px){.bg-musick .album{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.bg-musick .disc{width:min(100%,260px)}.bg-musick .btns{justify-content:center}}
 
 /* Pages without a background of their own: Ishtar's teal Milky Way */
-/* The Architects: a sand-coloured temple wall with blue cuneiform names */
-.bg-temple{--pic:url(bg/temple-wall.webp);--veil:.1}
+/* The Architects: a sand-coloured temple wall with thirteen names in blue cuneiform */
+.bg-temple{--pic:url(bg/temple-wall.webp?v=2);--veil:.1}
 .bg-temple>footer{width:fit-content;max-width:calc(100% - 2rem);margin-inline:auto;padding:.7rem 1.4rem;border-radius:14px;background:rgb(22 14 21/.8)}
 .bg-stars{--pic:url(bg/teal-milky-way.webp);--veil:.34}
 .bg-stars :is(.book,.words,.keepsakes,.earned,.videos>*){background:rgb(5 13 26/.86);border:1px solid rgb(125 243 255/.32);border-radius:16px;padding:1.3rem}
