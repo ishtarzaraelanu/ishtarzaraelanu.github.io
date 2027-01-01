@@ -1,0 +1,12 @@
+/* Tap-to-load players from other sites, for pages that do not use family.css (the script is at the end of carousel.js) */
+.outplay{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem;max-width:46rem;margin:1.5rem auto 0}
+.outplay .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;box-sizing:border-box;padding:.6rem 1.5rem;font:500 1.05rem 'Roboto',sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.outplay [hidden]{display:none!important}
+.outplay .screen{--rimw:12px;flex:0 0 100%;box-sizing:border-box;position:relative;display:grid;place-items:center;aspect-ratio:16/9;border:var(--rimw) solid transparent;border-radius:18px;overflow:hidden;background:linear-gradient(#070b14,#070b14) padding-box,var(--rim) border-box;box-shadow:0 12px 30px -14px rgb(2 6 16/.8)}
+.outplay.song-only .screen{aspect-ratio:auto;min-height:calc(48px + 2*var(--rimw))}
+.outplay.tall .screen{aspect-ratio:auto;min-height:540px}
+.outplay .screen.says{aspect-ratio:auto;min-height:0}
+.outplay .screen p{margin:0;padding:1rem;text-align:center;color:#fff!important;text-shadow:none}
+.outplay iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;background:#070b14}
+.outplay iframe.on{opacity:1;transition:opacity .3s}
+@media(max-width:560px){.outplay .screen{--rimw:8px;border-radius:14px}}

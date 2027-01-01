@@ -5,7 +5,7 @@
 <meta name="color-scheme" content="dark">
 <!-- HIDDEN until Ishtar says it is ready: no page links here, it is not in sitemap.xml, and the next line asks search engines to skip it. To open it up: delete the robots line, add the page to sitemap.xml, and add the links. -->
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; frame-src https://www.youtube-nocookie.com/embed/6dMChxlVCLg; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Architects | Ishtar Zarael Anu</title>
@@ -14,7 +14,9 @@
 <link rel="stylesheet" href="backgrounds.css?v=5">
 <link rel="stylesheet" href="chrome.css">
 <link rel="stylesheet" href="panels.css?v=2">
+<link rel="stylesheet" href="outplay.css">
 <script src="gallery.js" defer></script>
+<script src="carousel.js" defer></script>
 </head>
 <body class="deco night silver bg bg-temple mars">
 <a class="skip" href="#main">Skip to the page</a>
@@ -30,6 +32,10 @@
 <div class="words">
   <p>Ishtar’s words go here.</p>
 </div>
+<!-- VIDEO (for now): Odyssey on YouTube. "end=1401" stops it at 23:21, before the old web address shows (first seen at 23:26). To take it off, delete this section. A second video gets its own .outplay line below, and its address added to frame-src above. -->
+<section aria-label="Odyssey">
+<div class="outplay" data-src="https://www.youtube-nocookie.com/embed/6dMChxlVCLg?autoplay=1&amp;playsinline=1&amp;rel=0&amp;end=1401" data-name="Odyssey" data-button="Watch Odyssey" data-close="Close the Video"><a class="btn" hidden href="https://youtu.be/6dMChxlVCLg" target="_blank" rel="noopener">Open on YouTube</a></div>
+</section>
 </main>
 <nav class="rooms wrap" aria-label="Other pages"><details><summary>More Pages</summary><ul><li><a href="books.html">Books</a></li><li><a href="digitaltransmutation.html">Art Gallery</a></li><li><a href="transmissions.html">Transmissions</a></li><li><a href="about.html">About</a></li><li><a href="theatlantisascension.html">Musick</a></li><li><a href="links.html">Portals</a></li><li><a href="fromacrosstheveil.html">Tarot &amp; Oracle</a></li></ul></details></nav>
 <footer>Ishtar Zarael Anu &middot; Obsidian Mirror Arts &amp; Publications</footer>
